@@ -17,7 +17,7 @@ consumer, the law wins.
 SunMoment is made by **Gala Apps**, a sole proprietorship in the Netherlands.
 
 - Address: Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands
-- Email: gala.apps11@gmail.com
+- Email: support@sunmoment.eu
 - Phone: +31 6 11283251
 - Chamber of Commerce (KvK) number: 87752131
 - VAT number: NL004472079B57
@@ -258,7 +258,7 @@ change section 13.
    restricted parties.
 8. **Contact.** Questions, complaints or claims about SunMoment go to us:
    Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands;
-   phone +31 6 11283251; email gala.apps11@gmail.com.
+   phone +31 6 11283251; email support@sunmoment.eu.
 9. **Third-party terms.** When you use SunMoment, you must also comply with
    the terms of third parties that apply to you, such as your agreement with
    your mobile network or internet provider.
@@ -270,5 +270,5 @@ change section 13.
 ## Contact
 
 Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands.
-Email: gala.apps11@gmail.com.
+Email: support@sunmoment.eu.
 Phone: +31 6 11283251.

@@ -67,7 +67,7 @@ te wissen (zie punt 4); dat doen we binnen een maand.
 
 ## 4. Zo vraag je om verwijdering
 
-Mail naar **gala.apps11@gmail.com** met als onderwerp "Verwijder mijn gegevens".
+Mail naar **support@sunmoment.eu** met als onderwerp "Verwijder mijn gegevens".
 Zeg welke gegevens (bijvoorbeeld "mijn feedbackberichten", of "het blok van
 mijn huishouden" en wanneer je de app voor het laatst gebruikte). We
 antwoorden binnen een maand. Je naam hebben we niet nodig, alleen genoeg om

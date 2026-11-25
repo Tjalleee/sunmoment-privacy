@@ -6,7 +6,7 @@ lang: en
 
 # SunMoment — questions
 
-Short answers to the questions asked most. Is yours not here? In the app: Settings → Help and info → Feedback & help. You can also mail: gala.apps11@gmail.com.
+Short answers to the questions asked most. Is yours not here? In the app: Settings → Help and info → Feedback & help. You can also mail: support@sunmoment.eu.
 
 ## The notification does not come
 

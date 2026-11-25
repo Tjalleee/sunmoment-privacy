@@ -67,7 +67,7 @@ earlier (see section 4); we do so within one month.
 
 ## 4. How to send a deletion request
 
-Email **gala.apps11@gmail.com** with the subject "Delete my data". Tell us which
+Email **support@sunmoment.eu** with the subject "Delete my data". Tell us which
 data (for example "my feedback messages", or "my household block" and the
 date you last used the app). We reply within one month. We do not need your
 name, only enough to find your message or block.

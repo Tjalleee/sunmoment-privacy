@@ -13,7 +13,7 @@ SunMoment, güneş paneli olan ya da olmayan haneler için bir uygulamadır. Cih
 ## Veri sorumlusu kimdir?
 Gala Apps, Hollanda'da şahıs şirketi, Ticaret Odası (KvK) numarası 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 KDV kimlik numarası: NL004472079B57.
-Gizlilik soruları: gala.apps11@gmail.com.
+Gizlilik soruları: support@sunmoment.eu.
 
 ## Telefonunuzda kalanlar
 Diliniz ve ülkeniz, seçtiğiniz yer, paneller, çatı yönü ve eğimi, cihazlar ve zamanlayıcı ayarları, "Dünkü tahmin doğru muydu?" sorusuna verdiğiniz cevaplar, girdiğiniz günlük üretimler, "Başlatıldı" işaretleriniz (ev halkınızı bağlamadıysanız, aşağıya bakın) ve en son indirilen tahmin. Şebekeden bağımsız kullanımda bataryanız, günlük tüketiminiz ve girdiğiniz batarya seviyesi de telefonunuzda kalır. **Hesap yoktur**; uygulama ad, e-posta, adres veya telefon numarası sormaz, GPS kullanmaz, reklam ve analiz ya da izleme yazılımı içermez. Android'de bu uygulama için bulut yedekleme ve telefondan telefona aktarım **kapalıdır**. iPhone ve iPad'de, yedeklemeyi açtıysanız iOS uygulamanın verilerini kendi yedeğinize (iCloud veya bilgisayarınız) dahil eder. Bu yedeği siz ve Apple yönetirsiniz; bizim ona erişimimiz yoktur. Yeni telefon mu? Ayarlar → Yeni telefona taşı bölümünde ayarlarınızı ve kaydınızı içeren bir dosyayı kendiniz oluşturursunuz; dosyada yaşadığınız yer de bulunur. Ev halkınızın anahtarı ve satın alımınız bu dosyada yoktur. Uygulama bu dosyayı hiçbir yere göndermez: nereye gideceğini siz seçersiniz. Dosya aynı zamanda verilerinizin okunabilir bir kopyasıdır. Ya da uygulamayı yeniden kurun; bu bir dakika sürer.
@@ -51,7 +51,7 @@ Teknik bilgi varsayılan olarak açıktır. Göndermeden önce tamamını görü
 **Avrupa dışında:** Avrupa dışında yaşasanız bile tüm hava durumu, fiyat ve şebeke tarifesi dosyaları yalnızca Bunny.net'in AB'deki sunucularında saklanır ve yalnızca oradan iletilir. Bunny.net (Slovenya) veri işleme sözleşmemiz kapsamında çalışır.
 
 ## Haklarınız
-Hakkınızda tuttuğumuz verilere (yalnızca bize gönderdiğiniz mesajlar) erişim, bunların düzeltilmesi, silinmesi, işlenmesinin kısıtlanması veya aktarılması talebinde bulunabilirsiniz. İletişim: gala.apps11@gmail.com.
+Hakkınızda tuttuğumuz verilere (yalnızca bize gönderdiğiniz mesajlar) erişim, bunların düzeltilmesi, silinmesi, işlenmesinin kısıtlanması veya aktarılması talebinde bulunabilirsiniz. İletişim: support@sunmoment.eu.
 
 **İtiraz hakkı:** meşru menfaate dayalı işlemeye her zaman itiraz edebilirsiniz. IP adresinizin Bright Sky'a veya Bunny.net'e ulaşmasını istemiyorsanız uygulama tahmin alamaz; uygulamayı kaldırmak bunu hemen durdurur. Kaydınızı artık ev halkınızla paylaşmak istemiyor musunuz? O zaman bağlantıyı kaldırın.
 

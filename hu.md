@@ -13,7 +13,7 @@ A SunMoment háztartásoknak szóló app, napelemmel vagy anélkül. Megmondja, 
 ## Ki az adatkezelő?
 Gala Apps, egyéni vállalkozás (sole proprietorship) Hollandiában, cégjegyzékszám (KvK) 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 Közösségi adószám (VAT): NL004472079B57.
-Adatvédelmi kérdések: gala.apps11@gmail.com.
+Adatvédelmi kérdések: support@sunmoment.eu.
 
 ## Mi marad a telefonodon
 A nyelved és az országod, a választott település, a panelek, a tető tájolása és dőlésszöge, a gépek és az időzítő beállításai, a válaszaid a „Bevált a tegnapi előrejelzés?” kérdésre, a megadott napi termelés, a „Bekapcsolva” jelöléseid (hacsak nem kapcsolod össze a háztartásodat, lásd lent), és a legutóbb letöltött előrejelzés. Szigetüzemben (hálózat nélkül) az akkumulátorod, a napi fogyasztásod és a megadott töltöttségi szint is a telefonodon marad. **Nincs fiók**; az app nem kér nevet, e-mail-címet, lakcímet vagy telefonszámot, nem használ GPS-t, és nincs benne reklám, sem elemző vagy követő szoftver. Androidon a felhőmentés és a telefonról telefonra való átvitel ennél az appnál **ki van kapcsolva**. iPhone-on és iPaden az iOS az app adatait is beleteszi a saját biztonsági mentésedbe (iCloud vagy a számítógéped), ha bekapcsoltad. Ezt a mentést te és az Apple kezelitek; mi nem férünk hozzá. Új telefon? A Beállítások → Új telefonra menüpontban te magad készítesz egy fájlt a beállításaiddal és a naplóddal; ebben a településed is benne van. A háztartásod kulcsa és a vásárlásod nincs benne. Az app ezt a fájlt sehova nem küldi el: te választod ki, hová kerül. Ez egyben az adataid olvasható másolata is. Vagy állítsd be újra az appot, ez egy percig tart.
@@ -51,7 +51,7 @@ A technikai adatok alapértelmezés szerint be vannak kapcsolva. Küldés előtt
 **Európán kívül:** akkor is, ha Európán kívül élsz, minden időjárás-, ár- és hálózatidíj-fájlt kizárólag a Bunny.net EU-beli szerverei tárolnak és kézbesítenek. A Bunny.net (Szlovénia) az adatfeldolgozási szerződésünk szerint jár el.
 
 ## A jogaid
-Kérheted a rólad tárolt adatokhoz (csak a nekünk küldött üzenetekhez) való hozzáférést, azok helyesbítését, törlését, kezelésük korlátozását vagy hordozhatóságát. Kapcsolat: gala.apps11@gmail.com.
+Kérheted a rólad tárolt adatokhoz (csak a nekünk küldött üzenetekhez) való hozzáférést, azok helyesbítését, törlését, kezelésük korlátozását vagy hordozhatóságát. Kapcsolat: support@sunmoment.eu.
 
 **Tiltakozáshoz való jog:** a jogos érdeken alapuló adatkezelés ellen mindig tiltakozhatsz. Ha nem szeretnéd, hogy az IP-címed eljusson a Bright Skyhoz vagy a Bunny.net-hez, az app nem tud előrejelzést lekérni; az app eltávolításával ez azonnal megszűnik. Már nem szeretnéd megosztani a naplódat a háztartásoddal? Akkor válaszd le.
 

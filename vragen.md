@@ -6,7 +6,7 @@ lang: nl
 
 # SunMoment — vragen
 
-Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? In de app: Instellingen → Hulp en info → Vragen en hulp. Mailen kan ook: gala.apps11@gmail.com.
+Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? In de app: Instellingen → Hulp en info → Vragen en hulp. Mailen kan ook: support@sunmoment.eu.
 
 ## De melding komt niet
 

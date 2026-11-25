@@ -13,7 +13,7 @@ SunMoment is een app voor huishoudens, met of zonder zonnepanelen. De app vertel
 ## Wie is verantwoordelijk?
 Gala Apps, eenmanszaak in Nederland, KvK-nummer 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 Btw-identificatienummer: NL004472079B57.
-E-mail voor vragen over privacy: gala.apps11@gmail.com.
+E-mail voor vragen over privacy: support@sunmoment.eu.
 
 ## Wat blijft op je telefoon?
 - je taal en land, de plaats die je kiest, je panelen, de richting en helling van je dak;
@@ -59,7 +59,7 @@ Wij hebben **geen eigen server**, alleen een klein synchronisatiescript bij Bunn
 **Buiten Europa:** ook als je buiten Europa woont, worden alle weer-, prijs- en nettariefbestanden alleen bewaard op en geleverd vanaf servers van Bunny.net in de EU. Bunny.net (Slovenië) werkt onder onze verwerkersovereenkomst.
 
 ## Jouw rechten
-Je hebt recht op inzage, verbetering, verwijdering, beperking en overdracht van gegevens die wij van je hebben. Dat zijn alleen berichten die je ons zelf stuurde. Mail ons via gala.apps11@gmail.com.
+Je hebt recht op inzage, verbetering, verwijdering, beperking en overdracht van gegevens die wij van je hebben. Dat zijn alleen berichten die je ons zelf stuurde. Mail ons via support@sunmoment.eu.
 
 **Bezwaar:** je mag altijd bezwaar maken tegen het gebruik van je gegevens op grond van gerechtvaardigd belang. Wil je niet dat je IP-adres naar Bright Sky of Bunny.net gaat? Dan kan de app helaas geen verwachting ophalen. Verwijder de app; dan stopt het meteen. Wil je je logboek niet meer delen met huisgenoten? Ontkoppel dan.
 

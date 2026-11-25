@@ -13,7 +13,7 @@ SunMoment è un’app per le famiglie, con o senza pannelli solari. Ti dice quan
 ## Chi è il titolare del trattamento?
 Gala Apps, impresa individuale nei Paesi Bassi, numero della Camera di Commercio (KvK) 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 Partita IVA (VAT): NL004472079B57.
-Domande sulla privacy: gala.apps11@gmail.com.
+Domande sulla privacy: support@sunmoment.eu.
 
 ## Cosa resta sul tuo telefono
 La lingua e il Paese, la località scelta, i pannelli, l’orientamento e l’inclinazione del tetto, gli elettrodomestici e le impostazioni del timer, le tue risposte a «La previsione di ieri era giusta?», le produzioni giornaliere che inserisci, i tuoi «Avviato» (a meno che tu non colleghi la tua famiglia, vedi sotto) e l’ultima previsione scaricata. In modalità off-grid restano sul telefono anche la tua batteria, il consumo giornaliero e il livello della batteria che inserisci. **Non c’è nessun account**: l’app non chiede nome, email, indirizzo o numero di telefono, non usa il GPS e non contiene pubblicità né software di analisi o di tracciamento. Su Android il backup sul cloud e il trasferimento da un telefono all’altro sono **disattivati** per questa app. Su iPhone e iPad iOS include i dati dell’app nel tuo backup personale (iCloud o il tuo computer), se lo hai attivato. Quel backup lo gestite tu e Apple; noi non vi abbiamo accesso. Telefono nuovo? In Impostazioni → Su un nuovo telefono crei tu stesso un file con le tue impostazioni e il tuo registro; contiene anche la tua località. La chiave della tua famiglia e il tuo acquisto non ci sono. L’app non invia quel file da nessuna parte: sei tu a scegliere dove va. È anche una copia leggibile dei tuoi dati. Oppure configura di nuovo l’app, il che richiede un minuto.
@@ -51,7 +51,7 @@ Le informazioni tecniche sono attive per impostazione predefinita. Le vedi per i
 **Fuori dall’Europa:** anche se vivi fuori dall’Europa, tutti i file meteo, dei prezzi e delle tariffe di rete sono conservati e distribuiti solo da server di Bunny.net nell’UE. Bunny.net (Slovenia) opera in base al nostro accordo sul trattamento dei dati.
 
 ## I tuoi diritti
-Puoi chiedere l’accesso, la rettifica, la cancellazione, la limitazione o la portabilità dei dati che abbiamo su di te (solo i messaggi che ci hai mandato). Contatto: gala.apps11@gmail.com.
+Puoi chiedere l’accesso, la rettifica, la cancellazione, la limitazione o la portabilità dei dati che abbiamo su di te (solo i messaggi che ci hai mandato). Contatto: support@sunmoment.eu.
 
 **Diritto di opposizione:** puoi sempre opporti a un trattamento basato sul legittimo interesse. Se non vuoi che il tuo indirizzo IP arrivi a Bright Sky o a Bunny.net, l’app non può scaricare una previsione; disinstallando l’app tutto si ferma subito. Non vuoi più condividere il tuo registro con la tua famiglia? Allora scollega.
 

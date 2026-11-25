@@ -13,7 +13,7 @@ SunMoment on sovellus kotitalouksille, joilla on aurinkopaneelit tai ei. Se kert
 ## Kuka vastaa tiedoista?
 Gala Apps, yksityinen elinkeinonharjoittaja Alankomaissa, Alankomaiden kauppakamarin (KvK) numero 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 Arvonlisäverotunniste (VAT): NL004472079B57.
-Tietosuojakysymykset: gala.apps11@gmail.com.
+Tietosuojakysymykset: support@sunmoment.eu.
 
 ## Mitä jää puhelimeesi
 Kielesi ja maasi, valitsemasi paikkakunta, paneelit, katon suunta ja kaltevuus, laitteet ja ajastinasetukset, vastauksesi kysymykseen ”Osuiko eilinen ennuste?”, syöttämäsi päivätuotot, ”Käynnistetty”-merkintäsi (paitsi jos yhdistät kotiväkesi, katso alla) sekä viimeksi ladattu ennuste. Off-grid-tilassa myös akkusi, kulutuksesi päivässä ja syöttämäsi akun varaustaso pysyvät puhelimessasi. **Tiliä ei ole**; sovellus ei kysy nimeä, sähköpostia, osoitetta eikä puhelinnumeroa, ei käytä GPS:ää, eikä siinä ole mainoksia eikä analytiikka- tai seurantaohjelmistoja. Androidissa pilvivarmuuskopiointi ja siirto puhelimesta toiseen ovat tässä sovelluksessa **pois päältä**. iPhonessa ja iPadissa iOS ottaa sovelluksen tiedot mukaan omaan varmuuskopioosi (iCloud tai tietokoneesi), jos varmuuskopiointi on päällä. Sitä varmuuskopiota hallitset sinä ja Apple; meillä ei ole siihen pääsyä. Uusi puhelin? Kohdassa Asetukset → Uuteen puhelimeen teet itse tiedoston, jossa ovat asetuksesi ja lokisi; siinä on myös paikkakuntasi. Kotiväkesi avain ja ostosi eivät ole siinä. Sovellus ei lähetä tiedostoa minnekään: sinä valitset, minne se menee. Se on myös luettava kopio tiedoistasi. Tai aseta sovellus uudelleen, mikä vie minuutin.
@@ -51,7 +51,7 @@ Tekniset tiedot ovat oletuksena mukana. Näet ne kokonaan ennen lähettämistä 
 **Euroopan ulkopuolella:** vaikka asuisit Euroopan ulkopuolella, kaikki sää-, hinta- ja siirtohintatiedostot säilytetään ja toimitetaan vain Bunny.netin EU:ssa olevilta palvelimilta. Bunny.net (Slovenia) toimii tietojenkäsittelysopimuksemme mukaisesti.
 
 ## Oikeutesi
-Voit pyytää pääsyä sinusta säilyttämiimme tietoihin (vain meille lähettämäsi viestit), niiden oikaisemista, poistamista, käsittelyn rajoittamista tai siirtämistä. Yhteystieto: gala.apps11@gmail.com.
+Voit pyytää pääsyä sinusta säilyttämiimme tietoihin (vain meille lähettämäsi viestit), niiden oikaisemista, poistamista, käsittelyn rajoittamista tai siirtämistä. Yhteystieto: support@sunmoment.eu.
 
 **Vastustamisoikeus:** voit aina vastustaa oikeutettuun etuun perustuvaa käsittelyä. Jos et halua IP-osoitteesi päätyvän Bright Skylle tai Bunny.netille, sovellus ei voi hakea ennustetta; sovelluksen poistaminen lopettaa sen heti. Etkö enää halua jakaa lokiasi kotiväkesi kanssa? Poista silloin yhteys.
 

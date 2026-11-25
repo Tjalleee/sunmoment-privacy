@@ -13,7 +13,7 @@ SunMoment est une appli pour les foyers, avec ou sans panneaux solaires. Elle vo
 ## Qui est responsable ?
 Gala Apps, entreprise individuelle aux Pays-Bas, numéro à la Chambre de commerce (KvK) 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 Numéro de TVA intracommunautaire : NL004472079B57.
-Questions sur la confidentialité : gala.apps11@gmail.com.
+Questions sur la confidentialité : support@sunmoment.eu.
 
 ## Ce qui reste sur votre téléphone
 Votre langue et votre pays, la ville choisie, vos panneaux, l’orientation et l’inclinaison de votre toit, vos appareils et vos réglages de départ différé, vos réponses à « La prévision d’hier était-elle juste ? », les productions du jour que vous saisissez, vos coches « Lancé » (sauf si vous reliez votre foyer, voir plus bas) et la dernière prévision téléchargée. Sans raccordement au réseau (mode autonome), votre batterie, votre consommation par jour et le niveau de batterie que vous saisissez restent aussi sur votre téléphone. Il n’y a **pas de compte** : l’appli ne demande ni nom, ni e-mail, ni adresse, ni numéro de téléphone, n’utilise pas le GPS, et ne contient ni publicité ni logiciel d’analyse ou de suivi. Sur Android, la sauvegarde dans le cloud et le transfert vers un autre téléphone sont **désactivés** pour cette appli. Sur iPhone et iPad, iOS inclut les données de l’appli dans votre propre sauvegarde (iCloud ou votre ordinateur), si vous l’avez activée. Cette sauvegarde est gérée par vous et par Apple ; nous n’y avons pas accès. Nouveau téléphone ? Dans Paramètres → Vers un nouveau téléphone, vous créez vous-même un fichier avec vos paramètres et votre journal ; il contient aussi votre ville. La clé de votre foyer et votre achat n’y figurent pas. L’appli n’envoie ce fichier nulle part : c’est vous qui choisissez où il va. C’est aussi une copie lisible de vos données. Ou configurez l’appli à nouveau, ce qui prend une minute.
@@ -51,7 +51,7 @@ Les infos techniques sont activées par défaut. Vous les voyez en entier avant 
 **Hors d’Europe :** même si vous vivez hors d’Europe, tous les fichiers météo, de prix et de tarifs de réseau sont stockés et fournis uniquement depuis des serveurs de Bunny.net situés dans l’UE. Bunny.net (Slovénie) agit selon notre accord de traitement des données.
 
 ## Vos droits
-Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou la portabilité des données que nous avons sur vous (uniquement les messages que vous nous avez envoyés). Contact : gala.apps11@gmail.com.
+Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou la portabilité des données que nous avons sur vous (uniquement les messages que vous nous avez envoyés). Contact : support@sunmoment.eu.
 
 **Droit d’opposition :** vous pouvez toujours vous opposer à un traitement fondé sur l’intérêt légitime. Si vous ne voulez pas que votre adresse IP parvienne à Bright Sky ou à Bunny.net, l’appli ne peut pas récupérer de prévision ; désinstaller l’appli y met fin aussitôt. Vous ne voulez plus partager votre journal avec votre foyer ? Déliez alors les téléphones.
 

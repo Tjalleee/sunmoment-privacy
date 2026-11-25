@@ -13,7 +13,7 @@ SunMoment is an app for households, with or without solar panels. It tells you w
 ## Who is responsible?
 Gala Apps, sole proprietorship in the Netherlands, Chamber of Commerce (KvK) number 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 VAT identification number: NL004472079B57.
-Privacy questions: gala.apps11@gmail.com.
+Privacy questions: support@sunmoment.eu.
 
 ## What stays on your phone
 Your language and country, chosen town, panels, roof direction and tilt, appliances and timer settings, your answers to "Was yesterday's forecast right?", the daily yields you enter, your "Started" ticks (unless you link your household, see below), and the last downloaded forecast. In off-grid mode, your battery, your daily use and the battery level you enter also stay on your phone. There is **no account**; the app asks no name, email, address or phone number, uses no GPS, and contains no ads and no analytics or tracking software. On Android, cloud backup and phone-to-phone transfer are **switched off** for this app. On iPhone and iPad, iOS includes the app's data in your own backup (iCloud or your computer) if you have backup switched on. You and Apple manage that backup; we have no access to it. New phone? Under Settings → Move to a new phone you make a file with your settings and your log yourself; it also contains your town. Your household's key and your purchase are not in it. The app does not send that file anywhere: you choose where it goes. It is also a readable copy of your data. Or set the app up again, which takes a minute.
@@ -51,7 +51,7 @@ The technical info is on by default. You see it in full before sending and can s
 **Outside Europe:** even if you live outside Europe, all weather, price and grid-tariff files are stored and delivered only from Bunny.net servers in the EU. Bunny.net (Slovenia) works under our data processing agreement.
 
 ## Your rights
-You can ask for access to, correction, deletion, restriction or transfer of the data we hold about you (only messages you sent us). Contact: gala.apps11@gmail.com.
+You can ask for access to, correction, deletion, restriction or transfer of the data we hold about you (only messages you sent us). Contact: support@sunmoment.eu.
 
 **Right to object:** you can always object to processing based on legitimate interest. If you do not want your IP address to reach Bright Sky or Bunny.net, the app cannot fetch a forecast; uninstalling the app stops it at once. No longer want to share your log with your household? Then unlink.
 

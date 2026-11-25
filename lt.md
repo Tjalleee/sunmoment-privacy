@@ -13,7 +13,7 @@ SunMoment – tai programėlė namų ūkiams su saulės moduliais arba be jų. J
 ## Kas yra duomenų valdytojas?
 Gala Apps, individuali įmonė (vienasmenis verslas) Nyderlanduose, Nyderlandų prekybos rūmų (KvK) numeris 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 PVM mokėtojo kodas (VAT): NL004472079B57.
-Klausimai dėl privatumo: gala.apps11@gmail.com.
+Klausimai dėl privatumo: support@sunmoment.eu.
 
 ## Kas lieka jūsų telefone
 Jūsų kalba ir šalis, pasirinkta vietovė, moduliai, stogo kryptis ir polinkis, prietaisai ir laikmačio nustatymai, jūsų atsakymai į klausimą „Ar vakarykštė prognozė pasitvirtino?“, jūsų įvesta dienos gamyba, jūsų žymos „Įjungta“ (nebent susiejate namiškius, žr. toliau) ir paskutinė atsisiųsta prognozė. Jei naudojate autonominę sistemą (be tinklo), telefone lieka ir jūsų akumuliatoriaus duomenys, paros suvartojimas ir įvesta akumuliatoriaus įkrova. **Paskyros nėra**; programėlė neklausia vardo, el. pašto, adreso ar telefono numerio, nenaudoja GPS ir neturi reklamų, analitikos ar sekimo programinės įrangos. Android telefonuose atsarginė kopija debesyje ir perkėlimas iš telefono į telefoną šiai programėlei **išjungti**. iPhone ir iPad įrenginiuose iOS įtraukia programėlės duomenis į jūsų pačių atsarginę kopiją (iCloud arba jūsų kompiuteryje), jei ją esate įjungę. Tą atsarginę kopiją tvarkote jūs ir Apple; mes prie jos prieigos neturime. Naujas telefonas? Skiltyje Nustatymai → Į naują telefoną patys susikuriate failą su savo nustatymais ir žurnalu; jame yra ir jūsų gyvenvietė. Rakto, kuriuo susiejate namiškius, ir jūsų pirkinio jame nėra. Programėlė to failo niekur nesiunčia: kur jis keliaus, renkatės jūs. Tai taip pat skaitoma jūsų duomenų kopija. Arba nustatykite programėlę iš naujo, tai užtrunka minutę.
@@ -51,7 +51,7 @@ Techninė informacija įjungta pagal numatytuosius nustatymus. Prieš siųsdami 
 **Už Europos ribų:** net jei gyvenate už Europos ribų, visi orų, kainų ir tinklo tarifų failai saugomi ir pristatomi tik iš Bunny.net serverių ES. Bunny.net (Slovėnija) veikia pagal mūsų duomenų tvarkymo sutartį.
 
 ## Jūsų teisės
-Galite prašyti susipažinti su duomenimis, kuriuos apie jus turime (tik jūsų mums atsiųstos žinutės), juos ištaisyti, ištrinti, apriboti jų tvarkymą arba perkelti. Kontaktai: gala.apps11@gmail.com.
+Galite prašyti susipažinti su duomenimis, kuriuos apie jus turime (tik jūsų mums atsiųstos žinutės), juos ištaisyti, ištrinti, apriboti jų tvarkymą arba perkelti. Kontaktai: support@sunmoment.eu.
 
 **Teisė nesutikti:** visada galite nesutikti su tvarkymu, grindžiamu teisėtu interesu. Jei nenorite, kad jūsų IP adresas pasiektų Bright Sky ar Bunny.net, programėlė negalės gauti prognozės; pašalinus programėlę tai iš karto nutrūksta. Nebenorite dalytis žurnalu su namiškiais? Tada atsiekite.
 

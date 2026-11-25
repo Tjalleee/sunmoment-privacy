@@ -13,7 +13,7 @@ SunMoment är en app för hushåll, med eller utan solceller. Den talar om när 
 ## Vem är personuppgiftsansvarig?
 Gala Apps, enskild firma i Nederländerna, nummer i det nederländska handelsregistret (KvK) 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 Momsregistreringsnummer: NL004472079B57.
-Frågor om integritet: gala.apps11@gmail.com.
+Frågor om integritet: support@sunmoment.eu.
 
 ## Vad stannar på din telefon
 Ditt språk och land, orten du har valt, dina paneler, takets riktning och lutning, dina apparater och timerinställningar, dina svar på ”Stämde gårdagens väderprognos?”, den dagsproduktion du själv fyller i, dina markeringar ”Startad” (utom om du kopplar ihop ditt hushåll, se nedan) och den senast hämtade väderprognosen. Är du off-grid stannar också ditt batteri, din förbrukning per dag och den batterinivå du fyller i på din telefon. Det finns **inget konto**. Appen frågar inte efter namn, e-postadress, adress eller telefonnummer, använder inte GPS och innehåller ingen reklam och ingen analys- eller spårningsprogramvara. På Android är säkerhetskopiering i molnet och överföring från telefon till telefon **avstängda** för den här appen. På iPhone och iPad tar iOS med appens data i din egen säkerhetskopia (iCloud eller din dator), om du har den påslagen. Den säkerhetskopian hanteras av dig och Apple; vi kommer inte åt den. Ny telefon? Under Inställningar → Till en ny telefon gör du själv en fil med dina inställningar och din logg; den innehåller också din ort. Ditt hushålls nyckel och ditt köp finns inte med. Appen skickar inte filen någonstans: du väljer själv vart den ska. Den är också en läsbar kopia av dina data. Eller ställ in appen igen, det tar en minut.
@@ -51,7 +51,7 @@ Den tekniska infon är på som standard. Du ser den i sin helhet innan du skicka
 **Utanför Europa:** även om du bor utanför Europa lagras och levereras alla väder-, pris- och nättariffiler bara från Bunny.net-servrar i EU. Bunny.net (Slovenien) arbetar enligt vårt personuppgiftsbiträdesavtal.
 
 ## Dina rättigheter
-Du kan begära tillgång till, rättelse, radering, begränsning eller överföring av de uppgifter vi har om dig (bara meddelanden som du har skickat till oss). Kontakt: gala.apps11@gmail.com.
+Du kan begära tillgång till, rättelse, radering, begränsning eller överföring av de uppgifter vi har om dig (bara meddelanden som du har skickat till oss). Kontakt: support@sunmoment.eu.
 
 **Rätt att invända:** du kan alltid invända mot behandling som grundar sig på berättigat intresse. Vill du inte att din IP-adress når Bright Sky eller Bunny.net kan appen inte hämta någon väderprognos; avinstallerar du appen upphör det direkt. Vill du inte längre dela din logg med ditt hushåll? Koppla då från.
 

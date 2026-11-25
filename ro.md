@@ -13,7 +13,7 @@ SunMoment este o aplicație pentru gospodării, cu sau fără panouri solare. Î
 ## Cine este operatorul?
 Gala Apps, întreprindere individuală în Țările de Jos, număr la Camera de Comerț (KvK) 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 Cod de înregistrare în scopuri de TVA: NL004472079B57.
-Întrebări despre confidențialitate: gala.apps11@gmail.com.
+Întrebări despre confidențialitate: support@sunmoment.eu.
 
 ## Ce rămâne pe telefonul tău
 Limba și țara ta, localitatea aleasă, panourile, orientarea și înclinarea acoperișului, aparatele și setările temporizatorului, răspunsurile tale la „A fost corectă prognoza de ieri?”, producțiile zilnice pe care le introduci, bifele tale „Pornit” (cu excepția cazului în care îți conectezi familia, vezi mai jos) și ultima prognoză descărcată. În modul off-grid, bateria ta, consumul tău zilnic și nivelul bateriei pe care îl introduci rămân și ele pe telefon. **Nu există cont**; aplicația nu cere nume, e-mail, adresă sau număr de telefon, nu folosește GPS și nu conține reclame și niciun software de analiză sau de urmărire. Pe Android, backupul în cloud și transferul de pe un telefon pe altul sunt **dezactivate** pentru această aplicație. Pe iPhone și iPad, iOS include datele aplicației în backupul tău (iCloud sau computerul tău), dacă l-ai activat. Acel backup îl gestionați tu și Apple; noi nu avem acces la el. Telefon nou? În Setări → Pe un telefon nou îți faci singur un fișier cu setările și jurnalul tău; în el este și localitatea ta. Cheia familiei tale și achiziția ta nu sunt în el. Aplicația nu trimite acest fișier nicăieri: tu alegi unde ajunge. Este și o copie lizibilă a datelor tale. Sau configurează aplicația din nou, ceea ce durează un minut.
@@ -51,7 +51,7 @@ Informațiile tehnice sunt pornite implicit. Le vezi complet înainte de trimite
 **În afara Europei:** chiar dacă locuiești în afara Europei, toate fișierele meteo, de prețuri și de tarife de rețea sunt stocate și livrate doar de pe servere Bunny.net din UE. Bunny.net (Slovenia) lucrează conform acordului nostru de prelucrare a datelor.
 
 ## Drepturile tale
-Poți cere accesul la datele pe care le avem despre tine (doar mesajele pe care ni le-ai trimis), rectificarea, ștergerea, restricționarea prelucrării sau portabilitatea lor. Contact: gala.apps11@gmail.com.
+Poți cere accesul la datele pe care le avem despre tine (doar mesajele pe care ni le-ai trimis), rectificarea, ștergerea, restricționarea prelucrării sau portabilitatea lor. Contact: support@sunmoment.eu.
 
 **Dreptul la opoziție:** te poți opune oricând prelucrării bazate pe interesul legitim. Dacă nu vrei ca adresa ta IP să ajungă la Bright Sky sau la Bunny.net, aplicația nu poate obține o prognoză; dezinstalarea aplicației oprește imediat totul. Nu mai vrei să împarți jurnalul cu familia? Atunci deconectează-te.
 

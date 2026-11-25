@@ -6,7 +6,7 @@ lang: de
 
 # SunMoment — Fragen
 
-Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der App: Einstellungen → Hilfe und Infos → Feedback & Hilfe. Du kannst auch mailen: gala.apps11@gmail.com.
+Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der App: Einstellungen → Hilfe und Infos → Feedback & Hilfe. Du kannst auch mailen: support@sunmoment.eu.
 
 ## Die Benachrichtigung kommt nicht
 

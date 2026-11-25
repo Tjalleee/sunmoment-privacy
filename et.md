@@ -13,7 +13,7 @@ SunMoment on äpp kodudele, päikesepaneelidega või ilma. See ütleb, millal on
 ## Kes vastutab?
 Gala Apps, füüsilisest isikust ettevõtja Madalmaades, Madalmaade kaubanduskoja (KvK) registrinumber 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 Käibemaksukohustuslase number (VAT): NL004472079B57.
-Privaatsusküsimused: gala.apps11@gmail.com.
+Privaatsusküsimused: support@sunmoment.eu.
 
 ## Mis jääb sinu telefoni
 Sinu keel ja riik, valitud asukoht, paneelid, katuse suund ja kalle, seadmed ja taimeri seaded, sinu vastused küsimusele „Kas eilne prognoos pidas paika?“, sinu sisestatud päevatoodangud, sinu „Käivitatud“-märked (välja arvatud siis, kui ühendad oma pere, vt allpool) ja viimati alla laaditud prognoos. Off-grid-režiimis jäävad sinu telefoni ka sinu aku, päevane tarbimine ja aku laetuse tase, mille sisestad. **Kontot pole**; äpp ei küsi nime, e-posti, aadressi ega telefoninumbrit, ei kasuta GPS-i ning selles pole reklaame ega analüüsi- või jälgimistarkvara. Androidis on pilvevarundus ja ülekanne telefonist telefoni selle äpi jaoks **välja lülitatud**. iPhone'is ja iPadis lisab iOS äpi andmed sinu enda varukoopiasse (iCloud või sinu arvuti), kui sul on varundus sisse lülitatud. Seda varukoopiat haldad sina ja Apple; meil pole sellele ligipääsu. Uus telefon? Menüüs Seaded → Uude telefoni peale teed ise faili oma seadete ja logiga; selles on ka sinu elukoht. Sinu pere võtit ja sinu ostu selles pole. Äpp ei saada seda faili kuhugi: sina valid, kuhu see läheb. See on ka sinu andmete loetav koopia. Või seadista äpp uuesti, see võtab minuti.
@@ -51,7 +51,7 @@ Tehniline teave on vaikimisi sees. Näed seda enne saatmist täielikult ning saa
 **Väljaspool Euroopat:** ka siis, kui elad väljaspool Euroopat, hoitakse ja edastatakse kõiki ilma-, hinna- ja võrgutasufaile ainult Bunny.neti serveritest ELis. Bunny.net (Sloveenia) tegutseb meie andmetöötluslepingu alusel.
 
 ## Sinu õigused
-Võid küsida juurdepääsu andmetele, mida me sinu kohta hoiame (ainult sõnumid, mille oled meile saatnud), samuti nende parandamist, kustutamist, töötlemise piiramist või ülekandmist. Kontakt: gala.apps11@gmail.com.
+Võid küsida juurdepääsu andmetele, mida me sinu kohta hoiame (ainult sõnumid, mille oled meile saatnud), samuti nende parandamist, kustutamist, töötlemise piiramist või ülekandmist. Kontakt: support@sunmoment.eu.
 
 **Õigus esitada vastuväiteid:** võid alati esitada vastuväite õigustatud huvil põhinevale töötlemisele. Kui sa ei soovi, et sinu IP-aadress jõuaks Bright Sky või Bunny.netini, ei saa äpp prognoosi laadida; äpi eemaldamine lõpetab selle kohe. Ei soovi enam oma logi perega jagada? Siis katkesta ühendus.
 

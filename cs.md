@@ -13,7 +13,7 @@ SunMoment je aplikace pro domácnosti, se solárními panely i bez nich. Řekne 
 ## Kdo je správce?
 Gala Apps, fyzická osoba podnikající (sole proprietorship) v Nizozemsku, číslo v obchodním rejstříku (KvK) 87752131, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 DIČ pro DPH (VAT): NL004472079B57.
-Dotazy k ochraně osobních údajů: gala.apps11@gmail.com.
+Dotazy k ochraně osobních údajů: support@sunmoment.eu.
 
 ## Co zůstává ve vašem telefonu
 Váš jazyk a země, zvolené místo, panely, orientace a sklon střechy, spotřebiče a nastavení časovače, vaše odpovědi na „Seděla včerejší předpověď?“, denní výroba, kterou zadáte, vaše označení „Zapnuto“ (pokud nepropojíte domácnost, viz níže) a poslední stažená předpověď. V ostrovním režimu (bez sítě) zůstávají v telefonu i vaše baterie, denní spotřeba a stav baterie, který zadáte. Neexistuje **žádný účet**; aplikace se neptá na jméno, e-mail, adresu ani telefonní číslo, nepoužívá GPS a neobsahuje žádné reklamy ani analytický či sledovací software. V Androidu jsou zálohování do cloudu a přenos z telefonu do telefonu pro tuto aplikaci **vypnuté**. Na iPhonu a iPadu zahrne iOS data aplikace do vaší vlastní zálohy (iCloud nebo počítač), pokud ji máte zapnutou. Tuto zálohu spravujete vy a Apple; my k ní přístup nemáme. Nový telefon? V Nastavení → Na nový telefon si sami vytvoříte soubor se svým nastavením a deníkem; je v něm i vaše obec. Klíč vaší domácnosti a váš nákup v něm nejsou. Aplikace tento soubor nikam neposílá: kam půjde, rozhodujete vy. Je to také čitelná kopie vašich údajů. Nebo aplikaci nastavte znovu, zabere to minutu.
@@ -51,7 +51,7 @@ Technické údaje jsou ve výchozím stavu zapnuté. Před odesláním je vidít
 **Mimo Evropu:** i když žijete mimo Evropu, jsou všechny soubory s počasím, cenami a síťovými tarify uloženy a doručovány pouze ze serverů Bunny.net v EU. Bunny.net (Slovinsko) postupuje podle naší smlouvy o zpracování osobních údajů.
 
 ## Vaše práva
-Můžete požádat o přístup, opravu, výmaz, omezení zpracování nebo přenesení údajů, které o vás máme (jen zprávy, které jste nám poslali). Kontakt: gala.apps11@gmail.com.
+Můžete požádat o přístup, opravu, výmaz, omezení zpracování nebo přenesení údajů, které o vás máme (jen zprávy, které jste nám poslali). Kontakt: support@sunmoment.eu.
 
 **Právo vznést námitku:** proti zpracování na základě oprávněného zájmu můžete vždy vznést námitku. Pokud nechcete, aby se vaše IP adresa dostala k Bright Sky nebo Bunny.net, aplikace nemůže stáhnout předpověď; odinstalováním aplikace to okamžitě skončí. Už nechcete sdílet svůj záznam s domácností? Pak se odpojte.
 
