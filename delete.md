@@ -6,7 +6,7 @@ lang: en
 
 # Delete your SunMoment data
 
-*SunMoment by Gala Apps · 12 November 2026*
+*SunMoment by Gala Apps · 27 November 2026*
 
 SunMoment has **no account**. Almost everything stays on your own phone, so
 in most cases you delete it yourself, at once. This page shows how, per kind
@@ -28,19 +28,36 @@ phone; uninstalling the app or clearing its data removes all houses. If you link
 your house's settings are also stored, encrypted, at Bunny.net (see
 section 2).
 
-- **Android:** uninstall SunMoment, or choose Settings → Apps → SunMoment →
-  Storage → Clear data.
+- **Linked your household?** Then first tap Settings → App → Household →
+  **Unlink** in the app (see section 2). Uninstall the app after that.
+- **In the app:** Settings → App → **Erase everything and start over**.
+  This erases your settings and logs on this phone and also takes it out of
+  your household. The app stays; your purchase and your trial stay.
+- **Android:** uninstall SunMoment, or in your phone's settings choose
+  Settings → Apps → SunMoment → Storage → Clear data.
 - **iPhone and iPad:** delete the app. An older iCloud backup can still hold
   the app's data; delete that backup in your device's settings (Settings →
   your name → iCloud → Manage storage → Backups).
+  Only the key of your household link and the codes of linked devices then
+  stay in the keychain of your iPhone or iPad (on that device only, never in
+  a backup). To erase them too, first choose Settings → App → New phone →
+  **Erase everything and start over** in the app, before you delete it. If
+  you install the app again, it erases them when it first starts.
 
-This deletes it immediately. Nothing is kept.
+This deletes it immediately. Nothing is kept, except what is listed above
+for iPhone and iPad and files you saved yourself (below).
 
-**Files you made yourself:** a file from Settings → Move to a new phone, a
+**Files you made yourself:** a file from Settings → App → New phone, a
 month picture you shared, a calendar file (.ics) of a run or your log as a
 spreadsheet (CSV) is wherever you put it (for example your mail,
 a cloud drive or Files). The app never sends these to us. Delete them there
 yourself; we cannot reach them.
+
+**Automatic backup (Android):** if you turned it on, the files
+`sunmoment-backup-<date>.json` and `sunmoment-voor-overzetten-<date>.json` stay in the folder you chose, also after you
+uninstall the app or clear its data. Delete them there yourself, for example
+with your Files app. Turning off Settings → App → New phone → Automatic
+backup stops new copies but does not delete these files.
 
 ## 2. Household sync (only if you linked your household)
 
@@ -50,11 +67,16 @@ appliances and timers, contract and prices, heat pump, grid company and car) is
 stored at Bunny.net (in the EU) on our behalf. Nobody but the linked phones
 can read it.
 
-- In the app: Settings → Household → **Unlink**. Your block is deleted from
-  the server at once.
+- In the app: Settings → App → Household → **Unlink**. If your phone is
+  online, your block is deleted from the server at once. Without internet,
+  this happens the next time you open the app with internet. So uninstall
+  the app only after that.
 - Already uninstalled the app without unlinking? A block that is not updated
-  for **90 days** is deleted automatically. Want it gone sooner? Email us
-  (see section 4).
+  for **90 days** is deleted automatically. We cannot delete it sooner:
+  the block has no name and is encrypted, so without the app we cannot tell
+  which block is yours. If you install the app again and link again, your
+  phone gets a new block; the old block disappears after the 90 days.
+  Never send us your pairing code: it holds the key.
 - If a household member took over your settings (with the button for that),
   they are now the settings on their phone. Only they can delete them, on
   their phone (see section 1).
@@ -67,10 +89,10 @@ earlier (see section 4); we do so within one month.
 
 ## 4. How to send a deletion request
 
-Email **support@sunmoment.eu** with the subject "Delete my data". Tell us which
-data (for example "my feedback messages", or "my household block" and the
-date you last used the app). We reply within one month. We do not need your
-name, only enough to find your message or block.
+Email **support@sunmoment.earth** with the subject "Delete my data". Tell us which
+data (for example "my feedback messages"). We reply within one month. We
+do not need your name, only enough to find your message. You delete your
+household block yourself in the app (see section 2).
 
 ## 5. What is kept
 

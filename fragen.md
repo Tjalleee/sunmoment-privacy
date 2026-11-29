@@ -6,36 +6,36 @@ lang: de
 
 # SunMoment — Fragen
 
-Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der App: Einstellungen → Hilfe und Infos → Feedback & Hilfe. Du kannst auch mailen: support@sunmoment.eu.
+Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der App: Einstellungen → Hilfe und Infos → Feedback & Hilfe. Du kannst auch mailen: support@sunmoment.earth.
 
 ## Die Benachrichtigung kommt nicht
 
-- Die App schickt nur an Tagen eine Benachrichtigung, an denen es sich lohnt: an einem sonnigen Tag oder bei günstigen Stunden. An einem grauen Tag bleibt es still. Wie oft du eine bekommst, wählst du unter Einstellungen → Benachrichtigungen.
+- Die App schickt nur an Tagen eine Benachrichtigung, an denen es sich lohnt: an einem sonnigen Tag oder bei günstigen Stunden. An einem grauen Tag bleibt es still. Wie oft du eine bekommst, wählst du unter Einstellungen → Benachrichtigungen und Zuhause.
 - Prüfe, ob Benachrichtigungen an sind: Einstellungen deines Handys → Apps → SunMoment → Benachrichtigungen.
 - Android schränkt Apps ein, die du länger nicht öffnest. Öffne SunMoment ab und zu. Wähle unter Einstellungen deines Handys → Apps → SunMoment → Akku „Nicht eingeschränkt“.
 - Samsung: Nimm SunMoment aus „Apps im Standby“. Xiaomi: Schalte „Autostart“ ein.
 - Hält dein Handy Apps zurück? Ein pausiertes Arbeitsprofil (Android), der Fokusmodus (Android) und die Bildschirmzeit (iPhone) können Benachrichtigungen zurückhalten. Prüfe dort, ob SunMoment weiterarbeiten darf.
 - Sind fünf Benachrichtigungen ohne Tippen vergangen, und du hast die App nicht geöffnet? Dann wird die App von selbst still, damit sie nicht weiter stört. Die letzte Benachrichtigung sagt das. Öffne die App einmal, dann kommen sie wieder.
 - Die App zeigt für jeden Tag, warum eine Benachrichtigung kam oder nicht: Einstellungen → Hilfe und Infos → Feedback & Hilfe → Hinweis kommt nicht.
-- Deine Testphase ist vorbei und du hast nicht gekauft? Dann hören die Benachrichtigungen und das Widget auf.
+- Dein Testzeitraum ist vorbei und du hast nicht gekauft? Dann hören die Benachrichtigungen und das Widget auf. Kannst du es nicht bezahlen? Tippe unter dem Kaufknopf auf „Kannst du es gerade nicht bezahlen? Nutze SunMoment kostenlos.“ Dann bekommst du alles, auf diesem Handy.
 
-## Wie funktioniert die Testphase?
+## Wie funktioniert der Testzeitraum?
 
-- Auf Android: Die Testphase dauert mindestens 21 Tage. Graue Tage zählen nicht mit, deshalb dauert sie in einer grauen Zeit länger, höchstens 60 Tage.
-- Auf iPhone und iPad: Die Testphase dauert 21 Tage, ab dem Tag, an dem du sie selbst startest.
-- Du zahlst nie automatisch. Nach der Testphase entscheidest du, ob du kaufst. Du zahlst einmal; es gibt kein Abo.
+- Du testest 21 Tage lang alles kostenlos, auch an grauen Tagen. Danach zahlst du einmal, oder du nutzt die App kostenlos weiter.
+- Auf Android beginnt der Testzeitraum, wenn du die App eingerichtet hast. Auf iPhone und iPad startest du ihn selbst.
+- Du zahlst nie automatisch. Nach dem Testzeitraum entscheidest du, ob du kaufst. Du zahlst einmal; es gibt kein Abo.
 
 ## Was kostet es?
 
-- Die Installation und die Testphase sind kostenlos. Danach kannst du die Vollversion einmal kaufen. Es gibt kein Abo, und du zahlst nie automatisch.
-- Der Preis steht in der App unter Einstellungen → SunMoment Vollversion und im Store. Du siehst ihn immer, bevor du kaufst.
+- Die Installation und der Testzeitraum sind kostenlos. Danach kannst du die Vollversion einmal kaufen. Es gibt kein Abo, und du zahlst nie automatisch.
+- Der Preis steht in der App unter Einstellungen → SunMoment Vollversion, und im Store. Du siehst ihn immer, bevor du kaufst.
 - Nicht zufrieden? Innerhalb von 14 Tagen bekommst du dein Geld zurück. Auf Android: Schick uns eine Nachricht über Einstellungen → Hilfe und Infos → Feedback & Hilfe. Auf iPhone und iPad: Beantrage es bei Apple (reportaproblem.apple.com).
 - Auf Android kannst du in den ersten 48 Stunden nach dem Kauf auch selbst bei Google Play fragen (play.google.com, im Bestellverlauf: „Problem melden“). Google entscheidet dann selbst. Nach 48 Stunden verweist Google an uns: Schick uns dann eine Nachricht, innerhalb der 14 Tage zahlen wir zurück.
 
 ## Muss mein Mitbewohner auch zahlen?
 
-- Ja. Ein Kauf gilt für ein Handy; wer mit dir wohnt, kauft selbst, auf dem eigenen Handy.
-- Verbinden (Einstellungen → Haushalt) teilt, was ihr gestartet habt, und die Einstellungen eures Hauses. Den Kauf teilt es nicht.
+- Ja. Ein Kauf gehört zu deinem Google- oder Apple-Konto. Wer mit dir wohnt und ein eigenes Konto hat, kauft selbst.
+- Verbinden (Einstellungen → App → Haushalt) teilt, was ihr gestartet habt, und die Einstellungen eures Hauses. Den Kauf teilt es nicht.
 - Die Familienfreigabe von Apple ist aus. Auch die Familienmediathek von Google Play teilt keine Käufe in einer App.
 - Für jemand anderen kaufen, als Geschenk, geht also nicht. Die andere Person kauft selbst, auf dem eigenen Handy.
 
@@ -62,21 +62,22 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 ## Wie rechnet die App die Ersparnis aus?
 
 - Zu jedem Durchgang gehören drei Zahlen. „Verbraucht“: was das Gerät in dem Durchgang verbraucht. „Von deinem Dach“: der Teil davon, der in dem Moment von deinen Modulen kam. „Zusätzlich durch den Zeitpunkt“: was du mehr von deinem Dach genutzt hast als zu einem gewöhnlichen Zeitpunkt am Tag.
-- Nur dieses Zusätzliche zählt als Ersparnis. In Geld: zusätzliche kWh × der Unterschied zwischen deinem Strompreis und dem, was du fürs Einspeisen bekommst.
+- Nur dieses Zusätzliche zählt als Ersparnis. In Geld: zusätzliche kWh × der Unterschied zwischen deinem Strompreis und dem, was du fürs Einspeisen bekommst (plus deine Einspeisekosten, wenn du sie einträgst).
 - Die Rechnung steht in der App: Tippe neben einem Betrag auf das kleine i („So rechnen wir“).
 
 ## Ich bin zu spät, oder es ist ein grauer Tag
 
 - Zu spät für den geplanten Moment? Steht da „Schaltest du ihn jetzt ein, läuft er … mit Sonne“, lohnt es sich noch. Steht da „Zu spät für einen Durchgang mit Sonne“, ist der Moment vorbei.
-- Tippen vergessen? Tippe trotzdem auf „Gestartet“ und korrigiere danach die Zeit mit „Zeit ändern“.
-- Grauer Tag und das Geschirr muss trotzdem? Die App nennt die Stunden mit der meisten Sonne heute. Was warten kann, hebst du für den Tag auf, den die App nennt.
+- Tippen vergessen? Tippe beim Gerät auf „Andere Zeit“ und wähle „Zu einer anderen Zeit gestartet“. Das geht auch, wenn dort „Vorbei“ steht. Schon markiert, aber zu einer anderen Zeit? Korrigiere sie mit „Zeit ändern“.
+- Grauer Tag und das Geschirr muss trotzdem? Kommt ein sonnigerer Tag, nennt die App diesen Tag; was warten kann, hebst du dafür auf. Ist kein besserer Tag in Sicht, nennt die App oft die sonnigsten Stunden von heute. Gibt es heute zu wenig Sonne, sagt die App das.
 
 ## Was bleibt kostenlos?
 
-- Mit Solarmodulen: Die Übersicht von heute bleibt kostenlos.
+- Mit Solarmodulen: Der sonnigste Moment von heute bleibt kostenlos, und auch deine Übersicht, was du schon gespart hast.
 - Ohne Module, mit günstigen Stunden oder Stundenpreisen: Die Zeile „Heute günstig“ bleibt kostenlos. Mit Stundenpreisen auch „Morgen günstig“, sobald die Preise für morgen da sind (meist im Laufe des Nachmittags oder Abends).
 - Ohne Module und den ganzen Tag derselbe Preis: Alles bleibt kostenlos.
 - Der Kauf gibt dir: deinen Plan mit Timer-Zeiten, Benachrichtigungen, morgen und die nächsten Tage, das Widget, Auto und Boiler.
+- Kannst du nach dem Testzeitraum nicht bezahlen? Mit einem Tippen nutzt du SunMoment kostenlos, mit allem, auf diesem Handy. Geht es dir später besser? Dann kannst du kaufen oder ein Trinkgeld geben (Einstellungen → SunMoment Vollversion).
 
 ## Ich habe schon eine App für meinen Wechselrichter
 
@@ -90,10 +91,11 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 - Nein. SunMoment sagt, wann. Du schaltest das Gerät ein oder stellst den Timer an der Maschine.
 - Die App steuert keine Geräte, smarten Steckdosen oder Batterien. So läuft sie ohne Konto und mit jeder Maschine, auch einer alten.
 - Hast du eine smarte Steckdose oder ein eigenes System im Haus? Dann kannst du die Zeit aus SunMoment dort selbst einstellen. Das klappt nur bei einem Gerät, das von selbst startet, wenn es Strom bekommt.
-- Lieber im Kalender? Tippe bei einem Durchgang auf „Andere Zeit“ und wähle „Zum Kalender hinzufügen“. Dafür brauchst du kein Konto.
+- Lieber im Kalender? Tippe bei einem Durchgang auf „Andere Zeit“ und wähle „Zum Kalender hinzufügen“ (auf iPhone und iPad: „Als Kalenderdatei teilen“). Dafür brauchst du kein Konto.
 
 ## Meine Energie-App nennt andere Stunden oder Preise
 
+- Ein dynamischer Vertrag in den Niederlanden? Niederländische Stundenpreise sind noch nicht in der App. An sonnigen Tagen zeigen deine Sonne und die günstigen Stunden meist auf denselben Nachmittag. Schau für die günstigen Stunden in die App deines Anbieters. Willst du sie in SunMoment? Sag es uns in der App (Einstellungen → Hilfe und Infos → Feedback & Hilfe).
 - Hast du eine Solaranlage? Dann plant SunMoment zuerst nach deiner eigenen Sonne: In sonnigen Stunden ist dein eigener Strom am günstigsten. Die App deines Anbieters schaut nur auf den Preis. Deshalb kann SunMoment eine andere Stunde nennen.
 - Bei Stundenpreisen rechnet SunMoment mit dem Börsenpreis. Dein Anbieter rechnet Steuern und Abgaben und seinen eigenen Aufschlag dazu. Die Beträge in der App deines Anbieters sind deshalb höher. Die günstigste Stunde bleibt fast immer dieselbe Stunde.
 - Willst du in SunMoment sehen, was ein Durchgang dich kostet? Gib deine Steuern und den Aufschlag ein unter Einstellungen → Strom und Preis → „Dein eigener Preis pro kWh“. Das Feld gibt es bei Stundenpreisen in Euro oder dänischen Kronen.
@@ -104,13 +106,14 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 
 - Gehe zu Einstellungen → SunMoment Vollversion und tippe auf „Schon gekauft? Kauf wiederherstellen.“
 - Das Handy muss mit demselben Google- oder Apple-Konto angemeldet sein, mit dem du gekauft hast.
-- Ein Kauf gilt für ein Konto. Für jemanden in deinem Haushalt mit eigenem Konto: Kaufe auf diesem Handy.
+- Ein Kauf gehört zu deinem Google- oder Apple-Konto. Wer mit dir wohnt und ein eigenes Konto hat, kauft selbst.
 
 ## Ich habe ein neues Handy
 
-- Auf dem alten Handy: Einstellungen → Auf ein neues Handy. Du erstellst eine Datei mit deinen Einstellungen und deinem Protokoll. Schicke sie an dich selbst.
+- Auf dem alten Handy: Einstellungen → App → Neues Handy. Du erstellst eine Datei mit deinen Einstellungen und deinem Protokoll. Schicke sie an dich selbst.
 - Auf dem neuen Handy: Öffne die Datei an derselben Stelle in der App.
 - Drei Dinge kommen nicht mit, die machst du neu: Benachrichtigungen erlauben, den Kauf wiederherstellen und deinen Haushalt verbinden. Nach dem Einlesen listet die App sie für dich auf.
+- Hast du „Kostenlos nutzen“ gewählt? Das kommt nicht mit; auf dem neuen Handy ist es wieder ein Tippen.
 
 ## Warum plant die App den Trockner nie nachts?
 
@@ -125,7 +128,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 ## Die Vorhersage hat nicht gestimmt
 
 - Die App rechnet den Wetterbericht in Strom von deinen Modulen um. Ein Wetterbericht ist nie genau: eine Wolke, die anders zieht, Nebel oder Staub machen einen Unterschied.
-- Sag es der App, dann lernt sie daraus. Unter Einstellungen → Ort und Solaranlage → Module und Speicher → Mehr Details fragt die App manchmal: „Hat gestern gestimmt?“ Wähl „Zu optimistisch“, „Hat gestimmt“ oder „Zu pessimistisch“.
+- Sag es der App, dann lernt sie daraus. Auf „Heute“ fragt die App manchmal: „Hat es gestern gestimmt?“ Wähl „Zu sonnig vorhergesagt“, „Hat gestimmt“ oder „Zu trüb vorhergesagt“. Diese Frage findest du auch unter Einstellungen → Ort und Solaranlage → Module und Speicher → Mehr Details.
 - Weißt du es genau? Wähl Mehr → Deine Ersparnis → „Stimmt die Schätzung? Trag den Ertrag von gestern ein“ und trag die kWh ein (sie stehen in der App deines Wechselrichters). Die App passt ihre Schätzung damit an; die letzten Tage zählen am meisten.
 - Welchen Wetterdienst die App nutzt, steht unter Einstellungen → Hilfe und Infos → Datenschutz & Quellen.
 
@@ -135,13 +138,27 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 - Später herausgefunden? Ändere es unter Einstellungen → Ort und Solaranlage. Die Watt pro Modul stehen im Angebot (zum Beispiel 430 Watt).
 - Gehören die Module deinem Vermieter? Kommt ihr Strom über deinen eigenen Zähler, funktioniert die App genauso. Frag deinen Vermieter, wie viele Module es sind. Geht ihr Strom an den Zähler des Hauses, zum Beispiel für Flur oder Aufzug? Dann nutzt du ihn nicht selbst. Antworte dann „Nein“ auf „Hast du Solarmodule?“.
 
+## Ich habe einen Heimspeicher oder Steckerspeicher
+
+- Mit einem Heimspeicher bringt das Timing weniger: Der Speicher nimmt den Überschuss schon auf.
+- Mit einem Steckerspeicher lohnt sich das Timing weiterhin: Beim Aufheizen brauchen Waschmaschine und Geschirrspüler viel mehr, als der Speicher liefert.
+- Gib deinen Speicher und seine Größe unter Einstellungen → Ort und Solaranlage ein. Ohne Größe zeigt die App keinen Betrag mit deinem Speicher.
+- Die App liest deinen Speicher nicht aus und steuert ihn nicht.
+
 ## Ich ziehe um, oder meine Module oder Geräte ändern sich
 
-- An einen anderen Ort? Wähle deinen neuen Ort unter Einstellungen → Ort und Solaranlage. Die App fragt dann "Auch ein anderes Dach?". Wählst du "Ja, anderes Dach", fängt die App für deine Module neu an.
-- Im selben Ort umgezogen? Dann ändere unter Einstellungen → Ort und Solaranlage deine Module: die Anzahl, die Richtung und die Neigung. Leere "Ertrag letztes Jahr". Trag ihn wieder ein, wenn du ein ganzes Jahr mit diesem Dach hast.
+- An einen anderen Ort? Wähle deinen neuen Ort unter Einstellungen → Ort und Solaranlage. Die App fragt dann "Auch ein anderes Dach?". Wählst du "Ja, anderes Dach", fängt die App für deine Module neu an. Wählst du "Nein, dieselben Module", bleiben deine Module. Der Schatten und was die App über deinen alten Ort gelernt hat, werden gelöscht.
+- Im selben Ort umgezogen? Tippe unter Einstellungen → Ort und Solaranlage auf "Im selben Ort umgezogen?". Die App fragt dann auch "Auch ein anderes Dach?". Wählst du "Ja, anderes Dach", leert die App auch "Ertrag letztes Jahr". Prüfe danach die Richtung und die Neigung deiner Module.
 - Module dazubekommen? Ändere die Anzahl. Der Ertrag vom letzten Jahr gehört dann zu deinen alten Modulen und zählt nicht mehr mit, bis du einen Ertrag für die Module von jetzt einträgst.
 - Eine neue Waschmaschine, Spülmaschine oder ein neuer Trockner? Ändere unter Einstellungen → Geräte, wie viel Strom ein Durchgang braucht, wenn du es weißt. Frühere Durchgänge zählen weiter so, wie sie damals gezählt haben.
 - Dein Protokoll und was du gespart hast, bleiben erhalten.
+
+## Ich habe zwei Häuser
+
+- Die App kennt jetzt ein Zuhause: den Ort und die Module aus den Einstellungen.
+- Bist du in deinem anderen Haus? Schalte unter Einstellungen → Benachrichtigungen und Zuhause eine Pause ein, mit "Auch kein Plan und kein Widget (ich bin weg)". Dann bekommst du keinen Plan und keine Benachrichtigungen für das Haus, in dem du nicht bist.
+- Wechselst du deinen Ort immer hin und her? Dann fängt das, was die App über dein Dach gelernt hat, jedes Mal neu an.
+- Möchtest du zwei Häuser in der App? Sag es uns über Feedback & Hilfe und setze ein x bei "ein zweites Zuhause".
 
 ## Wie stelle ich den Timer meiner Maschine?
 
@@ -149,6 +166,30 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 - Du kannst es nachlesen unter Einstellungen → Hilfe und Infos → Wie stelle ich den Timer?
 - Kein Timer? Dann sagt die App, wann du sie selbst einschaltest.
 
+## So liest du die App deines Wechselrichters oder Speichers
+
+- kW ist, wie viel Strom gerade fließt. kWh ist eine Menge: wie viel Strom in einer Zeit erzeugt oder verbraucht wurde. 1 kW eine Stunde lang ist 1 kWh.
+- kWp (Kilowatt-Peak) ist die Leistung aller deiner Module zusammen, so wie sie im Angebot steht. 1 kWp sind 1000 Wp (niederländische Verbraucherberatung [Milieu Centraal](https://www.milieucentraal.nl/energie-besparen/zonnepanelen/kosten-en-opbrengst-zonnepanelen/), November 2026).
+- Eigenverbrauch: der Strom deiner Module, den du gleich selbst nutzt. Der Rest geht ins Netz.
+- SoC: wie voll dein Speicher ist, in Prozent.
+- Reserve: ein Teil des Speichers, der zurückgehalten wird, zum Beispiel für einen Stromausfall. Diesen Teil nutzt du im Alltag nicht ([solaranlage-ratgeber.de](https://www.solaranlage-ratgeber.de/photovoltaik/photovoltaik-technik/photovoltaik-auch-bei-stromausfall-nutzen), November 2026).
+
+## So liest du deinen Zähler
+
+- Ein digitaler Zähler zeigt alle paar Sekunden einen anderen Wert. Die Kennzahl davor sagt, welcher es ist.
+- 1.8.0 ist der Strom, den du aus dem Netz beziehst. 2.8.0 ist der Strom, den du einspeist ([e-netz Südhessen](https://www.e-netz-suedhessen.de/ablesen-messen/zaehlerwissen/stromzaehler), November 2026).
+- Andere Zähler können andere Kennzahlen zeigen. Die Website deines Netzbetreibers erklärt deinen.
+- Was deine Module erzeugt haben, steht in deiner Wechselrichter-App, nicht auf dem Zähler. Der Zähler sieht nur den Strom, den du nicht selbst nutzt.
+
+## Es gibt einen Stromausfall
+
+- Module, die am Netz hängen, sind dann aus, auch bei Sonne. Der Wechselrichter schaltet sich aus Sicherheitsgründen ab und gibt keinen Strom mehr ab ([EnBW](https://www.enbw.com/blog/energiewende/solarenergie/pv-anlage-bei-stromausfall-nutzen-aber-bitte-nur-mit-speicher/), November 2026).
+- Mit einem Speicher mit Not- oder Ersatzstrom kann das anders sein. Schau in die Anleitung deines Speichers.
+- Hat eine Maschine auf ihren Timer gewartet? Nach einem Stromausfall kann die Einstellung weg sein. Schau kurz nach.
+- SunMoment merkt einen Stromausfall nicht. Der Plan in der App bleibt, wie er war.
+
 ## Datenschutz
 
 Kein Konto, keine Werbung. Was die App sendet und was nicht, steht in der [Datenschutzerklärung](de.md).
+
+- Deine Daten sind auf deinem Handy. Löschst du die App, sind sie weg. Wie das genau geht, auch für deinen Haushalt und Backups: [Deine Daten löschen (Englisch)](delete.md).

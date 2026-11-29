@@ -6,23 +6,23 @@ lang: en
 
 # SunMoment — questions
 
-Short answers to the questions asked most. Is yours not here? In the app: Settings → Help and info → Feedback & help. You can also mail: support@sunmoment.eu.
+Short answers to the questions asked most. Is yours not here? In the app: Settings → Help and info → Feedback & help. You can also mail: support@sunmoment.earth.
 
 ## The notification does not come
 
-- The app only sends a notification on days when it is worth it: a sunny day, or cheap hours. On a grey day it stays quiet. How often you get one is your choice, under Settings → Notifications.
+- The app only sends a notification on days when it is worth it: a sunny day, or cheap hours. On a grey day it stays quiet. How often you get one is your choice, under Settings → Notifications and home.
 - Check that notifications are on: your phone's Settings → Apps → SunMoment → Notifications.
 - Android restricts apps you have not opened for a while. Open SunMoment now and then. Under your phone's Settings → Apps → SunMoment → Battery, choose "Unrestricted".
 - Samsung: take SunMoment out of "Sleeping apps". Xiaomi: switch "Autostart" on.
 - Does your phone hold apps back? A paused work profile (Android), Focus mode (Android) and Screen Time (iPhone) can hold notifications back. Check there that SunMoment may keep working.
 - Did five notifications go by without a tap, and without you opening the app? Then the app goes quiet by itself, so it does not keep disturbing you. The last notification says so. Open the app once and they come back.
 - The app shows per day why a notification did or did not come: Settings → Help and info → Feedback & help → Notification not arriving.
-- Is your trial over and did you not buy? Then the notifications and the widget stop.
+- Is your trial over and did you not buy? Then the notifications and the widget stop. Can't pay for it? Under the buy button, tap "Can't pay for it right now? Use SunMoment for free." Then you get everything, on this phone.
 
 ## How does the trial work?
 
-- On Android: the trial lasts at least 21 days. Grey days do not count, so in a grey period it lasts longer, up to 60 days at most.
-- On iPhone and iPad: the trial lasts 21 days, from the day you start it yourself.
+- You try everything free for 21 days, grey days included. After that you pay once, or carry on for free.
+- On Android the trial starts when you have set up the app. On iPhone and iPad you start it yourself.
 - You never pay automatically. After the trial you choose whether to buy. You pay once; there is no subscription.
 
 ## What does it cost?
@@ -34,8 +34,8 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 
 ## Does the other person in my home have to pay too?
 
-- Yes. A purchase is for one phone; someone else in your home buys for their own phone.
-- Linking (Settings → Household) shares what you both started and the settings of your home. It does not share the purchase.
+- Yes. A purchase belongs to your Google or Apple account. Someone in your home with their own account buys it themselves.
+- Linking (Settings → App → Household) shares what you both started and the settings of your home. It does not share the purchase.
 - Apple's Family Sharing is off. Google Play's Family Library does not share in-app purchases either.
 - So buying it for someone else, as a gift, is not possible. The other person buys it on their own phone.
 
@@ -62,21 +62,22 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 ## How does the app count the saving?
 
 - Each run has three numbers. "Used": what the appliance uses in that run. "From your roof": the part of it that came from your panels at that moment. "Extra because of the time": what you used more from your roof than at an ordinary moment of the day.
-- Only that extra counts as saved. In money: the extra kWh × the difference between your power price and what you get for sending power back.
+- Only that extra counts as saved. In money: the extra kWh × the difference between your power price and what you get for sending power back (plus your feed-in costs, if you fill them in).
 - The sum is in the app: tap the small i next to an amount ("How we count").
 
 ## I am too late, or it is a grey day
 
 - Too late for the planned moment? If the app says "Switch it on now and it runs … on sun", it is still worth it. If it says "Too late for a full run on the sun", the moment has passed.
-- Forgot to tap? Tap "Started" after all, and then correct the time with "Change time".
-- A grey day and the dishes cannot wait? The app names the hours with the most sun today. What can wait, keep for the day the app names.
+- Forgot to tap? Next to the appliance, tap "Another time" and choose "Started at another time". That also works when it says "Passed". Marked already, but at another time? Correct it with "Change time".
+- A grey day and the dishes cannot wait? If a sunnier day is coming, the app names that day; what can wait, keep for it. If no better day is in sight, the app often names today's sunniest hours. If there is too little sun today, the app says so.
 
 ## What stays free?
 
-- With solar panels: today's overview stays free.
+- With solar panels: today's sunniest moment stays free, and so does your overview of what you saved so far.
 - Without panels, with cheap hours or hourly prices: the line "Cheap today" stays free. With hourly prices also "Cheap tomorrow", once tomorrow's prices are known (usually during the afternoon or evening).
 - Without panels and one price all day: everything stays free.
 - Buying gives you: your plan with timer settings, notifications, tomorrow and the coming days, the widget, car and boiler.
+- Can't pay after the trial? With one tap you use SunMoment for free, with everything, on this phone. Things better later on? Then you can buy it or leave a tip (Settings → SunMoment full version).
 
 ## I already have an app for my inverter
 
@@ -90,10 +91,11 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - No. SunMoment says when. You switch the appliance on, or you set the timer on the machine.
 - The app does not control appliances, smart plugs or batteries. That way it works without an account and with every machine, an old one too.
 - Do you have a smart plug or a system of your own at home? Then you can set the time from SunMoment there yourself. That only works with an appliance that starts by itself when it gets power.
-- Rather in your calendar? Tap "Another time" next to a run and choose "Add to calendar". No account needed.
+- Rather in your calendar? Tap "Another time" next to a run and choose "Add to calendar" (on iPhone and iPad: "Share as calendar file"). No account needed.
 
 ## My energy app shows other hours or prices
 
+- A dynamic contract in the Netherlands? Dutch hourly prices are not in the app yet. On sunny days your sun and the cheap hours usually point to the same afternoon. Look in your supplier's app for the cheap hours. Want them in SunMoment? Let us know in the app (Settings → Help and info → Feedback & help).
 - Do you have panels? Then SunMoment plans on your own sun first: in sunny hours your own power is cheapest. Your supplier's app only looks at the price. That is why SunMoment can name another hour.
 - With hourly prices SunMoment counts with the exchange price. Your supplier adds taxes and its own surcharge. So the amounts in your supplier's app are higher. The cheapest hour is almost always the same hour.
 - Want to see in SunMoment what a run costs you? Enter your taxes and surcharge under Settings → Power and price → "Your own price per kWh". That field is there with hourly prices in euros or Danish kroner.
@@ -104,13 +106,14 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 
 - Go to Settings → SunMoment full version and tap "Bought before? Restore your purchase."
 - The phone must be signed in with the same Google or Apple account you bought with.
-- A purchase is for one account. For someone in your household with their own account: buy on that phone.
+- A purchase belongs to your Google or Apple account. Someone in your home with their own account buys it themselves.
 
 ## I have a new phone
 
-- On your old phone: Settings → Move to a new phone. You make a file with your settings and your log. Send it to yourself.
+- On your old phone: Settings → App → New phone. You make a file with your settings and your log. Send it to yourself.
 - On your new phone: open the file in the same place in the app.
 - Three things do not come along, so you do them again: allow notifications, restore your purchase, and link your household. After reading the file in, the app lists them for you.
+- Did you choose "Use for free"? That does not come along; on the new phone it is one tap again.
 
 ## Why does the app never plan the dryer at night?
 
@@ -125,7 +128,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 ## The forecast was wrong
 
 - The app turns the weather forecast into power from your panels. A forecast is never exact: a cloud that moves differently, fog or dust makes a difference.
-- Tell the app, and it learns from it. Under Settings → Place and panels → Panels and battery → More details the app sometimes asks: "Was yesterday right?" Choose "Too optimistic", "About right" or "Too pessimistic".
+- Tell the app, and it learns from it. On Today the app sometimes asks: "Was yesterday right?" Choose "Forecast too sunny", "About right" or "Forecast too gloomy". You also find this question under Settings → Place and panels → Panels and battery → More details.
 - Know the exact number? Choose More → Your savings → "Is the estimate right? Enter how much your panels made yesterday" and enter the kWh (your inverter's app shows them). The app adjusts its estimate with it; recent days count the most.
 - Which weather service the app uses is under Settings → Help and info → Privacy & sources.
 
@@ -135,13 +138,27 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - Found out later? Change it under Settings → Place and panels. The watts per panel are on your quote (for example 430 watts).
 - Do the panels belong to your landlord? If their power comes in through your own meter, the app works the same. Ask your landlord how many panels there are. Does their power go to the building's meter, for example for the hallway or the lift? Then you do not use it yourself. Answer "No" to "Do you have solar panels?".
 
+## I have a home battery or a plug-in battery
+
+- With a home battery, timing pays off less: the battery already takes in the surplus.
+- With a plug-in battery, timing still pays off: while heating, the washing machine and dishwasher draw far more than the battery delivers.
+- Enter your battery and its size under Settings → Place and panels. Without a size the app shows no amount with your battery.
+- The app does not read your battery and does not control it.
+
 ## I'm moving, or my panels or appliances change
 
-- Moving to another place? Choose your new place under Settings → Place and panels. The app then asks "A different roof too?". Choose "Yes, different roof", and the app starts over for your panels.
-- Moved within the same place? Then change your panels under Settings → Place and panels: the number, the direction and the tilt. Clear "How much your panels made last year". Fill it in again once you have a whole year with this roof.
+- Moving to another place? Choose your new place under Settings → Place and panels. The app then asks "A different roof too?". Choose "Yes, different roof", and the app starts over for your panels. Choose "No, same panels", and your panels stay. The shade and what the app learned about your old place are cleared.
+- Moved within the same place? Under Settings → Place and panels, tap "Moved within this place?". The app then asks "A different roof too?" as well. Choose "Yes, different roof", and the app also clears "How much your panels made last year". Then check the direction and the tilt of your panels.
 - More panels? Change the number. Last year's yield then belongs to your old panels and no longer counts, until you enter a yield for the panels you have now.
 - A new washing machine, dishwasher or dryer? Under Settings → Appliances, change how much power one run uses, if you know it. Earlier runs keep counting as they counted then.
 - Your log and what you saved are kept.
+
+## I have two homes
+
+- The app knows one home for now: the place and the panels in Settings.
+- Are you at your other home? Under Settings → Notifications and home, turn on a pause, with "No plan and widget either (I'm away)". Then you get no plan and no notifications for the home where you are not.
+- Do you keep changing your place back and forth? Then what the app learned about your roof starts over each time.
+- Would you like two homes in the app? Let us know through Feedback & help and put an x at "a second home".
 
 ## How do I set the timer on my machine?
 
@@ -149,6 +166,31 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - You can read it again under Settings → Help and info → How do I set the timer?
 - No timer? Then the app tells you what time to switch it on yourself.
 
+## How to read your inverter or battery app
+
+- kW is how much power flows right now. kWh is an amount: how much power was made or used over a time. 1 kW for one hour is 1 kWh.
+- kWp (kilowatt peak) is the power of all your panels together, as your quote states it. 1 kWp is 1000 Wp (Dutch consumer advice, [Milieu Centraal](https://www.milieucentraal.nl/energie-besparen/zonnepanelen/kosten-en-opbrengst-zonnepanelen/), November 2026).
+- Self-consumption: the power from your panels that you use straight away. The rest goes to the grid.
+- SoC: how full your battery is, in percent.
+- Reserve: a part of the battery that is kept back, for example for a power cut. You do not use that part day to day ([solaranlage-ratgeber.de](https://www.solaranlage-ratgeber.de/photovoltaik/photovoltaik-technik/photovoltaik-auch-bei-stromausfall-nutzen), November 2026).
+
+## How to read your meter
+
+- A digital meter shows a different reading every few seconds. The code in front says which reading it is.
+- In the Netherlands: 1.8.1 and 1.8.2 is the power you take from the grid (low and normal rate). 2.8.1 and 2.8.2 is the power you send back. Some meters show other codes, such as 1 and 2, or +T1 and -T1: a minus sign then means sent back (Dutch grid operator [Liander](https://www.liander.nl/meters-en-meterstanden/meterstanden-aflezen-en-doorgeven), November 2026).
+- In Germany: 1.8.0 is the power you take from the grid, 2.8.0 the power you feed in (German grid operator [e-netz Südhessen](https://www.e-netz-suedhessen.de/ablesen-messen/zaehlerwissen/stromzaehler), November 2026).
+- Other meters can show other codes. Your grid operator's website explains yours.
+- What your panels made is in your inverter app, not on the meter. The meter only sees the power you do not use yourself.
+
+## There is a power cut
+
+- Panels connected to the grid are then off, even in the sun. The inverter switches itself off, so no power goes onto the grid while engineers work on it (Dutch motoring and consumer club [ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), November 2026).
+- With a home battery that has backup power, this can be different. Look in your battery's manual.
+- Was a machine waiting on its timer? After a power cut the setting may be gone. Check it.
+- SunMoment does not notice a power cut. The plan in the app stays as it was.
+
 ## Privacy
 
 No account, no ads. What the app does and does not send is in the [privacy policy](en.md).
+
+- Your data is on your phone. Delete the app and it is gone. How that works exactly, also for your household and backups: [Delete your data](delete.md).

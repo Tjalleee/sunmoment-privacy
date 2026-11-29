@@ -6,7 +6,7 @@ lang: en
 
 # SunMoment Terms of Use
 
-*Version 1.5, 17 November 2026 (first version: 4 November 2026)*
+*Version 1.9, 28 November 2026 (first version: 4 November 2026)*
 
 These terms apply when you use the SunMoment app. They are short, because the
 app is simple. If anything here conflicts with the law that protects you as a
@@ -17,7 +17,7 @@ consumer, the law wins.
 SunMoment is made by **Gala Apps**, a sole proprietorship in the Netherlands.
 
 - Address: Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands
-- Email: support@sunmoment.eu
+- Email: support@sunmoment.earth
 - Phone: +31 6 11283251
 - Chamber of Commerce (KvK) number: 87752131
 - VAT number: NL004472079B57
@@ -64,11 +64,10 @@ prices, and its amounts are estimates, not bookkeeping.
 
 ## 4. Free trial and purchase
 
-- You can try everything for free for at least 21 days: on Android from the
-  first setup, on iPhone and iPad from the start of the free trial in the App
-  Store ("21-day Trial"). On Android the trial runs on until the app could
-  help you on 14 days (sun, cheap hours or a tip), but no longer than 60
-  days; the app shows how many days are left. On iPhone and iPad, the app tells you before the
+- You can try everything for free for 21 days: on Android from the first
+  setup, on iPhone and iPad from the start of the free trial in the App
+  Store ("21-day Trial"). Every day counts, grey days too; the app shows how
+  many days are left. On iPhone and iPad, the app tells you before the
   trial starts how long it lasts, what closes afterwards and the price.
 - After that, today's overview stays free if you have solar panels.
   Without solar panels, the cheap hours of today stay free (with hourly
@@ -76,6 +75,13 @@ prices, and its amounts are estimates, not bookkeeping.
   one price all day there is nothing to lock: everything stays free and
   there is no trial. The rest is unlocked with a
   **one-time purchase** in the app. It is not a subscription: you pay once.
+- Can't pay after the trial? Choose "Can't pay for it right now? Use
+  SunMoment for free." in the app. You then get everything, on this phone,
+  at no cost. That stays so, even if we remove this button later. It does
+  not move to a new phone, and "Erase everything and start over" erases
+  it.
+- A tip (the store shows its price) is a gift. You get nothing extra in
+  the app for it.
 - The price is shown in the store (Google Play or the App Store) and in the
   app before you buy, including VAT where it applies. The store may show a
   local price in your currency. The price can differ from country to
@@ -84,7 +90,7 @@ prices, and its amounts are estimates, not bookkeeping.
   (iPhone and iPad). Google's or Apple's terms and payment rules also apply
   to it.
 - The purchase is linked to your Google account or your Apple Account. On a
-  new phone, use "Restore purchase".
+  new phone, tap "Bought before? Restore your purchase."
 - Android: if Google Play cannot sell the app in your country, the app stays
   open for free on your phone.
 
@@ -110,7 +116,8 @@ unsafe.
   the app right away.
 - **How to ask for your money back.**
   - Google Play (Android): send us a message within 14 days (Settings →
-    Feedback & help, or the email address under "Contact"). Tell us which
+    Help and info → Feedback & help, or
+    the email address under "Contact"). Tell us which
     Google account you bought with, or the order number from Google Play's
     email (GPA.…). We refund the full amount through Google Play, as soon as
     we can and no later than 14 days after your message. You can also ask
@@ -124,6 +131,27 @@ unsafe.
     explains in [Request a refund for apps or content that you bought from Apple](https://support.apple.com/en-us/118223).
     If that does not work within the 14 days, email us and we will find a
     solution together.
+- **Model withdrawal form.** You may use this form, for example in an
+  email, but you do not have to. A message in your own words is just as
+  good.
+
+  > **Model withdrawal form**
+  > (complete and return this form only if you wish to withdraw from the
+  > contract)
+  >
+  > - To: Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the
+  >   Netherlands, support@sunmoment.earth
+  > - I/We (\*) hereby give notice that I/We (\*) withdraw from my/our (\*)
+  >   contract for the supply of the following digital content: SunMoment
+  >   full version
+  > - Ordered on (\*)/received on (\*): …
+  > - Name of consumer(s): …
+  > - Address of consumer(s): …
+  > - Google account or order number (GPA.…): …
+  > - Signature of consumer(s) (only if this form is notified on paper): …
+  > - Date: …
+  >
+  > (\*) Delete as appropriate.
 - **After the refund the full version closes again.** What is free stays
   free, and your data stays on your phone.
 - **Your legal rights are not affected.** If the app does not work as
@@ -160,7 +188,7 @@ unsafe.
 ## 9. Privacy
 
 How the app handles data is explained in the
-[privacy policy](index.md). It is part of how we work, but it is not a
+[privacy policy](en.md). It is part of how we work, but it is not a
 contract you have to sign.
 
 ## 10. Our liability
@@ -258,7 +286,7 @@ change section 13.
    restricted parties.
 8. **Contact.** Questions, complaints or claims about SunMoment go to us:
    Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands;
-   phone +31 6 11283251; email support@sunmoment.eu.
+   phone +31 6 11283251; email support@sunmoment.earth.
 9. **Third-party terms.** When you use SunMoment, you must also comply with
    the terms of third parties that apply to you, such as your agreement with
    your mobile network or internet provider.
@@ -270,5 +298,5 @@ change section 13.
 ## Contact
 
 Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands.
-Email: support@sunmoment.eu.
+Email: support@sunmoment.earth.
 Phone: +31 6 11283251.
