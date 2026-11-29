@@ -20,7 +20,7 @@ SunMoment wordt gemaakt door **Gala Apps**, een eenmanszaak in Nederland.
 
 - Adres: Schalk Burgerstraat 63, 1092 KN Amsterdam
 - E-mail: support@sunmoment.earth
-- Telefoon: +31 6 11283251
+- Telefoon: +
 - KvK-nummer: 87752131
 - Btw-nummer: NL004472079B57
 
@@ -299,7 +299,7 @@ verandert punt 13 niet.
    staat.
 8. **Contact.** Vragen, klachten of claims over SunMoment stuur je naar ons:
    Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam; telefoon
-   +31 6 11283251; e-mail support@sunmoment.earth.
+   +; e-mail support@sunmoment.earth.
 9. **Voorwaarden van anderen.** Als je SunMoment gebruikt, houd je je ook
    aan de voorwaarden van anderen die voor jou gelden, zoals je abonnement
    bij je mobiele provider of internetaanbieder.
@@ -313,4 +313,4 @@ verandert punt 13 niet.
 
 Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 E-mail: support@sunmoment.earth.
-Telefoon: +31 6 11283251.
+Telefoon: +.
