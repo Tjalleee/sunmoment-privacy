@@ -12,6 +12,7 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 
 - The app only sends a notification on days when it is worth it: a sunny day, or cheap hours. On a grey day it stays quiet. How often you get one is your choice, under Settings → Notifications and home.
 - Check that notifications are on: your phone's Settings → Apps → SunMoment → Notifications.
+- Is your phone in another time zone, for example on holiday? Then the notifications pause, so they do not come at an odd time. Want them anyway? On Today, tap "Notify anyway, on home time".
 - Android restricts apps you have not opened for a while. Open SunMoment now and then. Under your phone's Settings → Apps → SunMoment → Battery, choose "Unrestricted".
 - Samsung: take SunMoment out of "Sleeping apps". Xiaomi: switch "Autostart" on.
 - Does your phone hold apps back? A paused work profile (Android), Focus mode (Android) and Screen Time (iPhone) can hold notifications back. Check there that SunMoment may keep working.
@@ -118,7 +119,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 ## Why does the app never plan the dryer at night?
 
 - The app only plans the dryer while you are awake: between 07:00 and 22:00. Do not let a dryer run while you sleep or are out.
-- Do you work at night? There is no setting for that. Then start the dryer while you are awake.
+- Do you sleep during the day, for example after a night shift? Under Settings → Notifications and home → "Don't plan while you sleep", set the hours you sleep. The app then plans nothing in those hours.
 - The Dutch fire service says that of all electrical appliances, the dryer is the most likely to cause a fire. Always clean its filters well ([brandweer.nl](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Does the app look per hour or per quarter hour?
@@ -136,7 +137,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 
 - Choose "Don't know" during setup. The app then uses 10 panels (2 for a balcony kit) and says the plan is an estimate.
 - Found out later? Change it under Settings → Place and panels. The watts per panel are on your quote (for example 430 watts).
-- Do the panels belong to your landlord? If their power comes in through your own meter, the app works the same. Ask your landlord how many panels there are. Does their power go to the building's meter, for example for the hallway or the lift? Then you do not use it yourself. Answer "No" to "Do you have solar panels?".
+- Do the panels belong to your landlord? If their power comes in through your own meter, the app works the same. Ask your landlord how many panels there are and which way they face. Enter that under Settings → Place and panels. Does their power go to the building's meter, for example for the hallway or the lift? Then you do not use it yourself. Answer "No" to "Do you have solar panels?".
 
 ## I have a home battery or a plug-in battery
 
@@ -156,7 +157,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 ## I have two homes
 
 - The app knows one home for now: the place and the panels in Settings.
-- Are you at your other home? Under Settings → Notifications and home, turn on a pause, with "No plan and widget either (I'm away)". Then you get no plan and no notifications for the home where you are not.
+- Are you at your other home? Under Settings → Notifications and home, turn on a pause, with "Also hide the plan and widget (I'm away)". Then you get no plan and no notifications for the home where you are not.
 - Do you keep changing your place back and forth? Then what the app learned about your roof starts over each time.
 - Would you like two homes in the app? Let us know through Feedback & help and put an x at "a second home".
 

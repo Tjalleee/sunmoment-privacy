@@ -12,6 +12,7 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 
 - De app stuurt alleen een melding op dagen waarop het zin heeft: een zonnige dag, of goedkope uren. Op een grijze dag blijft het stil. Hoe vaak je een melding krijgt, kies je zelf bij Instellingen → Meldingen en thuis.
 - Kijk of meldingen aan staan: Instellingen van je telefoon → Apps → SunMoment → Meldingen.
+- Is je telefoon in een andere tijdzone, bijvoorbeeld op vakantie? Dan staan de meldingen stil, zodat ze niet op een vreemde tijd komen. Wil je ze toch? Tik op Vandaag op "Toch melden, op de klok van thuis".
 - Android beperkt apps die je een tijd niet opent. Open SunMoment af en toe. Zet bij Instellingen van je telefoon → Apps → SunMoment → Batterij de keuze op "Onbeperkt".
 - Samsung: haal SunMoment uit "Apps in slaapstand". Xiaomi: zet "Autostart" aan.
 - Houdt je telefoon apps tegen? Een werkprofiel dat op pauze staat (Android), de focusmodus (Android) en Schermtijd (iPhone) kunnen meldingen tegenhouden. Kijk daar of SunMoment mag doorwerken.
@@ -104,7 +105,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 
 ## Ik heb al gekocht, maar de app vraagt het opnieuw
 
-- Ga naar Instellingen → SunMoment volledig en tik op "Al eerder gekocht? Haal je aankoop terug."
+- Ga naar Instellingen → SunMoment volledig en tik op "Al eerder gekocht? Herstel je aankoop."
 - Je moet op de telefoon zijn ingelogd met hetzelfde Google- of Apple-account als waarmee je kocht.
 - Een aankoop hoort bij je Google- of Apple-account. Een huisgenoot met een eigen account koopt zelf.
 
@@ -118,7 +119,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 ## Waarom plant de app de droger nooit 's nachts?
 
 - De app plant de droger alleen als je wakker bent: tussen 07:00 en 22:00. Laat een droger niet draaien als je slaapt of weg bent.
-- Werk je 's nachts? Daar is geen instelling voor. Zet de droger dan aan als je wakker bent.
+- Slaap je overdag, bijvoorbeeld na een nachtdienst? Zet bij Instellingen → Meldingen en thuis → "Niet plannen als je slaapt" de uren waarin je slaapt. De app plant dan niets in die uren.
 - Volgens de brandweer geeft van alle elektrische apparaten de droger het meeste kans op brand. Maak de filters altijd goed schoon ([brandweer.nl](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Kijkt de app per uur of per kwartier?
@@ -136,7 +137,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 
 - Kies bij het instellen "Weet ik niet". De app rekent dan met 10 panelen (2 bij een balkonset) en zegt dat het plan een schatting is.
 - Weet je het later wel? Pas het aan bij Instellingen → Plaats en panelen. Het vermogen per paneel staat op je offerte (bijvoorbeeld 430 watt).
-- Zijn de panelen van je verhuurder? Komt hun stroom via jouw meter binnen, dan werkt de app hetzelfde. Vraag je verhuurder hoeveel panelen het zijn. Gaat hun stroom naar de meter van het gebouw, bijvoorbeeld voor de gang of de lift? Dan gebruik je die stroom niet zelf. Antwoord dan "Nee" bij "Heb je zonnepanelen?".
+- Zijn de panelen van je verhuurder? Komt hun stroom via jouw meter binnen, dan werkt de app hetzelfde. Vraag je verhuurder hoeveel panelen het zijn en welke kant ze op kijken. Vul dat in bij Instellingen → Plaats en panelen. Gaat hun stroom naar de meter van het gebouw, bijvoorbeeld voor de gang of de lift? Dan gebruik je die stroom niet zelf. Antwoord dan "Nee" bij "Heb je zonnepanelen?".
 
 ## Ik heb een thuisbatterij of stekkerbatterij
 

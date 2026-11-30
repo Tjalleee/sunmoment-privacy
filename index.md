@@ -32,6 +32,8 @@ If your language is not listed, the English version applies.
 - [Questions and help (English)](questions.md)
 - [Vragen en hulp (Nederlands)](vragen.md)
 - [Fragen und Hilfe (Deutsch)](fragen.md)
+- [Spørgsmål og hjælp (dansk)](spoergsmaal.md)
+- [Questions et aide (français)](questions-fr.md)
 
 ## Terms of use
 

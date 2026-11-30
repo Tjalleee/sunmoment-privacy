@@ -12,12 +12,13 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 
 - Die App schickt nur an Tagen eine Benachrichtigung, an denen es sich lohnt: an einem sonnigen Tag oder bei günstigen Stunden. An einem grauen Tag bleibt es still. Wie oft du eine bekommst, wählst du unter Einstellungen → Benachrichtigungen und Zuhause.
 - Prüfe, ob Benachrichtigungen an sind: Einstellungen deines Handys → Apps → SunMoment → Benachrichtigungen.
+- Ist dein Handy in einer anderen Zeitzone, zum Beispiel im Urlaub? Dann pausieren die Benachrichtigungen, damit sie nicht zu einer seltsamen Zeit kommen. Willst du sie trotzdem? Tippe auf Heute auf „Trotzdem melden, nach der Uhr zu Hause“.
 - Android schränkt Apps ein, die du länger nicht öffnest. Öffne SunMoment ab und zu. Wähle unter Einstellungen deines Handys → Apps → SunMoment → Akku „Nicht eingeschränkt“.
 - Samsung: Nimm SunMoment aus „Apps im Standby“. Xiaomi: Schalte „Autostart“ ein.
 - Hält dein Handy Apps zurück? Ein pausiertes Arbeitsprofil (Android), der Fokusmodus (Android) und die Bildschirmzeit (iPhone) können Benachrichtigungen zurückhalten. Prüfe dort, ob SunMoment weiterarbeiten darf.
 - Sind fünf Benachrichtigungen ohne Tippen vergangen, und du hast die App nicht geöffnet? Dann wird die App von selbst still, damit sie nicht weiter stört. Die letzte Benachrichtigung sagt das. Öffne die App einmal, dann kommen sie wieder.
 - Die App zeigt für jeden Tag, warum eine Benachrichtigung kam oder nicht: Einstellungen → Hilfe und Infos → Feedback & Hilfe → Hinweis kommt nicht.
-- Dein Testzeitraum ist vorbei und du hast nicht gekauft? Dann hören die Benachrichtigungen und das Widget auf. Kannst du es nicht bezahlen? Tippe unter dem Kaufknopf auf „Kannst du es gerade nicht bezahlen? Nutze SunMoment kostenlos.“ Dann bekommst du alles, auf diesem Handy.
+- Dein Testzeitraum ist vorbei und du hast nicht gekauft? Dann hören die Benachrichtigungen und das Widget auf. Kannst du es nicht bezahlen? Tippe unter dem Kaufknopf auf „Kannst du es dir gerade nicht leisten? Nutze SunMoment kostenlos.“ Dann bekommst du alles, auf diesem Handy.
 
 ## Wie funktioniert der Testzeitraum?
 
@@ -32,7 +33,7 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 - Nicht zufrieden? Innerhalb von 14 Tagen bekommst du dein Geld zurück. Auf Android: Schick uns eine Nachricht über Einstellungen → Hilfe und Infos → Feedback & Hilfe. Auf iPhone und iPad: Beantrage es bei Apple (reportaproblem.apple.com).
 - Auf Android kannst du in den ersten 48 Stunden nach dem Kauf auch selbst bei Google Play fragen (play.google.com, im Bestellverlauf: „Problem melden“). Google entscheidet dann selbst. Nach 48 Stunden verweist Google an uns: Schick uns dann eine Nachricht, innerhalb der 14 Tage zahlen wir zurück.
 
-## Muss mein Mitbewohner auch zahlen?
+## Muss die andere Person im Haushalt auch zahlen?
 
 - Ja. Ein Kauf gehört zu deinem Google- oder Apple-Konto. Wer mit dir wohnt und ein eigenes Konto hat, kauft selbst.
 - Verbinden (Einstellungen → App → Haushalt) teilt, was ihr gestartet habt, und die Einstellungen eures Hauses. Den Kauf teilt es nicht.
@@ -48,7 +49,7 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 ## Darf ich SunMoment geschäftlich nutzen?
 
 - SunMoment ist für Haushalte gemacht. Du darfst die App für dich und deinen Haushalt nutzen.
-- Arbeitest du zu Hause, zum Beispiel als Selbstständige oder Selbstständiger? Dann ist das einfach dein Haushalt: Waschmaschine und Spülmaschine zu Hause gehören dazu.
+- Arbeitest du zu Hause, zum Beispiel als Selbstständige oder Selbstständiger? Dann ist das einfach dein Haushalt: Waschmaschine und Geschirrspüler zu Hause gehören dazu.
 - Für Geschäftsräume, einen Laden oder die Beratung von Kunden ist die App nicht gemacht. Sie rechnet mit den Geräten und Preisen eines Haushalts, und die Beträge sind Schätzungen, keine Buchhaltung.
 - Der Preis enthält die Mehrwertsteuer, wo sie gilt. Dein Kaufbeleg ist die E-Mail von Google Play oder Apple.
 
@@ -76,7 +77,7 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 - Mit Solarmodulen: Der sonnigste Moment von heute bleibt kostenlos, und auch deine Übersicht, was du schon gespart hast.
 - Ohne Module, mit günstigen Stunden oder Stundenpreisen: Die Zeile „Heute günstig“ bleibt kostenlos. Mit Stundenpreisen auch „Morgen günstig“, sobald die Preise für morgen da sind (meist im Laufe des Nachmittags oder Abends).
 - Ohne Module und den ganzen Tag derselbe Preis: Alles bleibt kostenlos.
-- Der Kauf gibt dir: deinen Plan mit Timer-Zeiten, Benachrichtigungen, morgen und die nächsten Tage, das Widget, Auto und Boiler.
+- Der Kauf gibt dir: deinen Plan mit Timerzeiten, Benachrichtigungen, morgen und die nächsten Tage, das Widget, Auto und Warmwasser.
 - Kannst du nach dem Testzeitraum nicht bezahlen? Mit einem Tippen nutzt du SunMoment kostenlos, mit allem, auf diesem Handy. Geht es dir später besser? Dann kannst du kaufen oder ein Trinkgeld geben (Einstellungen → SunMoment Vollversion).
 
 ## Ich habe schon eine App für meinen Wechselrichter
@@ -89,7 +90,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 ## Schaltet die App meine Geräte selbst ein?
 
 - Nein. SunMoment sagt, wann. Du schaltest das Gerät ein oder stellst den Timer an der Maschine.
-- Die App steuert keine Geräte, smarten Steckdosen oder Batterien. So läuft sie ohne Konto und mit jeder Maschine, auch einer alten.
+- Die App steuert keine Geräte, smarten Steckdosen oder Speicher. So läuft sie ohne Konto und mit jeder Maschine, auch einer alten.
 - Hast du eine smarte Steckdose oder ein eigenes System im Haus? Dann kannst du die Zeit aus SunMoment dort selbst einstellen. Das klappt nur bei einem Gerät, das von selbst startet, wenn es Strom bekommt.
 - Lieber im Kalender? Tippe bei einem Durchgang auf „Andere Zeit“ und wähle „Zum Kalender hinzufügen“ (auf iPhone und iPad: „Als Kalenderdatei teilen“). Dafür brauchst du kein Konto.
 
@@ -118,12 +119,12 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 ## Warum plant die App den Trockner nie nachts?
 
 - Die App plant den Trockner nur, wenn du wach bist: zwischen 07:00 und 22:00. Lass einen Trockner nicht laufen, während du schläfst oder weg bist.
-- Du arbeitest nachts? Dafür gibt es keine Einstellung. Schalte den Trockner dann ein, wenn du wach bist.
-- Laut der niederländischen Feuerwehr ist der Trockner von allen Elektrogeräten am brandgefährlichsten. Reinige die Filter immer gründlich ([brandweer.nl](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
+- Du schläfst tagsüber, zum Beispiel nach einer Nachtschicht? Stell unter Einstellungen → Benachrichtigungen und Zuhause → „Nicht planen, während du schläfst“ die Stunden ein, in denen du schläfst. Die App plant dann nichts in diesen Stunden.
+- Laut der niederländischen Feuerwehr ist der Trockner von allen Elektrogeräten am brandgefährlichsten. Reinige die Filter immer gründlich ([brandweer.nl, auf Niederländisch](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Schaut die App pro Stunde oder pro Viertelstunde?
 
-- Bei Stundenpreisen schaut die App pro Stunde. Gibt es Preise pro Viertelstunde, zählt der Durchschnitt dieser Stunde. Für eine Waschmaschine oder Spülmaschine, die ein paar Stunden läuft, macht das wenig aus.
+- Bei Stundenpreisen schaut die App pro Stunde. Gibt es Preise pro Viertelstunde, zählt der Durchschnitt dieser Stunde. Für eine Waschmaschine oder einen Geschirrspüler, der ein paar Stunden läuft, macht das wenig aus.
 
 ## Die Vorhersage hat nicht gestimmt
 
@@ -136,7 +137,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 
 - Wähle beim Einrichten „Weiß ich nicht“. Die App rechnet dann mit 10 Modulen (2 bei einem Balkonkraftwerk) und sagt, dass der Plan eine Schätzung ist.
 - Später herausgefunden? Ändere es unter Einstellungen → Ort und Solaranlage. Die Watt pro Modul stehen im Angebot (zum Beispiel 430 Watt).
-- Gehören die Module deinem Vermieter? Kommt ihr Strom über deinen eigenen Zähler, funktioniert die App genauso. Frag deinen Vermieter, wie viele Module es sind. Geht ihr Strom an den Zähler des Hauses, zum Beispiel für Flur oder Aufzug? Dann nutzt du ihn nicht selbst. Antworte dann „Nein“ auf „Hast du Solarmodule?“.
+- Gehören die Module deinem Vermieter? Kommt ihr Strom über deinen eigenen Zähler, funktioniert die App genauso. Frag deinen Vermieter, wie viele Module es sind und in welche Richtung sie zeigen. Trag das unter Einstellungen → Ort und Solaranlage ein. Geht ihr Strom an den Zähler des Hauses, zum Beispiel für Flur oder Aufzug? Dann nutzt du ihn nicht selbst. Antworte dann „Nein“ auf „Hast du Solarmodule?“.
 
 ## Ich habe einen Heimspeicher oder Steckerspeicher
 
@@ -147,18 +148,18 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 
 ## Ich ziehe um, oder meine Module oder Geräte ändern sich
 
-- An einen anderen Ort? Wähle deinen neuen Ort unter Einstellungen → Ort und Solaranlage. Die App fragt dann "Auch ein anderes Dach?". Wählst du "Ja, anderes Dach", fängt die App für deine Module neu an. Wählst du "Nein, dieselben Module", bleiben deine Module. Der Schatten und was die App über deinen alten Ort gelernt hat, werden gelöscht.
-- Im selben Ort umgezogen? Tippe unter Einstellungen → Ort und Solaranlage auf "Im selben Ort umgezogen?". Die App fragt dann auch "Auch ein anderes Dach?". Wählst du "Ja, anderes Dach", leert die App auch "Ertrag letztes Jahr". Prüfe danach die Richtung und die Neigung deiner Module.
+- An einen anderen Ort? Wähle deinen neuen Ort unter Einstellungen → Ort und Solaranlage. Die App fragt dann „Auch ein anderes Dach?“. Wählst du „Ja, anderes Dach“, fängt die App für deine Module neu an. Wählst du „Nein, dieselben Module“, bleiben deine Module. Der Schatten und was die App über deinen alten Ort gelernt hat, werden gelöscht.
+- Im selben Ort umgezogen? Tippe unter Einstellungen → Ort und Solaranlage auf „Im selben Ort umgezogen?“. Die App fragt dann auch „Auch ein anderes Dach?“. Wählst du „Ja, anderes Dach“, leert die App auch „Ertrag letztes Jahr“. Prüfe danach die Richtung und die Neigung deiner Module.
 - Module dazubekommen? Ändere die Anzahl. Der Ertrag vom letzten Jahr gehört dann zu deinen alten Modulen und zählt nicht mehr mit, bis du einen Ertrag für die Module von jetzt einträgst.
-- Eine neue Waschmaschine, Spülmaschine oder ein neuer Trockner? Ändere unter Einstellungen → Geräte, wie viel Strom ein Durchgang braucht, wenn du es weißt. Frühere Durchgänge zählen weiter so, wie sie damals gezählt haben.
+- Eine neue Waschmaschine, ein neuer Geschirrspüler oder ein neuer Trockner? Ändere unter Einstellungen → Geräte, wie viel Strom ein Durchgang braucht, wenn du es weißt. Frühere Durchgänge zählen weiter so, wie sie damals gezählt haben.
 - Dein Protokoll und was du gespart hast, bleiben erhalten.
 
 ## Ich habe zwei Häuser
 
 - Die App kennt jetzt ein Zuhause: den Ort und die Module aus den Einstellungen.
-- Bist du in deinem anderen Haus? Schalte unter Einstellungen → Benachrichtigungen und Zuhause eine Pause ein, mit "Auch kein Plan und kein Widget (ich bin weg)". Dann bekommst du keinen Plan und keine Benachrichtigungen für das Haus, in dem du nicht bist.
+- Bist du in deinem anderen Haus? Schalte unter Einstellungen → Benachrichtigungen und Zuhause eine Pause ein, mit „Auch kein Plan und kein Widget (ich bin weg)“. Dann bekommst du keinen Plan und keine Benachrichtigungen für das Haus, in dem du nicht bist.
 - Wechselst du deinen Ort immer hin und her? Dann fängt das, was die App über dein Dach gelernt hat, jedes Mal neu an.
-- Möchtest du zwei Häuser in der App? Sag es uns über Feedback & Hilfe und setze ein x bei "ein zweites Zuhause".
+- Möchtest du zwei Häuser in der App? Sag es uns über Feedback & Hilfe und setze ein x bei „ein zweites Zuhause“.
 
 ## Wie stelle ich den Timer meiner Maschine?
 
