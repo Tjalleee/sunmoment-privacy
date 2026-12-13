@@ -10,12 +10,14 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 
 ## De melding komt niet
 
-- De app stuurt alleen een melding op dagen waarop het zin heeft: een zonnige dag, of goedkope uren. Op een grijze dag blijft het stil. Hoe vaak je een melding krijgt, kies je zelf bij Instellingen → Meldingen en thuis.
-- Kijk of meldingen aan staan: Instellingen van je telefoon → Apps → SunMoment → Meldingen.
-- Is je telefoon in een andere tijdzone, bijvoorbeeld op vakantie? Dan staan de meldingen stil, zodat ze niet op een vreemde tijd komen. Wil je ze toch? Tik op Vandaag op "Toch melden, op de klok van thuis".
+- De app stuurt alleen een melding op dagen waarop het zin heeft: een zonnige dag, of goedkope uren. Op een grijze dag blijft het stil. Hoe vaak je een melding krijgt, kies je zelf bij Instellingen → Meldingen en thuis. Ook op een zonnige dag kan het stil blijven: als de zon hetzelfde is als op de dagen ervoor, die al een melding kregen, of als er voor die dag nog geen weerbericht is.
+- Kijk of meldingen aan staan: Instellingen van je telefoon → Apps → SunMoment → Meldingen. Op iPhone: Instellingen → Meldingen → SunMoment → Sta meldingen toe.
+- Is je telefoon in een andere tijdzone, bijvoorbeeld op vakantie? Dan staan de meldingen stil, zodat ze niet op een vreemde tijd komen. Wil je ze toch? Tik op Vandaag op "Toch melden, op de klok van thuis". Verhuisd naar een andere tijdzone? Kies je nieuwe plaats bij Instellingen → Plaats en panelen.
 - Android beperkt apps die je een tijd niet opent. Open SunMoment af en toe. Zet bij Instellingen van je telefoon → Apps → SunMoment → Batterij de keuze op "Onbeperkt".
 - Samsung: haal SunMoment uit "Apps in slaapstand". Xiaomi: zet "Autostart" aan.
-- Houdt je telefoon apps tegen? Een werkprofiel dat op pauze staat (Android), de focusmodus (Android) en Schermtijd (iPhone) kunnen meldingen tegenhouden. Kijk daar of SunMoment mag doorwerken.
+- iPhone: zet bij Instellingen → Algemeen → Ververs op achtergrond de schakelaar voor SunMoment aan. Staat de energiebesparingsmodus aan? Dan ververst de iPhone apps minder. Veeg SunMoment niet weg uit het overzicht van open apps. Dan ververst de iPhone niet meer tot je de app weer opent.
+- Houdt je telefoon apps tegen? Een werkprofiel dat op pauze staat (Android), de focusmodus (Android, iPhone) en Schermtijd (iPhone) kunnen meldingen tegenhouden. Kijk daar of SunMoment mag doorwerken. Op iPhone kan ook het meldingsoverzicht een melding later geven.
+- Je telefoon spaart stroom en kan een melding wat later geven. Kijk in de app: daar staat altijd het actuele moment en de timerstand. Komen meldingen vaak te laat? Kijk dan bij de batterij, hierboven.
 - Heb je vijf meldingen niet aangetikt en de app niet geopend? Dan wordt de app vanzelf stil, zodat hij niet blijft storen. De laatste melding zegt dat. Open de app één keer, dan komen de meldingen weer.
 - In de app staat per dag waarom er wel of geen melding kwam: Instellingen → Hulp en info → Vragen en hulp → Melding komt niet.
 - Is je proef voorbij en heb je niet gekocht? Dan stoppen de meldingen en de widget. Kun je het niet betalen? Tik onder de koopknop op "Kun je het nu niet betalen? Gebruik SunMoment gratis." Dan krijg je alles, op deze telefoon.
@@ -30,7 +32,8 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 
 - Installeren en de proef zijn gratis. Daarna kun je de volledige versie één keer kopen. Er is geen abonnement, en je betaalt nooit vanzelf.
 - De prijs staat in de app bij Instellingen → SunMoment volledig, en in de winkel. Je ziet hem altijd vóór je koopt.
-- Niet tevreden? Binnen 14 dagen krijg je je geld terug. Op Android: stuur ons een bericht via Instellingen → Hulp en info → Vragen en hulp. Op iPhone en iPad: vraag het aan bij Apple (reportaproblem.apple.com).
+- Op Android: niet tevreden? Binnen 14 dagen krijg je je geld terug. Stuur ons een bericht via Instellingen → Hulp en info → Vragen en hulp. Op iPhone en iPad: vraag je geld terug bij Apple (reportaproblem.apple.com). Apple beslist zelf.
+- Je wettelijke rechten blijven gelden als de app een gebrek heeft of niet werkt zoals beloofd.
 - Op Android kun je het in de eerste 48 uur na de aankoop ook zelf aan Google Play vragen (play.google.com, bij je bestelgeschiedenis: "Een probleem melden"). Google beslist dan zelf. Na 48 uur verwijst Google naar ons: stuur ons dan een bericht, binnen de 14 dagen betalen wij terug.
 
 ## Moet mijn huisgenoot ook betalen?
@@ -40,7 +43,7 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 - "Delen met gezin" van Apple staat uit. Ook de Gezinsbibliotheek van Google Play deelt geen aankopen in een app.
 - Kopen voor iemand anders, als cadeau, kan dus niet. Die ander koopt zelf, op de eigen telefoon.
 
-## Wat levert het op zolang ik saldeer?
+## Nederland: Wat levert het op zolang ik saldeer?
 
 - In Nederland stopt salderen op 1 januari 2027. Zolang je saldeert, wordt wat je teruglevert weggestreept tegen wat je afneemt. Het tijdstip waarop je apparaten draaien, levert dan weinig op je rekening op.
 - Betaal je terugleverkosten? Dan scheelt elke kWh die je zelf gebruikt je die kosten. Vul ze in bij Instellingen → Stroom en prijs.
@@ -71,6 +74,7 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 - Te laat voor het geplande moment? Staat er "Zet je hem nu aan, dan draait hij … op zon", dan loont het nog. Staat er "Te laat voor een hele beurt op zon", dan is het moment voorbij.
 - Vergeten te tikken? Tik bij het apparaat op "Andere tijd" en kies "Op een ander moment aangezet". Dat kan ook als er "Voorbij" staat. Al aangezet, maar op een andere tijd? Pas de tijd aan met "Tijd aanpassen".
 - Grijze dag en moet de vaat toch? Komt er een zonniger dag, dan noemt de app die dag; wat kan wachten, bewaar je daarvoor. Is er geen betere dag in zicht, dan noemt de app vaak de zonnigste uren van vandaag. Is er vandaag te weinig zon, dan zegt de app dat.
+- In de winter geeft je dak soms maanden weinig zon. De app zegt dan tot welke maand ongeveer. Op een zonnige dag zie je nog steeds het beste moment. Heb je goedkope uren in je contract? Dan noemt de app die.
 
 ## Wat blijft gratis?
 
@@ -98,8 +102,8 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 
 - Heb je in Nederland een dynamisch contract? Nederlandse uurprijzen zitten nog niet in de app. Op zonnige dagen wijzen je zon en de goedkope uren meestal naar dezelfde middag. Kijk voor de goedkope uren in de app van je leverancier. Wil je ze toch in SunMoment? Laat het weten in de app (Instellingen → Hulp en info → Vragen en hulp).
 - Heb je panelen? Dan plant SunMoment eerst op je eigen zon: op zonnige uren is je eigen stroom het goedkoopst. De app van je leverancier kijkt alleen naar de prijs. Daarom kan SunMoment een ander uur noemen.
-- Bij uurprijzen rekent SunMoment met de beursprijs. Je leverancier telt daar belasting en een eigen opslag bij. De bedragen in de app van je leverancier zijn daardoor hoger. Het goedkoopste uur blijft bijna altijd hetzelfde uur.
-- Wil je in SunMoment zien wat een beurt jou kost? Vul je belasting en opslag in bij Instellingen → Stroom en prijs → "Je eigen prijs per kWh". Dat veld is er bij uurprijzen in euro of Deense kronen.
+- Bij uurprijzen rekent SunMoment met de beursprijs. Je leverancier telt daar belasting en een eigen opslag bij. De bedragen in de app van je leverancier zijn daardoor hoger. Het goedkoopste uur is vaak hetzelfde uur, maar niet altijd.
+- Wil je in SunMoment zien wat een beurt jou kost? Vul je belasting en opslag in bij Instellingen → Stroom en prijs → "Je eigen prijs per kWh". Dat veld is er bij uurprijzen in euro of Deense kronen. In een andere munt (bijvoorbeeld Zweedse of Noorse kronen, of Australische dollars) is dat veld er nog niet: de app zet de uren dan op volgorde van de beursprijs, en het goedkoopste uur is vaak hetzelfde, maar niet altijd.
 - De prijzen van morgen komen in SunMoment meestal in de loop van de middag of avond. Je leverancier heeft ze soms eerder.
 - Heeft de app voor jouw plek nog geen uurprijzen? Dan zegt de app dat. Kijk voor de goedkope uren dan in de app van je leverancier.
 
@@ -119,7 +123,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 ## Waarom plant de app de droger nooit 's nachts?
 
 - De app plant de droger alleen als je wakker bent: tussen 07:00 en 22:00. Laat een droger niet draaien als je slaapt of weg bent.
-- Slaap je overdag, bijvoorbeeld na een nachtdienst? Zet bij Instellingen → Meldingen en thuis → "Niet plannen als je slaapt" de uren waarin je slaapt. De app plant dan niets in die uren.
+- Slaap je overdag, bijvoorbeeld na een nachtdienst? Zet bij Instellingen → Meldingen en thuis → "Niet plannen als je slaapt" de uren waarin je slaapt. De app plant dan niets in die uren. Deze uren gelden voor elke dag. Wisselt je rooster? Pas ze dan aan.
 - Volgens de brandweer geeft van alle elektrische apparaten de droger het meeste kans op brand. Maak de filters altijd goed schoon ([brandweer.nl](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Kijkt de app per uur of per kwartier?
@@ -128,7 +132,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 
 ## Klopt de verwachting niet?
 
-- De app rekent het weerbericht om naar stroom van jouw panelen. Een weerbericht is nooit precies: een wolk die anders trekt, mist of stof maakt verschil.
+- De app rekent het weerbericht om naar stroom van jouw panelen. Een weerbericht is nooit precies: een wolk die anders trekt, mist of stof maakt verschil. Sneeuw op je panelen ziet het weerbericht niet. Met sneeuw op de panelen leveren ze bijna niets, ook als de zon schijnt ([CBS](https://www.cbs.nl/nl-nl/longread/diversen/2023/onderzoek-naar-productiefactoren-zonnestroom-in-2022/2-het-schatten-van-zonnestroomproductie), december 2026). Vul zo'n dag niet in bij "Klopte gisteren?", dan leert de app er niets verkeerds van.
 - Zeg het de app, dan leert hij ervan. Op Vandaag vraagt de app soms: "Klopte gisteren?" Kies "Te zonnig voorspeld", "Klopte" of "Te somber voorspeld". Je vindt deze vraag ook bij Instellingen → Plaats en panelen → Panelen en batterij → Meer details.
 - Weet je het precies? Kies Meer → Je besparing → "Klopt de schatting? Vul in wat je panelen gisteren leverden" en vul de kWh in (die staan in je omvormer-app). De app stelt de schatting daarmee bij; recente dagen tellen het zwaarst.
 - Welke weerdienst de app gebruikt, staat bij Instellingen → Hulp en info → Privacy en bronnen.
@@ -142,9 +146,15 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 ## Ik heb een thuisbatterij of stekkerbatterij
 
 - Met een thuisbatterij levert de timer minder op: de batterij vangt het overschot al op.
+- Is de batterij vol, bijvoorbeeld op een lange zonnige dag? Dan gaat het overschot weer naar het net, en helpt de timer zoals altijd.
 - Met alleen een stekkerbatterij blijft de timer zinvol: bij het opwarmen vragen wasmachine en vaatwasser veel meer dan de batterij levert.
 - Vul je batterij en hoe groot hij is in bij Instellingen → Plaats en panelen. Zonder grootte rekent de app geen bedrag met je batterij.
 - De app leest je batterij niet uit en stuurt hem niet aan.
+
+## Elektrische auto, boiler of warmtepomp
+
+- Laad je thuis een elektrische auto op? Vul het in bij Instellingen. De app zegt dan op hoeveel ampère je je laadpaal of auto-app zet, en van hoe laat tot hoe laat: op je eigen zon, of zonder panelen in de goedkope uren. De app stuurt de laadpaal niet zelf aan.
+- Heb je panelen? Dan plant de app ook een elektrische boiler met tijdschakelaar, of een warmtepomp met een boilervat. Hij zegt op welke uren je het programma zet. Auto en boiler horen bij de volledige versie.
 
 ## Ik verhuis, of mijn panelen of apparaten veranderen
 
@@ -156,10 +166,8 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 
 ## Ik heb twee huizen
 
-- De app kent nu één huis: de plaats en de panelen uit Instellingen.
-- Ben je in je andere huis? Zet bij Instellingen → Meldingen en thuis een pauze aan, met "Ook geen plan en widget (ik ben weg)". Dan krijg je geen plan en geen meldingen voor het huis waar je niet bent.
-- Verander je je plaats steeds heen en weer? Dan begint wat de app over je dak leerde telkens opnieuw.
-- Wil je twee huizen in de app? Laat het weten via Vragen en hulp en zet een x bij "een tweede huis".
+- Voeg je tweede huis toe bij Instellingen → App → Nieuwe telefoon → "Een tweede huis toevoegen". Elk huis heeft zijn eigen plaats, panelen, apparaten en logboek.
+- Daarna wissel je van huis bij Instellingen → App → Huizen. Zo begint wat de app over elk dak leerde niet telkens opnieuw.
 
 ## Hoe zet ik de timer van mijn machine?
 
@@ -167,18 +175,26 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 - Je leest het terug bij Instellingen → Hulp en info → Hoe zet ik de timer?
 - Geen timer? Dan zegt de app hoe laat je hem zelf aanzet.
 
+## Werkt de app zonder internet?
+
+- De app heeft internet nodig voor het weer en de prijzen.
+- Zonder internet zie je de laatste verwachting, met de tijd waarop die gemaakt is. Bij de eerste start zie je dan nog niets.
+- De app probeert het later vanzelf opnieuw.
+- Je instellingen blijven op je telefoon, ook zonder internet.
+
 ## Zo lees je de app van je omvormer of batterij
 
 - kW is hoeveel stroom er op dit moment gaat. kWh is een hoeveelheid: hoeveel stroom er in een tijd gemaakt of gebruikt is. 1 kW een uur lang is 1 kWh.
 - kWp (kilowattpiek) is het vermogen van al je panelen samen, zoals het op je offerte staat. 1 kWp is 1000 Wp ([Milieu Centraal](https://www.milieucentraal.nl/energie-besparen/zonnepanelen/kosten-en-opbrengst-zonnepanelen/), november 2026).
 - Eigen verbruik: de stroom van je panelen die je meteen zelf gebruikt. De rest gaat naar het net.
 - SoC: hoe vol je batterij is, in procent.
-- Reserve: een deel van de batterij dat vast blijft staan, bijvoorbeeld voor een stroomstoring. Dat deel gebruik je gewoon niet ([solaranlage-ratgeber.de](https://www.solaranlage-ratgeber.de/photovoltaik/photovoltaik-technik/photovoltaik-auch-bei-stromausfall-nutzen), november 2026).
+- Reserve: een deel van de batterij dat vast blijft staan, bijvoorbeeld voor een stroomstoring. Dat deel gebruik je niet voor elke dag ([solaranlage-ratgeber.de](https://www.solaranlage-ratgeber.de/photovoltaik/photovoltaik-technik/photovoltaik-auch-bei-stromausfall-nutzen), november 2026).
 
 ## Zo lees je je meter
 
 - Een digitale meter laat om de paar seconden een andere stand zien. De code ervoor zegt welke stand het is.
 - In Nederland: 1.8.1 en 1.8.2 is de stroom die je van het net haalt (laag en hoog tarief). 2.8.1 en 2.8.2 is de stroom die je teruglevert. Sommige meters tonen andere codes, zoals 1 en 2, of +T1 en -T1: een min-teken betekent dan teruggeleverd ([Liander](https://www.liander.nl/meters-en-meterstanden/meterstanden-aflezen-en-doorgeven), november 2026).
+- In België is het andersom: 1.8.1 is het dagtarief en 1.8.2 het nachttarief. 2.8.1 en 2.8.2 is de stroom die je teruglevert (Belgische netbeheerder [Fluvius](https://www.fluvius.be/sites/fluvius/files/2023-10/handleiding-dm-elek-sagemcom-xs212-xt211.pdf), november 2026).
 - Andere meters, bijvoorbeeld in België, kunnen andere codes tonen. De website van je netbeheerder legt die van jou uit.
 - Op sommige meters staat bovenaan nog een getal. Dat is geen meterstand, maar wat je huis op dit moment gebruikt (Liander).
 - Wat je panelen leverden, zie je in je omvormer-app, niet op de meter. De meter ziet alleen de stroom die je niet zelf gebruikt.
@@ -186,6 +202,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 ## Er is een stroomstoring
 
 - Panelen die op het net zijn aangesloten, staan dan uit, ook als de zon schijnt. De omvormer schakelt zichzelf uit, zodat er geen stroom op het net komt terwijl monteurs eraan werken ([ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), november 2026).
+- De panelen en de kabels naar de omvormer staan wel onder spanning zolang er licht op valt. Raak ze niet aan ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen)).
 - Met een thuisbatterij met noodstroom kan dat anders zijn. Kijk in de handleiding van je batterij.
 - Wachtte een machine op zijn timer? Na een storing kan de instelling weg zijn. Kijk het even na.
 - SunMoment merkt een storing niet. Het plan in de app blijft staan.

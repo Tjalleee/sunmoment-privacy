@@ -6,7 +6,7 @@ lang: nl
 
 # Gebruiksvoorwaarden SunMoment
 
-*Versie 1.9, 28 november 2026 (eerste versie: 4 november 2026)*
+*Versie 1.10, 11 december 2026 (eerste versie: 4 november 2026)*
 
 *Dit is een vertaling. De Engelse tekst is bindend (zie punt 14).*
 
@@ -20,7 +20,7 @@ SunMoment wordt gemaakt door **Gala Apps**, een eenmanszaak in Nederland.
 
 - Adres: Schalk Burgerstraat 63, 1092 KN Amsterdam
 - E-mail: support@sunmoment.earth
-- Telefoon: +
+- Telefoon: [telefoonnummer]
 - KvK-nummer: 87752131
 - Btw-nummer: NL004472079B57
 
@@ -264,8 +264,8 @@ verandert punt 13 niet.
 2. **Licentie.** Je krijgt een niet-overdraagbare licentie om SunMoment te
    gebruiken op elk Apple-apparaat dat je bezit of beheert, zoals de
    gebruiksregels ("Usage Rules") in de Apple Media Services-voorwaarden
-   toestaan. Andere accounts die via Delen met gezin aan de koper gekoppeld
-   zijn, mogen de app ook gebruiken als Apple dat toestaat. Deze voorwaarden
+   toestaan. Delen met gezin van Apple staat uit. Elk gezinslid koopt
+   SunMoment op het eigen account. Deze voorwaarden
    geven geen gebruiksregels die botsen met de Apple Media
    Services-voorwaarden.
 3. **Onderhoud en ondersteuning.** Alleen wij zijn verantwoordelijk voor
@@ -299,7 +299,7 @@ verandert punt 13 niet.
    staat.
 8. **Contact.** Vragen, klachten of claims over SunMoment stuur je naar ons:
    Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam; telefoon
-   +; e-mail support@sunmoment.earth.
+   [telefoonnummer]; e-mail support@sunmoment.earth.
 9. **Voorwaarden van anderen.** Als je SunMoment gebruikt, houd je je ook
    aan de voorwaarden van anderen die voor jou gelden, zoals je abonnement
    bij je mobiele provider of internetaanbieder.
@@ -313,4 +313,4 @@ verandert punt 13 niet.
 
 Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 E-mail: support@sunmoment.earth.
-Telefoon: +.
+Telefoon: [telefoonnummer].

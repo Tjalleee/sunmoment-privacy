@@ -10,12 +10,14 @@ Des réponses courtes aux questions les plus fréquentes. Votre question n’y e
 
 ## La notification n’arrive pas
 
-- L’application n’envoie une notification que les jours où cela vaut la peine : un jour ensoleillé, ou des heures moins chères. Un jour gris, elle reste silencieuse. C’est vous qui choisissez leur fréquence, sous Paramètres → Notifications et présence.
-- Vérifiez que les notifications sont activées : Paramètres de votre téléphone → Applications → SunMoment → Notifications.
-- Vous êtes dans un autre fuseau horaire, par exemple en vacances ? Les notifications sont alors en pause, pour ne pas arriver à une heure bizarre. Vous les voulez quand même ? Sur l’écran Aujourd’hui, touchez « Prévenir quand même, à l’heure de chez moi ».
+- L’application n’envoie une notification que les jours où cela vaut la peine : un jour ensoleillé, ou des heures moins chères. Un jour gris, elle reste silencieuse. C’est vous qui choisissez leur fréquence, sous Paramètres → Notifications et présence. Un jour ensoleillé peut aussi rester silencieux : quand le soleil est le même que les jours précédents, qui ont déjà eu une notification, ou quand il n’y a pas encore de prévision météo pour ce jour.
+- Vérifiez que les notifications sont activées : Paramètres de votre téléphone → Applications → SunMoment → Notifications. Sur iPhone : Réglages → Notifications → SunMoment → Autoriser les notifications.
+- Vous êtes dans un autre fuseau horaire, par exemple en vacances ? Les notifications sont alors en pause, pour ne pas arriver à une heure bizarre. Vous les voulez quand même ? Sur l’écran Aujourd’hui, touchez « Prévenir quand même, à l’heure de chez moi ». Vous avez déménagé dans un autre fuseau horaire ? Choisissez votre nouveau lieu sous Paramètres → Lieu et panneaux.
 - Android limite les applications que vous n’avez pas ouvertes depuis un moment. Ouvrez SunMoment de temps en temps. Dans les Paramètres de votre téléphone → Applications → SunMoment → Batterie, choisissez « Sans restriction ».
 - Samsung : retirez SunMoment des « Applications en veille ». Xiaomi : activez le « Démarrage automatique ».
-- Votre téléphone retient-il des applications ? Un profil professionnel en pause (Android), le mode Concentration (Android) et Temps d’écran (iPhone) peuvent retenir les notifications. Vérifiez-y que SunMoment peut continuer à fonctionner.
+- iPhone : dans Réglages → Général → Actualisation en arrière-plan, activez SunMoment. Le mode Économie d’énergie est activé ? L’iPhone actualise alors moins les apps. Ne balayez pas SunMoment hors de la liste des apps ouvertes. Sinon l’iPhone ne l’actualise plus jusqu’à ce que vous rouvriez l’app.
+- Votre téléphone retient-il des applications ? Un profil professionnel en pause (Android), le mode Concentration (Android, iPhone) et Temps d’écran (iPhone) peuvent retenir les notifications. Vérifiez-y que SunMoment peut continuer à fonctionner. Sur iPhone, le résumé programmé peut aussi donner une notification plus tard.
+- Votre téléphone économise l’énergie et peut donner une notification un peu plus tard. Regardez dans l’app : elle montre toujours le moment actuel et le réglage du minuteur. Les notifications arrivent souvent trop tard ? Regardez alors la batterie, plus haut.
 - Cinq notifications sont passées sans que vous les touchiez, et sans que vous ouvriez l’application ? L’application se met alors en sourdine d’elle-même, pour ne pas continuer à vous déranger. La dernière notification le dit. Ouvrez l’application une fois, et elles reviennent.
 - L’application montre jour par jour pourquoi une notification est arrivée ou non : Paramètres → Aide et infos → Avis et aide → La notification n’arrive pas.
 - Votre essai est terminé et vous n’avez pas acheté ? Les notifications et le widget s’arrêtent alors. Vous ne pouvez pas payer ? Sous le bouton d’achat, touchez « Vous ne pouvez pas payer maintenant ? Utilisez SunMoment gratuitement. » Vous avez alors tout, sur ce téléphone.
@@ -30,7 +32,8 @@ Des réponses courtes aux questions les plus fréquentes. Votre question n’y e
 
 - L’installation et l’essai sont gratuits. Ensuite, vous pouvez acheter la version complète une seule fois. Il n’y a pas d’abonnement, et vous ne payez jamais automatiquement.
 - Le prix se trouve dans l’application sous Paramètres → SunMoment version complète, et dans la boutique. Vous le voyez toujours avant d’acheter.
-- Pas satisfait ? Vous avez 14 jours pour vous faire rembourser. Sur Android : envoyez-nous un message via Paramètres → Aide et infos → Avis et aide. Sur iPhone et iPad : demandez à Apple (reportaproblem.apple.com).
+- Sur Android : pas satisfait ? Vous avez 14 jours pour vous faire rembourser. Envoyez-nous un message via Paramètres → Aide et infos → Avis et aide. Sur iPhone et iPad : demandez le remboursement à Apple (reportaproblem.apple.com). Apple décide seule.
+- Tes droits légaux restent valables si l'app présente un défaut ou ne fonctionne pas comme promis.
 - Sur Android, vous pouvez aussi le demander vous-même à Google Play dans les 48 heures qui suivent l’achat (play.google.com, dans votre historique de commandes : « Signaler un problème »). C’est alors Google qui décide. Après 48 heures, Google vous renvoie vers nous : envoyez-nous un message, et nous vous remboursons dans les 14 jours.
 
 ## L’autre personne de mon foyer doit-elle payer aussi ?
@@ -40,7 +43,7 @@ Des réponses courtes aux questions les plus fréquentes. Votre question n’y e
 - Le Partage familial d’Apple est désactivé. La Bibliothèque familiale de Google Play ne partage pas non plus les achats dans l’application.
 - Vous ne pouvez donc pas l’offrir à quelqu’un d’autre. L’autre personne l’achète sur son propre téléphone.
 
-## Qu’est-ce que ça rapporte tant que je compense encore ?
+## Pays-Bas : Qu’est-ce que ça rapporte tant que je compense encore ?
 
 - Aux Pays-Bas, la compensation (salderen) s’arrête le 1er janvier 2027. Tant qu’elle dure, ce que vous renvoyez au réseau est déduit de ce que vous prenez. L’heure à laquelle vos appareils tournent change alors peu sur votre facture.
 - Vous payez des frais d’injection ? Chaque kWh que vous utilisez vous-même vous évite alors ces frais. Saisissez-les sous Paramètres → Électricité et prix.
@@ -71,6 +74,7 @@ Des réponses courtes aux questions les plus fréquentes. Votre question n’y e
 - Trop tard pour le moment prévu ? Si l’application dit « Si vous l’allumez maintenant, il tourne … au soleil », cela vaut encore la peine. Si elle dit « Trop tard pour un cycle au soleil », le moment est passé.
 - Vous avez oublié de toucher le bouton ? À côté de l’appareil, touchez « Autre heure » et choisissez « Lancé à un autre moment ». Cela marche aussi quand il est écrit « Passé ». Déjà noté, mais à une autre heure ? Corrigez-le avec « Modifier l’heure ».
 - Un jour gris et la vaisselle ne peut pas attendre ? Si un jour plus ensoleillé arrive, l’application indique ce jour ; ce qui peut attendre, gardez-le pour ce jour-là. Si aucun meilleur jour n’est en vue, l’application indique souvent les heures les plus ensoleillées d’aujourd’hui. S’il y a trop peu de soleil aujourd’hui, l’application le dit.
+- En hiver, votre toit reçoit parfois peu de soleil pendant des mois. L’app dit alors jusqu’à quel mois environ. Par une journée ensoleillée, vous voyez quand même le meilleur moment. Votre contrat a des heures bon marché ? Alors l’app les indique.
 
 ## Qu’est-ce qui reste gratuit ?
 
@@ -98,8 +102,8 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 
 - Un contrat dynamique aux Pays-Bas ? Les prix horaires néerlandais ne sont pas encore dans l’application. Les jours ensoleillés, votre soleil et les heures moins chères tombent en général le même après-midi. Regardez les heures moins chères dans l’application de votre fournisseur. Vous les voulez dans SunMoment ? Dites-le-nous dans l’application (Paramètres → Aide et infos → Avis et aide).
 - Vous avez des panneaux ? SunMoment planifie alors d’abord sur votre propre soleil : aux heures ensoleillées, votre propre électricité est la moins chère. L’application de votre fournisseur ne regarde que le prix. C’est pourquoi SunMoment peut indiquer une autre heure.
-- Avec des prix horaires, SunMoment calcule avec le prix de gros. Votre fournisseur y ajoute les taxes et sa propre marge. Les montants dans l’application de votre fournisseur sont donc plus élevés. L’heure la moins chère reste presque toujours la même.
-- Vous voulez voir dans SunMoment ce qu’un cycle vous coûte ? Saisissez les taxes et la marge de votre fournisseur sous Paramètres → Électricité et prix → « Votre propre prix par kWh ». Ce champ apparaît avec des prix horaires en euros ou en couronnes danoises.
+- Avec des prix horaires, SunMoment calcule avec le prix de gros. Votre fournisseur y ajoute les taxes et sa propre marge. Les montants dans l’application de votre fournisseur sont donc plus élevés. L’heure la moins chère est souvent la même, mais pas toujours.
+- Vous voulez voir dans SunMoment ce qu’un cycle vous coûte ? Saisissez les taxes et la marge de votre fournisseur sous Paramètres → Électricité et prix → « Votre propre prix par kWh ». Ce champ apparaît avec des prix horaires en euros ou en couronnes danoises. Dans une autre monnaie (couronnes suédoises ou norvégiennes, ou dollars australiens, par exemple), ce champ n’existe pas encore : l’app classe alors les heures selon le prix de marché, et l’heure la moins chère est souvent la même, mais pas toujours.
 - Les prix de demain arrivent en général dans SunMoment dans l’après-midi ou la soirée. Votre fournisseur les a parfois plus tôt.
 - L’application n’a pas encore de prix horaires pour votre lieu ? Elle le dit alors. Regardez les heures moins chères dans l’application de votre fournisseur.
 
@@ -119,7 +123,7 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 ## Pourquoi l’application ne planifie-t-elle jamais le sèche-linge la nuit ?
 
 - L’application ne planifie le sèche-linge que pendant que vous êtes éveillé : entre 07:00 et 22:00. Ne laissez pas tourner un sèche-linge pendant que vous dormez ou que vous êtes absent.
-- Vous dormez le jour, par exemple après un travail de nuit ? Sous Paramètres → Notifications et présence → « Pas de planification pendant votre sommeil », indiquez les heures où vous dormez. L’application ne planifie alors rien pendant ces heures.
+- Vous dormez le jour, par exemple après un travail de nuit ? Sous Paramètres → Notifications et présence → « Pas de planification pendant votre sommeil », indiquez les heures où vous dormez. L’application ne planifie alors rien pendant ces heures. Ces heures valent pour chaque jour. Votre planning change ? Adaptez-les alors.
 - Selon les pompiers néerlandais, de tous les appareils électriques, le sèche-linge est celui qui provoque le plus souvent un incendie. Nettoyez toujours bien ses filtres ([brandweer.nl, en néerlandais](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## L’application regarde-t-elle par heure ou par quart d’heure ?
@@ -128,8 +132,8 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 
 ## La prévision était fausse
 
-- L’application transforme les prévisions météo en électricité de vos panneaux. Une prévision n’est jamais exacte : un nuage qui se déplace autrement, du brouillard ou de la poussière font une différence.
-- Dites-le à l’application, elle en tient compte. Sur l’écran Aujourd’hui, l’application demande parfois : « Hier, c’était juste ? » Choisissez « Trop optimiste », « À peu près juste » ou « Trop pessimiste ». Vous trouvez aussi cette question sous Paramètres → Lieu et panneaux → Panneaux et batterie → Plus de détails.
+- L’application transforme les prévisions météo en électricité de vos panneaux. Une prévision n’est jamais exacte : un nuage qui se déplace autrement, du brouillard ou de la poussière font une différence. La météo ne voit pas la neige sur vos panneaux. Couverts de neige, les panneaux ne produisent presque rien, même au soleil ([CBS, institut statistique néerlandais](https://www.cbs.nl/nl-nl/longread/diversen/2023/onderzoek-naar-productiefactoren-zonnestroom-in-2022/2-het-schatten-van-zonnestroomproductie), décembre 2026). Ne répondez pas à « Hier, c’était juste ? » pour un tel jour : l’application n’en tire alors rien de faux.
+- Dites-le à l’application, elle en tient compte. Sur l’écran Aujourd’hui, l’application demande parfois : « Hier, c’était juste ? » Choisissez « Prévision trop ensoleillée », « À peu près juste » ou « Prévision trop sombre ». Vous trouvez aussi cette question sous Paramètres → Lieu et panneaux → Panneaux et batterie → Plus de détails.
 - Vous connaissez le chiffre exact ? Choisissez Plus → Vos économies → « L’estimation est-elle juste ? Saisissez la production d’hier » et saisissez les kWh (l’application de votre onduleur les montre). L’application ajuste son estimation ; les jours récents comptent le plus.
 - Le service météo utilisé par l’application est indiqué sous Paramètres → Aide et infos → Confidentialité et sources.
 
@@ -142,9 +146,15 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 ## J’ai une batterie domestique ou une batterie à brancher
 
 - Avec une batterie domestique, choisir le bon moment rapporte moins : la batterie absorbe déjà le surplus.
+- La batterie est pleine, par exemple lors d'une longue journée ensoleillée ? Le surplus repart alors vers le réseau, et le minuteur aide comme d'habitude.
 - Avec une batterie à brancher, choisir le bon moment rapporte encore : pendant qu’ils chauffent, le lave-linge et le lave-vaisselle tirent bien plus que ce que la batterie fournit.
 - Indiquez votre batterie et sa taille sous Paramètres → Lieu et panneaux. Sans taille, l’application ne montre pas de montant avec votre batterie.
 - L’application ne lit pas votre batterie et ne la pilote pas.
+
+## Voiture électrique, chauffe-eau ou pompe à chaleur
+
+- Vous rechargez une voiture électrique à la maison ? Indiquez-le dans les Paramètres. L’application dit alors sur combien d’ampères régler votre borne ou l’application de la voiture, et de quelle heure à quelle heure : sur votre propre soleil, ou sans panneaux aux heures moins chères. L’application ne commande pas la borne elle-même.
+- Vous avez des panneaux ? L’application planifie aussi un chauffe-eau électrique avec minuterie, ou une pompe à chaleur avec ballon d’eau chaude. Elle dit sur quelles heures régler son programme. Voiture et chauffe-eau font partie de la version complète.
 
 ## Je déménage, ou mes panneaux ou mes appareils changent
 
@@ -156,16 +166,21 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 
 ## J’ai deux logements
 
-- Pour l’instant, l’application connaît un seul logement : le lieu et les panneaux dans les Paramètres.
-- Vous êtes dans votre autre logement ? Sous Paramètres → Notifications et présence, activez une pause, avec « Pas de plan ni de widget non plus (pendant mon absence) ». Vous ne recevez alors ni plan ni notifications pour le logement où vous n’êtes pas.
-- Vous changez sans cesse de lieu, dans un sens puis dans l’autre ? Ce que l’application a appris sur votre toit repart alors de zéro à chaque fois.
-- Vous aimeriez deux logements dans l’application ? Dites-le-nous via Avis et aide et mettez un x devant « un deuxième logement ».
+- Ajoutez votre deuxième logement sous Paramètres → Application → Nouveau téléphone → « Ajouter un deuxième logement ». Chaque logement a son propre lieu, ses panneaux, ses appareils et son journal.
+- Ensuite, vous changez de logement sous Paramètres → Application → Logements. Ce que l’application a appris sur chaque toit ne repart donc pas de zéro à chaque fois.
 
 ## Comment régler le départ différé de ma machine ?
 
 - Chaque machine le fait à sa façon. Sur certaines, vous réglez le temps jusqu’à la fin, sur d’autres le temps jusqu’au départ, ou l’heure de fin. L’application demande quel type vous avez, puis vous dit quel réglage choisir.
 - Vous pouvez le relire sous Paramètres → Aide et infos → Comment régler le départ différé ?
 - Pas de départ différé ? L’application vous dit alors à quelle heure allumer l’appareil vous-même.
+
+## L’app fonctionne-t-elle sans internet ?
+
+- L’app a besoin d’internet pour la météo et les prix.
+- Sans internet, vous voyez la dernière prévision, avec l’heure à laquelle elle a été faite. Au tout premier démarrage, vous ne voyez encore rien.
+- L’app réessaie plus tard toute seule.
+- Vos réglages restent sur votre téléphone, même sans internet.
 
 ## Lire l’application de votre onduleur ou de votre batterie
 
@@ -180,12 +195,14 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 - Un compteur numérique change d’affichage au bout de quelques secondes. Le code devant indique de quelle valeur il s’agit.
 - Aux Pays-Bas : 1.8.1 et 1.8.2, c’est l’électricité que vous prenez au réseau (tarif bas et tarif normal). 2.8.1 et 2.8.2, c’est l’électricité que vous renvoyez. Certains compteurs affichent d’autres codes, comme 1 et 2, ou +T1 et -T1 : un signe moins veut alors dire renvoyé (gestionnaire de réseau néerlandais [Liander](https://www.liander.nl/meters-en-meterstanden/meterstanden-aflezen-en-doorgeven), en néerlandais, novembre 2026).
 - En Allemagne : 1.8.0 est l’électricité que vous prenez au réseau, 2.8.0 celle que vous injectez (gestionnaire de réseau allemand [e-netz Südhessen](https://www.e-netz-suedhessen.de/ablesen-messen/zaehlerwissen/stromzaehler), en allemand, novembre 2026).
+- En Belgique, c’est l’inverse : 1.8.1 est le tarif de jour et 1.8.2 le tarif de nuit. 2.8.1 et 2.8.2 est l’électricité que vous injectez (gestionnaire de réseau belge [Fluvius](https://www.fluvius.be/sites/fluvius/files/2023-10/handleiding-dm-elek-sagemcom-xs212-xt211.pdf), novembre 2026).
 - D’autres compteurs peuvent afficher d’autres codes. Le site de votre gestionnaire de réseau explique les vôtres.
 - Ce que vos panneaux ont produit se trouve dans l’application de votre onduleur, pas sur le compteur. Le compteur ne voit que l’électricité que vous n’utilisez pas vous-même.
 
 ## Il y a une coupure de courant
 
 - Les panneaux raccordés au réseau sont alors à l’arrêt, même au soleil. L’onduleur se coupe tout seul, pour qu’aucun courant n’aille sur le réseau pendant que des techniciens y travaillent (club automobile et de consommateurs néerlandais [ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), en néerlandais, novembre 2026).
+- Les panneaux et les câbles vers l'onduleur restent sous tension tant que la lumière les éclaire. N'y touche pas ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen), en néerlandais).
 - Avec une batterie domestique qui a une alimentation de secours, cela peut être différent. Consultez le mode d’emploi de votre batterie.
 - Une machine attendait son départ différé ? Après une coupure de courant, le réglage peut avoir disparu. Vérifiez-le.
 - SunMoment ne détecte pas les coupures de courant. Le plan dans l’application reste tel qu’il était.

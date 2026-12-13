@@ -10,12 +10,14 @@ Korte svar på de spørgsmål, vi får oftest. Står dit spørgsmål ikke her? I
 
 ## Beskeden kommer ikke
 
-- Appen sender kun en besked på dage, hvor det kan betale sig: en solrig dag eller billige timer. På en grå dag er den stille. Hvor tit du får en, vælger du under Indstillinger → Beskeder og hjemme.
-- Tjek, at beskeder er slået til: telefonens Indstillinger → Apps → SunMoment → Notifikationer.
-- Er din telefon i en anden tidszone, for eksempel på ferie? Så holder beskederne pause, så de ikke kommer på et mærkeligt tidspunkt. Vil du have dem alligevel? Tryk på »Giv besked alligevel, efter uret derhjemme« på skærmen I dag.
+- Appen sender kun en besked på dage, hvor det kan betale sig: en solrig dag eller billige timer. På en grå dag er den stille. Hvor tit du får en, vælger du under Indstillinger → Beskeder og hjemme. Også en solrig dag kan være stille: når solen er den samme som dagene før, der allerede fik en notifikation, eller når der endnu ikke er en vejrudsigt for dagen.
+- Tjek, at beskeder er slået til: telefonens Indstillinger → Apps → SunMoment → Notifikationer. På iPhone: Indstillinger → Notifikationer → SunMoment → Tillad notifikationer.
+- Er din telefon i en anden tidszone, for eksempel på ferie? Så holder beskederne pause, så de ikke kommer på et mærkeligt tidspunkt. Vil du have dem alligevel? Tryk på »Giv besked alligevel, efter uret derhjemme« på skærmen I dag. Er du flyttet til en anden tidszone? Vælg dit nye sted under Indstillinger → Sted og solceller.
 - Android begrænser apps, som du ikke har åbnet i et stykke tid. Åbn SunMoment en gang imellem. Vælg »Ubegrænset« under telefonens Indstillinger → Apps → SunMoment → Batteri.
 - Samsung: tag SunMoment ud af »Apps i dvale«. Xiaomi: slå »Autostart« til.
-- Holder din telefon apps tilbage? En arbejdsprofil på pause (Android), fokustilstand (Android) og Skærmtid (iPhone) kan holde beskeder tilbage. Tjek dér, at SunMoment må blive ved med at arbejde.
+- iPhone: slå SunMoment til under Indstillinger → Generelt → Opdater apps i baggrunden. Er Strømsparetilstand slået til? Så opdaterer iPhone apps sjældnere. Swip ikke SunMoment væk fra oversigten over åbne apps. Så opdaterer iPhonen den ikke, før du åbner appen igen.
+- Holder din telefon apps tilbage? En arbejdsprofil på pause (Android), fokustilstand (Android, iPhone) og Skærmtid (iPhone) kan holde beskeder tilbage. Tjek dér, at SunMoment må blive ved med at arbejde. På iPhone kan notifikationsoversigten også give en besked senere.
+- Din telefon sparer strøm og kan give en besked lidt senere. Se i appen: der står altid det aktuelle tidspunkt og timerindstillingen. Kommer beskeder tit for sent? Så se under batteri, ovenfor.
 - Er der gået fem beskeder uden et tryk, og uden at du har åbnet appen? Så bliver appen selv stille, så den ikke bliver ved med at forstyrre dig. Den sidste besked siger det. Åbn appen én gang, så kommer de igen.
 - Appen viser for hver dag, hvorfor en besked kom eller ikke kom: Indstillinger → Hjælp og info → Feedback og hjælp → Beskeden kommer ikke.
 - Er din prøveperiode slut, og har du ikke købt? Så stopper beskederne og widgetten. Kan du ikke betale? Tryk under købsknappen på »Kan du ikke betale lige nu? Brug SunMoment gratis.« Så får du det hele, på denne telefon.
@@ -30,7 +32,8 @@ Korte svar på de spørgsmål, vi får oftest. Står dit spørgsmål ikke her? I
 
 - Det er gratis at installere og prøve. Derefter kan du købe den fulde version én gang. Der er intet abonnement, og du betaler aldrig automatisk.
 - Prisen står i appen under Indstillinger → SunMoment fuld version, og i butikken. Du ser den altid, før du køber.
-- Ikke tilfreds? Inden for 14 dage får du pengene tilbage. På Android: send os en besked via Indstillinger → Hjælp og info → Feedback og hjælp. På iPhone og iPad: spørg Apple (reportaproblem.apple.com).
+- På Android: ikke tilfreds? Inden for 14 dage får du pengene tilbage. Send os en besked via Indstillinger → Hjælp og info → Feedback og hjælp. På iPhone og iPad: bed Apple om pengene tilbage (reportaproblem.apple.com). Apple bestemmer selv.
+- Dine lovmæssige rettigheder gælder stadig, hvis appen har en fejl eller ikke virker som lovet.
 - På Android kan du også selv spørge Google Play inden for de første 48 timer efter købet (play.google.com, i din ordrehistorik: »Rapportér et problem«). Så er det Google, der beslutter. Efter 48 timer sender Google dig videre til os: send os en besked, så betaler vi dig tilbage inden for de 14 dage.
 
 ## Skal den anden person i min husstand også betale?
@@ -40,7 +43,7 @@ Korte svar på de spørgsmål, vi får oftest. Står dit spørgsmål ikke her? I
 - Apples Familiedeling er slået fra. Google Plays familiebibliotek deler heller ikke køb i apps.
 - Du kan derfor ikke købe den til en anden som gave. Den anden person køber den på sin egen telefon.
 
-## Hvad sparer det, mens jeg stadig har nettoafregning?
+## Nederlandene: Hvad sparer det, mens jeg stadig har nettoafregning?
 
 - I Nederlandene stopper nettoafregningen (salderen) den 1. januar 2027. Så længe den gælder, bliver det, du sender ud på nettet, modregnet i det, du tager fra nettet. Hvornår dine apparater kører, betyder så kun lidt for din regning.
 - Betaler du for at levere strøm til nettet? Så sparer du de penge for hver kWh, du selv bruger. Indtast dem under Indstillinger → Strøm og pris.
@@ -71,6 +74,7 @@ Korte svar på de spørgsmål, vi får oftest. Står dit spørgsmål ikke her? I
 - For sent til det planlagte tidspunkt? Siger appen »Tænder du den nu, kører den … på sol«, kan det stadig betale sig. Siger den »For sent til en hel kørsel på solstrøm«, er tidspunktet forbi.
 - Glemt at trykke? Tryk på »Andet tidspunkt« ved apparatet, og vælg »Startet på et andet tidspunkt«. Det virker også, når der står »Forbi«. Allerede markeret, men på et andet tidspunkt? Ret det med »Ret tidspunkt«.
 - En grå dag, og opvasken kan ikke vente? Kommer der en mere solrig dag, nævner appen den dag; det, der kan vente, gemmer du til den. Er der ingen bedre dag i sigte, nævner appen ofte dagens mest solrige timer. Er der for lidt sol i dag, siger appen det.
+- Om vinteren får dit tag nogle gange lidt sol i flere måneder. Appen siger så, indtil cirka hvilken måned. På en solrig dag ser du stadig det bedste tidspunkt. Har din aftale billige timer? Så nævner appen dem.
 
 ## Hvad forbliver gratis?
 
@@ -98,8 +102,8 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 
 - En dynamisk aftale i Nederlandene? Nederlandske timepriser er endnu ikke i appen. På solrige dage peger din sol og de billige timer som regel på den samme eftermiddag. Se de billige timer i dit elselskabs app. Vil du have dem i SunMoment? Sig det til os i appen (Indstillinger → Hjælp og info → Feedback og hjælp).
 - Har du solceller? Så planlægger SunMoment først efter din egen sol: i solrige timer er din egen strøm billigst. Dit elselskabs app ser kun på prisen. Derfor kan SunMoment nævne en anden time.
-- Med timepriser regner SunMoment med spotprisen. Dit elselskab lægger afgifter og sit eget tillæg oveni. Beløbene i dit elselskabs app er derfor højere. Den billigste time er næsten altid den samme time.
-- Vil du se i SunMoment, hvad en kørsel koster dig? Indtast dine afgifter og tillæg under Indstillinger → Strøm og pris → »Din egen pris pr. kWh«. Feltet findes ved timepriser i euro eller danske kroner.
+- Med timepriser regner SunMoment med spotprisen. Dit elselskab lægger afgifter og sit eget tillæg oveni. Beløbene i dit elselskabs app er derfor højere. Den billigste time er tit den samme time, men ikke altid.
+- Vil du se i SunMoment, hvad en kørsel koster dig? Indtast dine afgifter og tillæg under Indstillinger → Strøm og pris → »Din egen pris pr. kWh«. Feltet findes ved timepriser i euro eller danske kroner. I en anden valuta (fx svenske eller norske kroner eller australske dollar) findes feltet ikke endnu: så sorterer appen timerne efter børsprisen, og den billigste time er tit den samme, men ikke altid.
 - Morgendagens priser kommer som regel ind i SunMoment i løbet af eftermiddagen eller aftenen. Dit elselskab har dem nogle gange tidligere.
 - Har appen endnu ingen timepriser for dit sted? Så siger appen det. Se de billige timer i dit elselskabs app.
 
@@ -119,7 +123,7 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 ## Hvorfor planlægger appen aldrig tørretumbleren om natten?
 
 - Appen planlægger kun tørretumbleren, mens du er vågen: mellem 07:00 og 22:00. Lad ikke en tørretumbler køre, mens du sover eller er ude.
-- Sover du om dagen, for eksempel efter en nattevagt? Indstil de timer, du sover, under Indstillinger → Beskeder og hjemme → »Planlæg ikke, mens du sover«. Så planlægger appen intet i de timer.
+- Sover du om dagen, for eksempel efter en nattevagt? Indstil de timer, du sover, under Indstillinger → Beskeder og hjemme → »Planlæg ikke, mens du sover«. Så planlægger appen intet i de timer. Timerne gælder for hver dag. Skifter din vagtplan? Så ret dem.
 - Ifølge det nederlandske brandvæsen er tørretumbleren det elektriske apparat, der oftest starter en brand. Rens altid filtrene godt ([brandweer.nl, på nederlandsk](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Ser appen på hver time eller hvert kvarter?
@@ -128,7 +132,7 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 
 ## Prognosen var forkert
 
-- Appen omsætter vejrudsigten til strøm fra dine paneler. En prognose er aldrig præcis: en sky, der bevæger sig anderledes, tåge eller støv gør en forskel.
+- Appen omsætter vejrudsigten til strøm fra dine paneler. En prognose er aldrig præcis: en sky, der bevæger sig anderledes, tåge eller støv gør en forskel. Vejrudsigten ser ikke sne på dine solceller. Med sne på leverer de næsten intet, selv i solskin ([CBS, Hollands statistikbureau](https://www.cbs.nl/nl-nl/longread/diversen/2023/onderzoek-naar-productiefactoren-zonnestroom-in-2022/2-het-schatten-van-zonnestroomproductie), december 2026). Svar ikke på »Passede det i går?« for sådan en dag, så lærer appen ikke noget forkert af den.
 - Sig det til appen, så lærer den af det. På skærmen I dag spørger appen nogle gange: »Passede det i går?« Vælg »Prognosen var for solrig«, »Passede fint« eller »Prognosen var for grå«. Du finder også spørgsmålet under Indstillinger → Sted og solceller → Paneler og batteri → Flere detaljer.
 - Kender du det præcise tal? Vælg Mere → Din besparelse → »Passer skønnet? Indtast gårsdagens produktion«, og indtast dine kWh (din inverter-app viser dem). Appen justerer sit skøn med det; de seneste dage tæller mest.
 - Hvilken vejrtjeneste appen bruger, står under Indstillinger → Hjælp og info → Privatliv og kilder.
@@ -142,9 +146,15 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 ## Jeg har et hjemmebatteri eller et plug-in-batteri
 
 - Med et hjemmebatteri betaler det sig mindre at vælge tidspunkt: batteriet tager allerede overskuddet.
+- Er batteriet fuldt, for eksempel på en lang solrig dag? Så går overskuddet til nettet igen, og timeren hjælper som altid.
 - Med et plug-in-batteri betaler det sig stadig at vælge tidspunkt: mens de varmer op, trækker vaskemaskinen og opvaskemaskinen langt mere, end batteriet leverer.
 - Indtast dit batteri og dets størrelse under Indstillinger → Sted og solceller. Uden størrelse viser appen intet beløb med dit batteri.
 - Appen læser ikke dit batteri og styrer det ikke.
+
+## Elbil, varmtvandsbeholder eller varmepumpe
+
+- Lader du en elbil hjemme? Angiv det under Indstillinger. Appen siger så, hvor mange ampere du sætter ladeboksen eller bilens app på, og fra hvornår til hvornår: på din egen sol, eller uden solceller i de billige timer. Appen styrer ikke selv ladeboksen.
+- Har du solceller? Så planlægger appen også en elektrisk varmtvandsbeholder med timer eller en varmepumpe med varmtvandsbeholder. Den siger, hvilke timer du sætter programmet på. Bil og varmtvandsbeholder hører til den fulde version.
 
 ## Jeg flytter, eller mine paneler eller apparater ændrer sig
 
@@ -156,16 +166,21 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 
 ## Jeg har to hjem
 
-- Appen kender indtil videre ét hjem: stedet og panelerne i Indstillinger.
-- Er du i dit andet hjem? Slå en pause til under Indstillinger → Beskeder og hjemme, med »Heller ingen plan og widget (jeg er væk)«. Så får du ingen plan og ingen beskeder for det hjem, hvor du ikke er.
-- Skifter du sted frem og tilbage hele tiden? Så starter det, appen har lært om dit tag, forfra hver gang.
-- Vil du gerne have to hjem i appen? Sig det til os via Feedback og hjælp, og sæt et x ved »et hjem mere«.
+- Tilføj dit andet hjem under Indstillinger → App → Ny telefon → »Tilføj et hus mere«. Hvert hus har sit eget sted, egne paneler, apparater og log.
+- Derefter skifter du hus under Indstillinger → App → Huse. Så starter det, appen har lært om hvert tag, ikke forfra hver gang.
 
 ## Hvordan indstiller jeg timeren på min maskine?
 
 - Hver maskine gør det på sin måde. På nogle indstiller du tiden, til den er færdig, på andre tiden, til den starter, eller klokkeslættet, hvor den slutter. Appen spørger, hvilken slags du har, og fortæller dig så, hvilken indstilling du skal vælge.
 - Du kan læse det igen under Indstillinger → Hjælp og info → Hvordan indstiller jeg timeren?
 - Ingen timer? Så fortæller appen dig, hvornår du selv skal tænde den.
+
+## Virker appen uden internet?
+
+- Appen skal bruge internet til vejret og priserne.
+- Uden internet ser du den seneste prognose, med tidspunktet hvor den blev lavet. Ved den allerførste start ser du endnu ingenting.
+- Appen prøver igen senere af sig selv.
+- Dine indstillinger bliver på din telefon, også uden internet.
 
 ## Sådan læser du appen til din inverter eller dit batteri
 
@@ -180,12 +195,14 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 - En digital måler viser en ny visning med få sekunders mellemrum. Koden foran siger, hvilken visning det er.
 - I Nederlandene: 1.8.1 og 1.8.2 er den strøm, du tager fra nettet (lav og normal tarif). 2.8.1 og 2.8.2 er den strøm, du sender ud. Nogle målere viser andre koder, som 1 og 2 eller +T1 og -T1: et minus betyder så sendt ud (nederlandsk netselskab [Liander](https://www.liander.nl/meters-en-meterstanden/meterstanden-aflezen-en-doorgeven), på nederlandsk, november 2026).
 - I Tyskland: 1.8.0 er den strøm, du tager fra nettet, 2.8.0 den strøm, du leverer til nettet (tysk netselskab [e-netz Südhessen](https://www.e-netz-suedhessen.de/ablesen-messen/zaehlerwissen/stromzaehler), på tysk, november 2026).
+- I Belgien er det omvendt: 1.8.1 er dagtakst og 1.8.2 nattakst. 2.8.1 og 2.8.2 er den strøm, du leverer til nettet (belgisk netselskab [Fluvius](https://www.fluvius.be/sites/fluvius/files/2023-10/handleiding-dm-elek-sagemcom-xs212-xt211.pdf), november 2026).
 - Andre målere kan vise andre koder. Dit netselskabs hjemmeside forklarer dine.
 - Det, dine paneler har lavet, står i din inverter-app, ikke på måleren. Måleren ser kun den strøm, du ikke selv bruger.
 
 ## Der er strømafbrydelse
 
 - Solceller, der er koblet til nettet, er så slukket, også i solskin. Inverteren slår sig selv fra, så der ikke går strøm ud på nettet, mens montører arbejder på det (nederlandsk motor- og forbrugerklub [ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), på nederlandsk, november 2026).
+- Panelerne og kablerne til inverteren er stadig under spænding, så længe der falder lys på dem. Rør dem ikke ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen), på hollandsk).
 - Med et hjemmebatteri med nødstrøm kan det være anderledes. Se i batteriets vejledning.
 - Ventede en maskine på sin timer? Efter en strømafbrydelse kan indstillingen være væk. Tjek den.
 - SunMoment opdager ikke en strømafbrydelse. Planen i appen forbliver, som den var.

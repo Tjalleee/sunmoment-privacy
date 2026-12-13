@@ -10,12 +10,14 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 
 ## The notification does not come
 
-- The app only sends a notification on days when it is worth it: a sunny day, or cheap hours. On a grey day it stays quiet. How often you get one is your choice, under Settings → Notifications and home.
-- Check that notifications are on: your phone's Settings → Apps → SunMoment → Notifications.
-- Is your phone in another time zone, for example on holiday? Then the notifications pause, so they do not come at an odd time. Want them anyway? On Today, tap "Notify anyway, on home time".
+- The app only sends a notification on days when it is worth it: a sunny day, or cheap hours. On a grey day it stays quiet. How often you get one is your choice, under Settings → Notifications and home. A sunny day can stay quiet too: when the sun is the same as on the days before, which already had a notification, or when there is no forecast for that day yet.
+- Check that notifications are on: your phone's Settings → Apps → SunMoment → Notifications. On iPhone: Settings → Notifications → SunMoment → Allow Notifications.
+- Is your phone in another time zone, for example on holiday? Then the notifications pause, so they do not come at an odd time. Want them anyway? On Today, tap "Notify anyway, on home time". Moved to another time zone? Choose your new place under Settings → Place and panels.
 - Android restricts apps you have not opened for a while. Open SunMoment now and then. Under your phone's Settings → Apps → SunMoment → Battery, choose "Unrestricted".
 - Samsung: take SunMoment out of "Sleeping apps". Xiaomi: switch "Autostart" on.
-- Does your phone hold apps back? A paused work profile (Android), Focus mode (Android) and Screen Time (iPhone) can hold notifications back. Check there that SunMoment may keep working.
+- iPhone: in Settings → General → Background App Refresh, switch SunMoment on. Is Low Power Mode on? Then the iPhone refreshes apps less. Do not swipe SunMoment away from the list of open apps. Then the iPhone stops refreshing it until you open the app again.
+- Does your phone hold apps back? A paused work profile (Android), Focus mode (Android, iPhone) and Screen Time (iPhone) can hold notifications back. Check there that SunMoment may keep working. On iPhone, the Notification Summary can also give a notification later.
+- Your phone saves power and can give a notification a bit later. Look in the app: it always shows the current moment and the timer setting. Do notifications often come too late? Then look at the battery, above.
 - Did five notifications go by without a tap, and without you opening the app? Then the app goes quiet by itself, so it does not keep disturbing you. The last notification says so. Open the app once and they come back.
 - The app shows per day why a notification did or did not come: Settings → Help and info → Feedback & help → Notification not arriving.
 - Is your trial over and did you not buy? Then the notifications and the widget stop. Can't pay for it? Under the buy button, tap "Can't pay for it right now? Use SunMoment for free." Then you get everything, on this phone.
@@ -30,7 +32,8 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 
 - Installing and the trial are free. After that you can buy the full version once. There is no subscription, and you never pay automatically.
 - The price is in the app under Settings → SunMoment full version, and in the store. You always see it before you buy.
-- Not satisfied? Within 14 days you get your money back. On Android: send us a message through Settings → Help and info → Feedback & help. On iPhone and iPad: ask Apple (reportaproblem.apple.com).
+- On Android: not satisfied? Within 14 days you get your money back. Send us a message through Settings → Help and info → Feedback & help. On iPhone and iPad: ask Apple for your money back (reportaproblem.apple.com). Apple decides itself.
+- Your legal rights still apply if the app is faulty or does not work as promised.
 - On Android you can also ask Google Play yourself in the first 48 hours after the purchase (play.google.com, in your order history: "Report a problem"). Google decides then. After 48 hours Google sends you to us: send us a message, and within the 14 days we pay you back.
 
 ## Does the other person in my home have to pay too?
@@ -40,7 +43,7 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 - Apple's Family Sharing is off. Google Play's Family Library does not share in-app purchases either.
 - So buying it for someone else, as a gift, is not possible. The other person buys it on their own phone.
 
-## What does it save while I still have net metering?
+## Netherlands: What does it save while I still have net metering?
 
 - In the Netherlands net metering ends on 1 January 2027. As long as you net, what you send back is set off against what you take. The time your appliances run then changes little on your bill.
 - Do you pay feed-in costs? Then every kWh you use yourself saves you those costs. Enter them under Settings → Power and price.
@@ -71,6 +74,7 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 - Too late for the planned moment? If the app says "Switch it on now and it runs … on sun", it is still worth it. If it says "Too late for a full run on the sun", the moment has passed.
 - Forgot to tap? Next to the appliance, tap "Another time" and choose "Started at another time". That also works when it says "Passed". Marked already, but at another time? Correct it with "Change time".
 - A grey day and the dishes cannot wait? If a sunnier day is coming, the app names that day; what can wait, keep for it. If no better day is in sight, the app often names today's sunniest hours. If there is too little sun today, the app says so.
+- In winter your roof sometimes gets little sun for months. The app then says until about which month. On a sunny day you still see the best moment. Does your contract have cheap hours? Then the app names them.
 
 ## What stays free?
 
@@ -98,8 +102,8 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 
 - A dynamic contract in the Netherlands? Dutch hourly prices are not in the app yet. On sunny days your sun and the cheap hours usually point to the same afternoon. Look in your supplier's app for the cheap hours. Want them in SunMoment? Let us know in the app (Settings → Help and info → Feedback & help).
 - Do you have panels? Then SunMoment plans on your own sun first: in sunny hours your own power is cheapest. Your supplier's app only looks at the price. That is why SunMoment can name another hour.
-- With hourly prices SunMoment counts with the exchange price. Your supplier adds taxes and its own surcharge. So the amounts in your supplier's app are higher. The cheapest hour is almost always the same hour.
-- Want to see in SunMoment what a run costs you? Enter your taxes and surcharge under Settings → Power and price → "Your own price per kWh". That field is there with hourly prices in euros or Danish kroner.
+- With hourly prices SunMoment counts with the exchange price. Your supplier adds taxes and its own surcharge. So the amounts in your supplier's app are higher. The cheapest hour is often the same hour, but not always.
+- Want to see in SunMoment what a run costs you? Enter your taxes and surcharge under Settings → Power and price → "Your own price per kWh". That field is there with hourly prices in euros or Danish kroner. In another currency (Swedish or Norwegian kronor or Australian dollars, for example) the field is not there yet: the app then ranks the hours by the exchange price, and the cheapest hour is often the same, but not always.
 - Tomorrow's prices usually come into SunMoment during the afternoon or evening. Your supplier sometimes has them earlier.
 - Does the app have no hourly prices for your place yet? Then the app says so. Look in your supplier's app for the cheap hours.
 
@@ -119,7 +123,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 ## Why does the app never plan the dryer at night?
 
 - The app only plans the dryer while you are awake: between 07:00 and 22:00. Do not let a dryer run while you sleep or are out.
-- Do you sleep during the day, for example after a night shift? Under Settings → Notifications and home → "Don't plan while you sleep", set the hours you sleep. The app then plans nothing in those hours.
+- Do you sleep during the day, for example after a night shift? Under Settings → Notifications and home → "Don't plan while you sleep", set the hours you sleep. The app then plans nothing in those hours. These hours count for every day. Does your schedule change? Then change them.
 - The Dutch fire service says that of all electrical appliances, the dryer is the most likely to cause a fire. Always clean its filters well ([brandweer.nl](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Does the app look per hour or per quarter hour?
@@ -128,7 +132,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 
 ## The forecast was wrong
 
-- The app turns the weather forecast into power from your panels. A forecast is never exact: a cloud that moves differently, fog or dust makes a difference.
+- The app turns the weather forecast into power from your panels. A forecast is never exact: a cloud that moves differently, fog or dust makes a difference. The forecast does not see snow on your panels. With snow on them, panels deliver almost nothing, even in sunshine ([CBS, Statistics Netherlands](https://www.cbs.nl/nl-nl/longread/diversen/2023/onderzoek-naar-productiefactoren-zonnestroom-in-2022/2-het-schatten-van-zonnestroomproductie), December 2026). Don't answer "Was yesterday right?" for such a day, so the app learns nothing wrong from it.
 - Tell the app, and it learns from it. On Today the app sometimes asks: "Was yesterday right?" Choose "Forecast too sunny", "About right" or "Forecast too gloomy". You also find this question under Settings → Place and panels → Panels and battery → More details.
 - Know the exact number? Choose More → Your savings → "Is the estimate right? Enter how much your panels made yesterday" and enter the kWh (your inverter's app shows them). The app adjusts its estimate with it; recent days count the most.
 - Which weather service the app uses is under Settings → Help and info → Privacy & sources.
@@ -142,9 +146,15 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 ## I have a home battery or a plug-in battery
 
 - With a home battery, timing pays off less: the battery already takes in the surplus.
+- Is the battery full, for example on a long sunny day? Then the surplus goes to the grid again, and the timer helps as usual.
 - With a plug-in battery, timing still pays off: while heating, the washing machine and dishwasher draw far more than the battery delivers.
 - Enter your battery and its size under Settings → Place and panels. Without a size the app shows no amount with your battery.
 - The app does not read your battery and does not control it.
+
+## Electric car, boiler or heat pump
+
+- Do you charge an electric car at home? Fill it in under Settings. The app then says how many amps to set on your charger or car app, and from when to when: on your own sun, or without panels in the cheap hours. The app does not control the charger itself.
+- Do you have panels? Then the app also plans an electric boiler with a time switch, or a heat pump with a hot-water tank. It says which hours to set in its program. Car and boiler are part of the full version.
 
 ## I'm moving, or my panels or appliances change
 
@@ -156,16 +166,21 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 
 ## I have two homes
 
-- The app knows one home for now: the place and the panels in Settings.
-- Are you at your other home? Under Settings → Notifications and home, turn on a pause, with "Also hide the plan and widget (I'm away)". Then you get no plan and no notifications for the home where you are not.
-- Do you keep changing your place back and forth? Then what the app learned about your roof starts over each time.
-- Would you like two homes in the app? Let us know through Feedback & help and put an x at "a second home".
+- Add your second home under Settings → App → New phone → "Add a second home". Each home has its own place, panels, appliances and log.
+- After that, you switch homes under Settings → App → Homes. So what the app learned about each roof does not start over each time.
 
 ## How do I set the timer on my machine?
 
 - Every machine does it differently. On some you set the time until it is done, on others the time until it starts or the clock time it ends. The app asks which kind you have and then tells you which setting to choose.
 - You can read it again under Settings → Help and info → How do I set the timer?
 - No timer? Then the app tells you what time to switch it on yourself.
+
+## Does the app work without internet?
+
+- The app needs internet for the weather and the prices.
+- Without internet you see the last forecast, with the time it was made. At the very first start you see nothing yet.
+- The app tries again later by itself.
+- Your settings stay on your phone, also without internet.
 
 ## How to read your inverter or battery app
 
@@ -180,12 +195,14 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - A digital meter shows a different reading every few seconds. The code in front says which reading it is.
 - In the Netherlands: 1.8.1 and 1.8.2 is the power you take from the grid (low and normal rate). 2.8.1 and 2.8.2 is the power you send back. Some meters show other codes, such as 1 and 2, or +T1 and -T1: a minus sign then means sent back (Dutch grid operator [Liander](https://www.liander.nl/meters-en-meterstanden/meterstanden-aflezen-en-doorgeven), November 2026).
 - In Germany: 1.8.0 is the power you take from the grid, 2.8.0 the power you feed in (German grid operator [e-netz Südhessen](https://www.e-netz-suedhessen.de/ablesen-messen/zaehlerwissen/stromzaehler), November 2026).
+- In Belgium it is the other way round: 1.8.1 is the day rate and 1.8.2 the night rate. 2.8.1 and 2.8.2 is the power you send back (Belgian grid operator [Fluvius](https://www.fluvius.be/sites/fluvius/files/2023-10/handleiding-dm-elek-sagemcom-xs212-xt211.pdf), November 2026).
 - Other meters can show other codes. Your grid operator's website explains yours.
 - What your panels made is in your inverter app, not on the meter. The meter only sees the power you do not use yourself.
 
 ## There is a power cut
 
 - Panels connected to the grid are then off, even in the sun. The inverter switches itself off, so no power goes onto the grid while engineers work on it (Dutch motoring and consumer club [ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), November 2026).
+- The panels and the cables to the inverter stay live as long as light falls on them. Do not touch them ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen), in Dutch).
 - With a home battery that has backup power, this can be different. Look in your battery's manual.
 - Was a machine waiting on its timer? After a power cut the setting may be gone. Check it.
 - SunMoment does not notice a power cut. The plan in the app stays as it was.

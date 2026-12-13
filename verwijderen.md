@@ -6,12 +6,17 @@ lang: nl
 
 # Je SunMoment-gegevens verwijderen
 
-*SunMoment van Gala Apps · 27 november 2026*
+*Laatst bijgewerkt: 11 december 2026*
 
 SunMoment heeft **geen account**. Bijna alles staat alleen op je eigen
 telefoon. Meestal verwijder je het dus zelf, meteen. Hieronder staat per
 soort gegeven hoe dat gaat, en wat er bewaard blijft en hoe lang. Alles
 staat ook in de [privacyverklaring](nl.md).
+
+**In het kort**
+
+1. Koppelde je huisgenoten? Tik eerst op Instellingen → App → Huisgenoten → **Ontkoppelen**.
+2. Verwijder de app, of tik op Instellingen → App → **Alles wissen en opnieuw beginnen**. Dan is alles op je telefoon meteen weg.
 
 ## 1. Alles op je telefoon
 
@@ -27,8 +32,7 @@ dan één huis, dan staan de instellingen en logboeken van elk huis op je
 telefoon; de app verwijderen of de gegevens wissen haalt alle huizen weg. Koppel je huisgenoten, dan staan je beurten
 en de instellingen van je huis ook versleuteld bij Bunny.net (zie punt 2).
 
-- **Koppelde je huisgenoten?** Tik dan eerst in de app op Instellingen →
-  App → Huisgenoten → **Ontkoppelen** (zie punt 2). Verwijder daarna de app.
+- **Koppelde je huisgenoten?** Doe dan eerst punt 2.
 - **In de app:** Instellingen → App → **Alles wissen en opnieuw beginnen**.
   Dit wist je instellingen en logboeken op deze telefoon en haalt hem ook
   uit je huishouden. De app blijft staan; je aankoop en je proef blijven.
@@ -40,17 +44,17 @@ en de instellingen van je huis ook versleuteld bij Bunny.net (zie punt 2).
   Reservekopieën).
   Alleen de sleutel van de koppeling met je huishouden en de codes van
   gekoppelde apparaten blijven dan nog in de sleutelhanger van je iPhone of
-  iPad (alleen op dat toestel, nooit in een back-up). Wil je ook die wissen,
-  kies dan vóór het verwijderen in de app Instellingen → App → Nieuwe
-  telefoon → **Alles wissen en opnieuw beginnen**. Installeer je de app
+  iPad (alleen op dat toestel, nooit in een back-up). Wil je ook die wissen?
+  Kies dan in de app Instellingen → App → **Alles wissen en opnieuw
+  beginnen**, voordat je de app verwijdert. Installeer je de app
   opnieuw, dan wist hij ze bij de eerste start.
 
-Dan is het meteen weg. Er blijft niets bewaard, behalve wat hierboven bij
+Er blijft niets bewaard, behalve wat hierboven bij
 iPhone en iPad staat en bestanden die je zelf opsloeg (hieronder).
 
 **Bestanden die je zelf maakte:** een bestand van Instellingen → App →
 Nieuwe telefoon, een maandplaatje dat je deelde, een agendabestand (.ics)
-van een beurt of je logboek als spreadsheet (CSV) staat waar jij het
+van een beurt of je logboek als spreadsheet (CSV): die staan waar jij ze
 neerzette (bijvoorbeeld in je mail, een clouddienst of Bestanden). De app
 stuurt die nooit naar ons. Wis ze daar zelf; wij kunnen er niet bij.
 
@@ -100,7 +104,7 @@ punt 2).
 ## 5. Wat bewaard blijft
 
 - **Aankopen:** Google (Google Play) of Apple (App Store) regelen de
-  betaling, onder hun eigen privacyregels; vraag hun om te wissen wat zij
+  betaling, onder hun eigen privacyregels; vraag hen om te wissen wat zij
   bewaren. Wij krijgen van Google alleen ordergegevens (ordernummer, land,
   bedrag), en van Apple verkoopcijfers zonder iets wat naar jou wijst. Die
   moeten we **7 jaar** bewaren (Nederlandse belastingwet).
@@ -108,7 +112,7 @@ punt 2).
   vak naar Bright Sky of Bunny.net. Wij bewaren die verzoeken niet en kunnen
   ze niet aan jou koppelen. Bunny.net houdt het technische logboek van een
   verzoek hooguit 20–30 seconden in het geheugen. Bright Sky is een
-  zelfstandige dienst; vraag hun naar hun eigen logboeken (brightsky.dev).
+  zelfstandige dienst; vraag hen naar hun eigen logboeken (brightsky.dev).
 
 Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, Nederland ·
 KvK 87752131

@@ -8,17 +8,19 @@ lang: de
 
 Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der App: Einstellungen → Hilfe und Infos → Feedback & Hilfe. Du kannst auch mailen: support@sunmoment.earth.
 
-## Die Benachrichtigung kommt nicht
+## Der Hinweis kommt nicht
 
-- Die App schickt nur an Tagen eine Benachrichtigung, an denen es sich lohnt: an einem sonnigen Tag oder bei günstigen Stunden. An einem grauen Tag bleibt es still. Wie oft du eine bekommst, wählst du unter Einstellungen → Benachrichtigungen und Zuhause.
-- Prüfe, ob Benachrichtigungen an sind: Einstellungen deines Handys → Apps → SunMoment → Benachrichtigungen.
-- Ist dein Handy in einer anderen Zeitzone, zum Beispiel im Urlaub? Dann pausieren die Benachrichtigungen, damit sie nicht zu einer seltsamen Zeit kommen. Willst du sie trotzdem? Tippe auf Heute auf „Trotzdem melden, nach der Uhr zu Hause“.
+- Die App schickt nur an Tagen einen Hinweis, an denen es sich lohnt: an einem sonnigen Tag oder bei günstigen Stunden. An einem grauen Tag bleibt es still. Wie oft du eine bekommst, wählst du unter Einstellungen → Benachrichtigungen und Zuhause. Auch ein sonniger Tag kann still bleiben: wenn die Sonne so ist wie an den Tagen davor, die schon einen Hinweis hatten, oder wenn es für den Tag noch keine Wettervorhersage gibt.
+- Prüfe, ob Benachrichtigungen an sind: Einstellungen deines Handys → Apps → SunMoment → Benachrichtigungen. Auf dem iPhone: Einstellungen → Mitteilungen → SunMoment → Mitteilungen erlauben.
+- Ist dein Handy in einer anderen Zeitzone, zum Beispiel im Urlaub? Dann pausieren die Hinweise, damit sie nicht zu einer seltsamen Zeit kommen. Willst du sie trotzdem? Tippe auf Heute auf „Trotzdem melden, nach der Uhr zu Hause“. Bist du in eine andere Zeitzone umgezogen? Wähle deinen neuen Ort unter Einstellungen → Ort und Solaranlage.
 - Android schränkt Apps ein, die du länger nicht öffnest. Öffne SunMoment ab und zu. Wähle unter Einstellungen deines Handys → Apps → SunMoment → Akku „Nicht eingeschränkt“.
 - Samsung: Nimm SunMoment aus „Apps im Standby“. Xiaomi: Schalte „Autostart“ ein.
-- Hält dein Handy Apps zurück? Ein pausiertes Arbeitsprofil (Android), der Fokusmodus (Android) und die Bildschirmzeit (iPhone) können Benachrichtigungen zurückhalten. Prüfe dort, ob SunMoment weiterarbeiten darf.
-- Sind fünf Benachrichtigungen ohne Tippen vergangen, und du hast die App nicht geöffnet? Dann wird die App von selbst still, damit sie nicht weiter stört. Die letzte Benachrichtigung sagt das. Öffne die App einmal, dann kommen sie wieder.
-- Die App zeigt für jeden Tag, warum eine Benachrichtigung kam oder nicht: Einstellungen → Hilfe und Infos → Feedback & Hilfe → Hinweis kommt nicht.
-- Dein Testzeitraum ist vorbei und du hast nicht gekauft? Dann hören die Benachrichtigungen und das Widget auf. Kannst du es nicht bezahlen? Tippe unter dem Kaufknopf auf „Kannst du es dir gerade nicht leisten? Nutze SunMoment kostenlos.“ Dann bekommst du alles, auf diesem Handy.
+- iPhone: Schalte unter Einstellungen → Allgemein → Hintergrundaktualisierung SunMoment ein. Ist der Stromsparmodus an? Dann aktualisiert das iPhone Apps seltener. Wisch SunMoment nicht aus der Übersicht der offenen Apps weg. Sonst aktualisiert das iPhone die App nicht mehr, bis du sie wieder öffnest.
+- Hält dein Handy Apps zurück? Ein pausiertes Arbeitsprofil (Android), der Fokusmodus (Android, iPhone) und die Bildschirmzeit (iPhone) können Benachrichtigungen zurückhalten. Prüfe dort, ob SunMoment weiterarbeiten darf. Auf dem iPhone kann auch die Mitteilungszusammenfassung eine Benachrichtigung später zeigen.
+- Dein Handy spart Strom und kann eine Benachrichtigung etwas später zeigen. Schau in die App: Dort stehen immer der aktuelle Zeitpunkt und die Timer-Einstellung. Kommen Benachrichtigungen oft zu spät? Dann schau oben beim Akku.
+- Sind fünf Hinweise ohne Tippen vergangen, und du hast die App nicht geöffnet? Dann wird die App von selbst still, damit sie nicht weiter stört. Der letzte Hinweis sagt das. Öffne die App einmal, dann kommen sie wieder.
+- Die App zeigt für jeden Tag, warum ein Hinweis kam oder nicht: Einstellungen → Hilfe und Infos → Feedback & Hilfe → Hinweis kommt nicht.
+- Dein Testzeitraum ist vorbei und du hast nicht gekauft? Dann hören die Hinweise und das Widget auf. Kannst du es nicht bezahlen? Tippe unter dem Kaufknopf auf „Kannst du es dir gerade nicht leisten? Nutze SunMoment kostenlos.“ Dann bekommst du alles, auf diesem Handy.
 
 ## Wie funktioniert der Testzeitraum?
 
@@ -30,7 +32,8 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 
 - Die Installation und der Testzeitraum sind kostenlos. Danach kannst du die Vollversion einmal kaufen. Es gibt kein Abo, und du zahlst nie automatisch.
 - Der Preis steht in der App unter Einstellungen → SunMoment Vollversion, und im Store. Du siehst ihn immer, bevor du kaufst.
-- Nicht zufrieden? Innerhalb von 14 Tagen bekommst du dein Geld zurück. Auf Android: Schick uns eine Nachricht über Einstellungen → Hilfe und Infos → Feedback & Hilfe. Auf iPhone und iPad: Beantrage es bei Apple (reportaproblem.apple.com).
+- Auf Android: Nicht zufrieden? Innerhalb von 14 Tagen bekommst du dein Geld zurück. Schick uns eine Nachricht über Einstellungen → Hilfe und Infos → Feedback & Hilfe. Auf iPhone und iPad: Bitte Apple um dein Geld (reportaproblem.apple.com). Apple entscheidet selbst.
+- Deine gesetzlichen Rechte gelten weiter, wenn die App einen Mangel hat oder nicht wie versprochen funktioniert.
 - Auf Android kannst du in den ersten 48 Stunden nach dem Kauf auch selbst bei Google Play fragen (play.google.com, im Bestellverlauf: „Problem melden“). Google entscheidet dann selbst. Nach 48 Stunden verweist Google an uns: Schick uns dann eine Nachricht, innerhalb der 14 Tage zahlen wir zurück.
 
 ## Muss die andere Person im Haushalt auch zahlen?
@@ -71,6 +74,7 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 - Zu spät für den geplanten Moment? Steht da „Schaltest du ihn jetzt ein, läuft er … mit Sonne“, lohnt es sich noch. Steht da „Zu spät für einen Durchgang mit Sonne“, ist der Moment vorbei.
 - Tippen vergessen? Tippe beim Gerät auf „Andere Zeit“ und wähle „Zu einer anderen Zeit gestartet“. Das geht auch, wenn dort „Vorbei“ steht. Schon markiert, aber zu einer anderen Zeit? Korrigiere sie mit „Zeit ändern“.
 - Grauer Tag und das Geschirr muss trotzdem? Kommt ein sonnigerer Tag, nennt die App diesen Tag; was warten kann, hebst du dafür auf. Ist kein besserer Tag in Sicht, nennt die App oft die sonnigsten Stunden von heute. Gibt es heute zu wenig Sonne, sagt die App das.
+- Im Winter bekommt dein Dach manchmal monatelang wenig Sonne. Die App sagt dann, bis zu welchem Monat ungefähr. An einem sonnigen Tag siehst du trotzdem den besten Zeitpunkt. Hat dein Vertrag günstige Stunden? Dann nennt die App sie.
 
 ## Was bleibt kostenlos?
 
@@ -98,8 +102,8 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 
 - Ein dynamischer Vertrag in den Niederlanden? Niederländische Stundenpreise sind noch nicht in der App. An sonnigen Tagen zeigen deine Sonne und die günstigen Stunden meist auf denselben Nachmittag. Schau für die günstigen Stunden in die App deines Anbieters. Willst du sie in SunMoment? Sag es uns in der App (Einstellungen → Hilfe und Infos → Feedback & Hilfe).
 - Hast du eine Solaranlage? Dann plant SunMoment zuerst nach deiner eigenen Sonne: In sonnigen Stunden ist dein eigener Strom am günstigsten. Die App deines Anbieters schaut nur auf den Preis. Deshalb kann SunMoment eine andere Stunde nennen.
-- Bei Stundenpreisen rechnet SunMoment mit dem Börsenpreis. Dein Anbieter rechnet Steuern und Abgaben und seinen eigenen Aufschlag dazu. Die Beträge in der App deines Anbieters sind deshalb höher. Die günstigste Stunde bleibt fast immer dieselbe Stunde.
-- Willst du in SunMoment sehen, was ein Durchgang dich kostet? Gib deine Steuern und den Aufschlag ein unter Einstellungen → Strom und Preis → „Dein eigener Preis pro kWh“. Das Feld gibt es bei Stundenpreisen in Euro oder dänischen Kronen.
+- Bei Stundenpreisen rechnet SunMoment mit dem Börsenpreis. Dein Anbieter rechnet Steuern und Abgaben und seinen eigenen Aufschlag dazu. Die Beträge in der App deines Anbieters sind deshalb höher. Die günstigste Stunde ist oft dieselbe Stunde, aber nicht immer.
+- Willst du in SunMoment sehen, was ein Durchgang dich kostet? Gib deine Steuern und den Aufschlag ein unter Einstellungen → Strom und Preis → „Dein eigener Preis pro kWh“. Das Feld gibt es bei Stundenpreisen in Euro oder dänischen Kronen. In einer anderen Währung (etwa schwedischen oder norwegischen Kronen oder australischen Dollar) gibt es das Feld noch nicht: Dann ordnet die App die Stunden nach dem Börsenpreis, und die günstigste Stunde ist oft dieselbe, aber nicht immer.
 - Die Preise für morgen kommen in SunMoment meist im Laufe des Nachmittags oder Abends. Dein Anbieter hat sie manchmal früher.
 - Hat die App für deinen Ort noch keine Stundenpreise? Dann sagt die App das. Schau für die günstigen Stunden in die App deines Anbieters.
 
@@ -119,7 +123,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 ## Warum plant die App den Trockner nie nachts?
 
 - Die App plant den Trockner nur, wenn du wach bist: zwischen 07:00 und 22:00. Lass einen Trockner nicht laufen, während du schläfst oder weg bist.
-- Du schläfst tagsüber, zum Beispiel nach einer Nachtschicht? Stell unter Einstellungen → Benachrichtigungen und Zuhause → „Nicht planen, während du schläfst“ die Stunden ein, in denen du schläfst. Die App plant dann nichts in diesen Stunden.
+- Du schläfst tagsüber, zum Beispiel nach einer Nachtschicht? Stell unter Einstellungen → Benachrichtigungen und Zuhause → „Nicht planen, während du schläfst“ die Stunden ein, in denen du schläfst. Die App plant dann nichts in diesen Stunden. Diese Stunden gelten für jeden Tag. Wechselt dein Dienstplan? Dann pass sie an.
 - Laut der niederländischen Feuerwehr ist der Trockner von allen Elektrogeräten am brandgefährlichsten. Reinige die Filter immer gründlich ([brandweer.nl, auf Niederländisch](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Schaut die App pro Stunde oder pro Viertelstunde?
@@ -128,7 +132,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 
 ## Die Vorhersage hat nicht gestimmt
 
-- Die App rechnet den Wetterbericht in Strom von deinen Modulen um. Ein Wetterbericht ist nie genau: eine Wolke, die anders zieht, Nebel oder Staub machen einen Unterschied.
+- Die App rechnet den Wetterbericht in Strom von deinen Modulen um. Ein Wetterbericht ist nie genau: eine Wolke, die anders zieht, Nebel oder Staub machen einen Unterschied. Schnee auf deinen Modulen sieht die Wettervorhersage nicht. Mit Schnee darauf liefern die Module fast nichts, auch bei Sonnenschein ([CBS, niederländisches Statistikamt](https://www.cbs.nl/nl-nl/longread/diversen/2023/onderzoek-naar-productiefactoren-zonnestroom-in-2022/2-het-schatten-van-zonnestroomproductie), Dezember 2026). Beantworte „Hat es gestern gestimmt?“ für so einen Tag nicht, dann lernt die App nichts Falsches daraus.
 - Sag es der App, dann lernt sie daraus. Auf „Heute“ fragt die App manchmal: „Hat es gestern gestimmt?“ Wähl „Zu sonnig vorhergesagt“, „Hat gestimmt“ oder „Zu trüb vorhergesagt“. Diese Frage findest du auch unter Einstellungen → Ort und Solaranlage → Module und Speicher → Mehr Details.
 - Weißt du es genau? Wähl Mehr → Deine Ersparnis → „Stimmt die Schätzung? Trag den Ertrag von gestern ein“ und trag die kWh ein (sie stehen in der App deines Wechselrichters). Die App passt ihre Schätzung damit an; die letzten Tage zählen am meisten.
 - Welchen Wetterdienst die App nutzt, steht unter Einstellungen → Hilfe und Infos → Datenschutz & Quellen.
@@ -142,9 +146,15 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 ## Ich habe einen Heimspeicher oder Steckerspeicher
 
 - Mit einem Heimspeicher bringt das Timing weniger: Der Speicher nimmt den Überschuss schon auf.
+- Ist die Batterie voll, zum Beispiel an einem langen sonnigen Tag? Dann geht der Überschuss wieder ins Netz, und der Timer hilft wie immer.
 - Mit einem Steckerspeicher lohnt sich das Timing weiterhin: Beim Aufheizen brauchen Waschmaschine und Geschirrspüler viel mehr, als der Speicher liefert.
 - Gib deinen Speicher und seine Größe unter Einstellungen → Ort und Solaranlage ein. Ohne Größe zeigt die App keinen Betrag mit deinem Speicher.
 - Die App liest deinen Speicher nicht aus und steuert ihn nicht.
+
+## Elektroauto, Boiler oder Wärmepumpe
+
+- Lädst du zu Hause ein Elektroauto? Gib es in den Einstellungen an. Die App sagt dann, auf wie viel Ampere du Wallbox oder Auto-App stellst, und von wann bis wann: mit deiner eigenen Sonne, oder ohne Solaranlage in den günstigen Stunden. Die App steuert die Wallbox nicht selbst.
+- Hast du eine Solaranlage? Dann plant die App auch einen elektrischen Boiler mit Zeitschaltuhr oder eine Wärmepumpe mit Warmwasserspeicher. Sie sagt, auf welche Stunden du das Programm stellst. Auto und Boiler gehören zur Vollversion.
 
 ## Ich ziehe um, oder meine Module oder Geräte ändern sich
 
@@ -156,16 +166,21 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 
 ## Ich habe zwei Häuser
 
-- Die App kennt jetzt ein Zuhause: den Ort und die Module aus den Einstellungen.
-- Bist du in deinem anderen Haus? Schalte unter Einstellungen → Benachrichtigungen und Zuhause eine Pause ein, mit „Auch kein Plan und kein Widget (ich bin weg)“. Dann bekommst du keinen Plan und keine Benachrichtigungen für das Haus, in dem du nicht bist.
-- Wechselst du deinen Ort immer hin und her? Dann fängt das, was die App über dein Dach gelernt hat, jedes Mal neu an.
-- Möchtest du zwei Häuser in der App? Sag es uns über Feedback & Hilfe und setze ein x bei „ein zweites Zuhause“.
+- Füge dein zweites Haus unter Einstellungen → App → Neues Handy → „Ein zweites Haus hinzufügen“ hinzu. Jedes Haus hat seinen eigenen Ort, eigene Module, Geräte und ein eigenes Protokoll.
+- Danach wechselst du das Haus unter Einstellungen → App → Häuser. So fängt das, was die App über jedes Dach gelernt hat, nicht jedes Mal neu an.
 
 ## Wie stelle ich den Timer meiner Maschine?
 
 - Jede Maschine macht es anders. Bei der einen stellst du die Zeit bis sie fertig ist ein, bei der anderen die Zeit bis zum Start oder die Uhrzeit, zu der sie fertig ist. Die App fragt, welche Art du hast, und sagt dann, welche Einstellung du wählst.
 - Du kannst es nachlesen unter Einstellungen → Hilfe und Infos → Wie stelle ich den Timer?
 - Kein Timer? Dann sagt die App, wann du sie selbst einschaltest.
+
+## Funktioniert die App ohne Internet?
+
+- Die App braucht Internet für das Wetter und die Preise.
+- Ohne Internet siehst du die letzte Vorhersage, mit der Uhrzeit, zu der sie gemacht wurde. Beim allerersten Start siehst du dann noch nichts.
+- Die App versucht es später von selbst noch einmal.
+- Deine Einstellungen bleiben auf deinem Handy, auch ohne Internet.
 
 ## So liest du die App deines Wechselrichters oder Speichers
 
@@ -185,6 +200,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 ## Es gibt einen Stromausfall
 
 - Module, die am Netz hängen, sind dann aus, auch bei Sonne. Der Wechselrichter schaltet sich aus Sicherheitsgründen ab und gibt keinen Strom mehr ab ([EnBW](https://www.enbw.com/blog/energiewende/solarenergie/pv-anlage-bei-stromausfall-nutzen-aber-bitte-nur-mit-speicher/), November 2026).
+- Die Module und die Kabel zum Wechselrichter stehen trotzdem unter Spannung, solange Licht darauf fällt. Fass sie nicht an ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen), auf Niederländisch).
 - Mit einem Speicher mit Not- oder Ersatzstrom kann das anders sein. Schau in die Anleitung deines Speichers.
 - Hat eine Maschine auf ihren Timer gewartet? Nach einem Stromausfall kann die Einstellung weg sein. Schau kurz nach.
 - SunMoment merkt einen Stromausfall nicht. Der Plan in der App bleibt, wie er war.

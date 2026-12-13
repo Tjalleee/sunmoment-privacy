@@ -6,12 +6,17 @@ lang: en
 
 # Delete your SunMoment data
 
-*SunMoment by Gala Apps · 27 November 2026*
+*Last updated: 11 December 2026*
 
 SunMoment has **no account**. Almost everything stays on your own phone, so
 in most cases you delete it yourself, at once. This page shows how, per kind
 of data, and what is kept and for how long. Full details are in the
 [privacy policy](en.md).
+
+**In short**
+
+1. Linked your household? First tap Settings → App → Household → **Unlink**.
+2. Delete the app, or tap Settings → App → **Erase everything and start over**. Then everything on your phone is gone at once.
 
 ## 1. Everything on your phone
 
@@ -28,8 +33,7 @@ phone; uninstalling the app or clearing its data removes all houses. If you link
 your house's settings are also stored, encrypted, at Bunny.net (see
 section 2).
 
-- **Linked your household?** Then first tap Settings → App → Household →
-  **Unlink** in the app (see section 2). Uninstall the app after that.
+- **Linked your household?** Then do section 2 first.
 - **In the app:** Settings → App → **Erase everything and start over**.
   This erases your settings and logs on this phone and also takes it out of
   your household. The app stays; your purchase and your trial stay.
@@ -40,11 +44,11 @@ section 2).
   your name → iCloud → Manage storage → Backups).
   Only the key of your household link and the codes of linked devices then
   stay in the keychain of your iPhone or iPad (on that device only, never in
-  a backup). To erase them too, first choose Settings → App → New phone →
-  **Erase everything and start over** in the app, before you delete it. If
+  a backup). To erase them too, choose Settings → App → **Erase everything and
+  start over** in the app, before you delete it. If
   you install the app again, it erases them when it first starts.
 
-This deletes it immediately. Nothing is kept, except what is listed above
+Nothing is kept, except what is listed above
 for iPhone and iPad and files you saved yourself (below).
 
 **Files you made yourself:** a file from Settings → App → New phone, a

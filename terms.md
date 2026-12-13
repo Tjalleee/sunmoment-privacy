@@ -6,7 +6,7 @@ lang: en
 
 # SunMoment Terms of Use
 
-*Version 1.9, 28 November 2026 (first version: 4 November 2026)*
+*Version 1.10, 11 December 2026 (first version: 4 November 2026)*
 
 These terms apply when you use the SunMoment app. They are short, because the
 app is simple. If anything here conflicts with the law that protects you as a
@@ -18,7 +18,7 @@ SunMoment is made by **Gala Apps**, a sole proprietorship in the Netherlands.
 
 - Address: Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands
 - Email: support@sunmoment.earth
-- Phone: +
+- Phone: [phone number]
 - Chamber of Commerce (KvK) number: 87752131
 - VAT number: NL004472079B57
 
@@ -252,9 +252,9 @@ change section 13.
    not Apple, are solely responsible for SunMoment and its content.
 2. **Licence.** You get a non-transferable licence to use SunMoment on any
    Apple-branded device that you own or control, as allowed by the Usage
-   Rules in Apple's Media Services Terms and Conditions. Other accounts linked
-   to the buyer through Family Sharing may also use it, where Apple allows
-   that. These terms do not set usage rules that conflict with Apple's Media
+   Rules in Apple's Media Services Terms and Conditions. Apple's Family
+   Sharing is off. Each family member buys SunMoment on their own account.
+   These terms do not set usage rules that conflict with Apple's Media
    Services Terms and Conditions.
 3. **Maintenance and support.** We alone are responsible for maintenance and
    support of SunMoment, as described in these terms (section 7) or as the
@@ -286,7 +286,7 @@ change section 13.
    restricted parties.
 8. **Contact.** Questions, complaints or claims about SunMoment go to us:
    Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands;
-   phone +; email support@sunmoment.earth.
+   phone [phone number]; email support@sunmoment.earth.
 9. **Third-party terms.** When you use SunMoment, you must also comply with
    the terms of third parties that apply to you, such as your agreement with
    your mobile network or internet provider.
@@ -299,4 +299,4 @@ change section 13.
 
 Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands.
 Email: support@sunmoment.earth.
-Phone: +.
+Phone: [phone number].
