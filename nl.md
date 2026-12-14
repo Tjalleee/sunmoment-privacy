@@ -6,7 +6,7 @@ lang: nl
 
 # Privacyverklaring SunMoment
 
-*Laatst bijgewerkt: 13 december 2026*
+*Laatst bijgewerkt: 14 december 2026*
 
 SunMoment is een app voor huishoudens, met of zonder zonnepanelen. De app vertelt wanneer je apparaten het best kunnen draaien: op je eigen zonnestroom of in de goedkope uren van je contract. Het korte antwoord: **de app gebruikt bijna geen gegevens, en wij kunnen niets ervan lezen, behalve wat je ons zelf stuurt.** Koppel je huisgenoten, dan bewaart een klein script van ons jullie logboek en de instellingen van je huis (zoals je plaats en contract), versleuteld. Wij kunnen dat niet lezen.
 
@@ -22,7 +22,7 @@ E-mail voor vragen over privacy: support@sunmoment.earth.
 - je antwoorden op "Klopte de voorspelling van gisteren?", de dagopbrengsten die je zelf invoert en je "Aangezet"-vinkjes (behalve als je huisgenoten koppelt, zie hieronder);
 - de laatst opgehaalde weersverwachting (zodat de app ook zonder internet werkt).
 
-Er is **geen account**. De app vraagt geen naam, e-mailadres, adres of telefoonnummer, gebruikt geen GPS, en bevat geen advertenties en geen volg- of analysesoftware. Op Android staan back-up in de cloud en overzetten naar een nieuwe telefoon voor deze app **uit**. Op iPhone en iPad neemt iOS de gegevens van de app mee in je eigen back-up (iCloud of je computer), als je die aan hebt. Die back-up beheren jij en Apple; wij kunnen er niet bij. Nieuwe telefoon? Onder Instellingen → App → Nieuwe telefoon maak je zelf een bestand met je instellingen en je logboek, met daarin ook je woonplaats. De sleutel van je huishouden en je aankoop staan er niet in. De app verstuurt dat bestand niet: jij kiest waar het heen gaat. Het is ook een kopie van je gegevens die je kunt lezen. Of stel de app in een minuut opnieuw in. Op Android kun je daar ook "Automatische back-up" aanzetten: de app zet dat bestand dan zelf in een map op je telefoon die jij kiest. Het blijft in die map; de app stuurt het niet naar ons of naar een cloud.
+Er is **geen account**. De app vraagt geen naam, e-mailadres, adres of telefoonnummer, gebruikt geen GPS, en bevat geen advertenties en geen volg- of analysesoftware. Op Android staan back-up in de cloud en overzetten naar een nieuwe telefoon voor deze app **uit**. Op iPhone en iPad neemt iOS de gegevens van de app mee in je eigen back-up (iCloud of je computer), als je die aan hebt. Die back-up beheren jij en Apple; wij kunnen er niet bij. Nieuwe telefoon? Onder Instellingen → App → Nieuwe telefoon maak je zelf een bestand met je instellingen en je logboek, met daarin ook je woonplaats. De sleutel van je huishouden en je aankoop staan er niet in. De app verstuurt dat bestand niet: jij kiest waar het heen gaat. Het is ook een kopie van je gegevens die je kunt lezen. Of stel de app in een minuut opnieuw in. Op Android kun je daar ook "Automatische back-up" aanzetten: de app zet dat bestand dan zelf in een map op je telefoon die jij kiest. Het blijft in die map; de app stuurt het niet naar ons of naar een cloud. Kies je een map die een cloudapp op je telefoon bijhoudt, dan kan die app het bestand ook online bewaren. Dat doet die app, niet SunMoment. Wil je dat niet, kies dan een map die alleen op je telefoon staat.
 
 Ook op je telefoon blijven: hoe je je stroom betaalt (je contract, je prijzen en goedkope uren, en in Denemarken je netbedrijf), je beurten in de goedkope uren en de tips die je aanvinkt, en voor de proef en de koopkaart: op welke dagen de app je kon helpen en wat je betaalde.
 
