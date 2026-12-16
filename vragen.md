@@ -201,7 +201,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 
 ## Er is een stroomstoring
 
-- Panelen die op het net zijn aangesloten, staan dan uit, ook als de zon schijnt. De omvormer schakelt zichzelf uit, zodat er geen stroom op het net komt terwijl monteurs eraan werken ([ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), november 2026).
+- Panelen die op het net zijn aangesloten, staan dan uit, ook als de zon schijnt. Volgens de regels schakelt de omvormer zichzelf uit, zodat er geen stroom op het net komt terwijl monteurs eraan werken ([ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), november 2026).
 - De panelen en de kabels naar de omvormer staan wel onder spanning zolang er licht op valt. Raak ze niet aan ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen)).
 - Met een thuisbatterij met noodstroom kan dat anders zijn. Kijk in de handleiding van je batterij.
 - Wachtte een machine op zijn timer? Na een storing kan de instelling weg zijn. Kijk het even na.

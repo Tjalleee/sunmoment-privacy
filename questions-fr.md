@@ -201,7 +201,7 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 
 ## Il y a une coupure de courant
 
-- Les panneaux raccordés au réseau sont alors à l’arrêt, même au soleil. L’onduleur se coupe tout seul, pour qu’aucun courant n’aille sur le réseau pendant que des techniciens y travaillent (club automobile et de consommateurs néerlandais [ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), en néerlandais, novembre 2026).
+- Les panneaux raccordés au réseau sont alors à l’arrêt, même au soleil. Selon les règles néerlandaises, l’onduleur se coupe tout seul, pour qu’aucun courant n’aille sur le réseau pendant que des techniciens y travaillent (club automobile et de consommateurs néerlandais [ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), en néerlandais, novembre 2026).
 - Les panneaux et les câbles vers l'onduleur restent sous tension tant que la lumière les éclaire. N'y touche pas ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen), en néerlandais).
 - Avec une batterie domestique qui a une alimentation de secours, cela peut être différent. Consultez le mode d’emploi de votre batterie.
 - Une machine attendait son départ différé ? Après une coupure de courant, le réglage peut avoir disparu. Vérifiez-le.
