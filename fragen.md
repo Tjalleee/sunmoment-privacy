@@ -53,6 +53,7 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 
 - SunMoment ist für Haushalte gemacht. Du darfst die App für dich und deinen Haushalt nutzen.
 - Arbeitest du zu Hause, zum Beispiel als Selbstständige oder Selbstständiger? Dann ist das einfach dein Haushalt: Waschmaschine und Geschirrspüler zu Hause gehören dazu.
+- Hast du ein Gewerbe im eigenen Haus, etwa einen Friseursalon, eine Praxis oder eine Werkstatt an deiner Adresse, mit demselben Zähler und demselben Stromvertrag wie dein Haushalt? Dann funktioniert die App für diese Geräte genauso. Zu Umsatzsteuer und Gewerbeverträgen sagt sie nichts.
 - Für Geschäftsräume, einen Laden oder die Beratung von Kunden ist die App nicht gemacht. Sie rechnet mit den Geräten und Preisen eines Haushalts, und die Beträge sind Schätzungen, keine Buchhaltung.
 - Der Preis enthält die Mehrwertsteuer, wo sie gilt. Dein Kaufbeleg ist die E-Mail von Google Play oder Apple.
 

@@ -53,6 +53,7 @@ Korte svar på de spørgsmål, vi får oftest. Står dit spørgsmål ikke her? I
 
 - SunMoment er lavet til husstande. Du må bruge appen til dig selv og din husstand.
 - Arbejder du hjemmefra, for eksempel som freelancer eller selvstændig? Så er det bare din husstand: vaskemaskinen og opvaskemaskinen derhjemme hører med.
+- Har du en virksomhed i dit hjem, for eksempel en frisørsalon, en klinik eller et værksted på din egen adresse, med samme måler og samme elaftale som husstanden? Så virker appen på samme måde for de apparater. Den siger intet om moms eller erhvervsaftaler.
 - Appen er ikke lavet til erhvervslokaler, en butik eller rådgivning af kunder. Den regner med en husstands apparater og priser, og beløbene er skøn, ikke regnskab.
 - Prisen er inklusive moms, hvor det gælder. Dit købsbevis er mailen fra Google Play eller Apple.
 

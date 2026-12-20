@@ -53,6 +53,7 @@ Des réponses courtes aux questions les plus fréquentes. Votre question n’y e
 
 - SunMoment est fait pour les ménages. Vous pouvez utiliser l’application pour vous-même et pour votre foyer.
 - Vous travaillez à domicile, par exemple comme indépendant ou auto-entrepreneur ? C’est alors tout simplement votre foyer : le lave-linge et le lave-vaisselle de la maison en font partie.
+- Vous avez une activité à domicile, comme un salon de coiffure, un cabinet ou un atelier à votre adresse, avec le même compteur et le même contrat d’électricité que votre foyer ? L’app fonctionne alors de la même façon pour ces appareils. Elle ne dit rien sur la TVA ni sur les contrats professionnels.
 - L’application n’est pas faite pour des locaux professionnels, un magasin ou des conseils à des clients. Elle calcule avec les appareils et les prix d’un ménage, et les montants sont des estimations, pas une comptabilité.
 - Le prix comprend la TVA là où elle s’applique. Votre preuve d’achat est l’e-mail de Google Play ou d’Apple.
 

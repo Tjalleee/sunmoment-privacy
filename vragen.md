@@ -53,6 +53,7 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 
 - SunMoment is gemaakt voor huishoudens. Je mag de app gebruiken voor jezelf en je huishouden.
 - Werk je thuis, bijvoorbeeld als zzp'er? Dan is dat gewoon je huishouden: de wasmachine en vaatwasser thuis horen erbij.
+- Heb je een bedrijf aan huis, zoals een kapsalon, praktijk of werkplaats op je eigen adres, met dezelfde meter en hetzelfde stroomcontract als je huis? Dan werkt de app voor die apparaten op dezelfde manier. Over btw en zakelijke contracten zegt hij niets.
 - Voor een bedrijfspand, een winkel of advies aan klanten is de app niet gemaakt. Hij rekent met de apparaten en prijzen van een huishouden, en de bedragen zijn schattingen, geen boekhouding.
 - De prijs is inclusief btw waar die geldt. Het bewijs van je aankoop is de mail van Google Play of Apple.
 

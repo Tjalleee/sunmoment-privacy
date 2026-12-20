@@ -53,6 +53,7 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 
 - SunMoment is made for households. You may use the app for yourself and your household.
 - Do you work from home, for example as a freelancer or sole trader? Then that is simply your household: the washing machine and dishwasher at home belong to it.
+- Do you run a business from home, such as a hair salon, practice or workshop at your own address, on the same meter and the same electricity contract as your home? Then the app works the same way for those appliances. It says nothing about VAT or business contracts.
 - The app is not made for business premises, a shop or advice to customers. It counts with the appliances and prices of a household, and the amounts are estimates, not bookkeeping.
 - The price includes VAT where it applies. Your proof of purchase is the email from Google Play or Apple.
 
