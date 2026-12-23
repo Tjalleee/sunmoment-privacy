@@ -6,7 +6,7 @@ lang: nl
 
 # Gebruiksvoorwaarden SunMoment
 
-*Versie 1.13, 23 december 2026 (eerste versie: 4 november 2026)*
+*Versie 1.14, 23 december 2026 (eerste versie: 4 november 2026)*
 
 *Dit is een vertaling. De Engelse tekst is bindend (zie punt 14).*
 
@@ -114,11 +114,11 @@ advies van de app nooit op een onveilige manier.
 
 ## 6. Herroepingsrecht en terugbetalen
 
-- **Niet tevreden? Binnen 14 dagen krijg je je geld terug.** Je hebt 14
-  dagen na de aankoop om ervan af te zien. Een reden hoef je niet te geven.
-  Dat geldt in elk land, ook buiten de EU, de EER en het VK. Wij vragen je
-  niet om afstand te doen van je herroepingsrecht, ook al kun je de app
-  meteen gebruiken.
+- **Niet tevreden? Geld terug gaat via de winkel waar je kocht.** In
+  Google Play krijg je binnen 14 dagen na de aankoop je geld terug, zonder
+  reden, in elk land, ook buiten de EU, de EER en het VK. In de App Store
+  beslist Apple, volgens de regels van Apple. Wij vragen je niet om afstand
+  te doen van je herroepingsrecht, ook al kun je de app meteen gebruiken.
 - **Zo vraag je je geld terug.**
   - Google Play (Android): stuur ons binnen 14 dagen een bericht
     (Instellingen → Hulp en info → Vragen en
@@ -135,11 +135,8 @@ advies van de app nooit op een onveilige manier.
     terugbetalen. Vraag het aan via
     [reportaproblem.apple.com](https://reportaproblem.apple.com), zoals Apple
     uitlegt in [Een terugbetaling aanvragen voor apps of materiaal die je van Apple hebt gekocht](https://support.apple.com/nl-nl/118223).
-    Weigert Apple je verzoek, of lukt het niet binnen de 14 dagen? Mail ons
-    binnen die 14 dagen met het bewijs van aankoop (de mail van Apple). Dan
-    betalen wij het bedrag zelf aan je terug, met een bankoverschrijving,
-    binnen 14 dagen na je mail. Je volledige versie blijft dan open, want
-    wij kunnen een aankoop in de App Store niet intrekken.
+    Apple beslist over je verzoek. Lukt het niet? Mail ons, dan helpen we
+    je met je verzoek aan Apple.
 - **Modelformulier voor herroeping.** Je mag dit formulier gebruiken,
   bijvoorbeeld in een mail, maar het hoeft niet. Een bericht in je eigen
   woorden is ook goed.
@@ -162,8 +159,7 @@ advies van de app nooit op een onveilige manier.
   > - Datum: …
   >
   > (\*) Doorhalen wat niet van toepassing is.
-- **Na de terugbetaling gaat de volledige versie weer dicht**, behalve als
-  wij zelf terugbetalen na een weigering van Apple (zie hierboven). Wat
+- **Na de terugbetaling gaat de volledige versie weer dicht.** Wat
   gratis is, blijft gratis, en je gegevens blijven op je telefoon.
 - **Je wettelijke rechten blijven gelden.** Werkt de app niet zoals
   beschreven of zoals je redelijkerwijs mag verwachten, dan heb je de rechten

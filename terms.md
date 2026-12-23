@@ -6,7 +6,7 @@ lang: en
 
 # SunMoment Terms of Use
 
-*Version 1.13, 23 December 2026 (first version: 4 November 2026)*
+*Version 1.14, 23 December 2026 (first version: 4 November 2026)*
 
 These terms apply when you use the SunMoment app. They are short, because the
 app is simple. If anything here conflicts with the law that protects you as a
@@ -113,11 +113,11 @@ unsafe.
 
 ## 6. Right of withdrawal and refunds
 
-- **Not happy? You get your money back within 14 days.** You have 14 days
-  after the purchase to withdraw from it. You do not have to give a reason.
-  This applies in every country, also outside the EU, the EEA and the UK. We
-  do not ask you to waive your right of withdrawal, even though you can use
-  the app right away.
+- **Not happy? Refunds go through the store where you bought.** In Google
+  Play you get your money back within 14 days of the purchase, without a
+  reason, in every country, also outside the EU, the EEA and the UK. In the
+  App Store, Apple decides, under Apple's rules. We do not ask you to waive
+  your right of withdrawal, even though you can use the app right away.
 - **How to ask for your money back.**
   - Google Play (Android): send us a message within 14 days (Settings →
     Help and info → Feedback & help, or
@@ -133,11 +133,8 @@ unsafe.
     we cannot refund an App Store purchase ourselves. Ask at
     [reportaproblem.apple.com](https://reportaproblem.apple.com), as Apple
     explains in [Request a refund for apps or content that you bought from Apple](https://support.apple.com/en-us/118223).
-    If Apple refuses your request, or it does not work within the 14 days,
-    email us within those 14 days with the proof of purchase (Apple's
-    email). We will then refund the amount ourselves, by bank transfer,
-    within 14 days of your email. Your full version stays open, because we
-    cannot revoke an App Store purchase.
+    Apple decides on your request. Does it not work? Email us and we will
+    help you with your request to Apple.
 - **Model withdrawal form.** You may use this form, for example in an
   email, but you do not have to. A message in your own words is just as
   good.
