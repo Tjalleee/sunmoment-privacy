@@ -10,7 +10,7 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 
 ## De melding komt niet
 
-- De app stuurt alleen een melding op dagen waarop het zin heeft: een zonnige dag, of goedkope uren. Op een grijze dag blijft het stil. Hoe vaak je een melding krijgt, kies je zelf bij Instellingen → Meldingen en thuis. Ook op een zonnige dag kan het stil blijven: als de zon hetzelfde is als op de dagen ervoor, die al een melding kregen, of als er voor die dag nog geen weerbericht is.
+- De app stuurt alleen een melding op dagen waarop het zin heeft: een zonnige dag, of goedkope uren. Op een grijze dag blijft het stil. Hoe vaak je een melding krijgt, kies je zelf bij Instellingen → Meldingen en thuis. Ook op een zonnige dag kan het stil blijven: als de zon hetzelfde is als op de dagen ervoor, die al een melding kregen, of als er voor die dag nog geen weerbericht is. Koos je "Op het moment zelf"? Dan komt de melding als het apparaat aan moet, niet 's ochtends.
 - Kijk of meldingen aan staan: Instellingen van je telefoon → Apps → SunMoment → Meldingen. Op iPhone: Instellingen → Meldingen → SunMoment → Sta meldingen toe.
 - Is je telefoon in een andere tijdzone, bijvoorbeeld op vakantie? Dan staan de meldingen stil, zodat ze niet op een vreemde tijd komen. Wil je ze toch? Tik op Vandaag op "Toch melden, op de klok van thuis". Verhuisd naar een andere tijdzone? Kies je nieuwe plaats bij Instellingen → Plaats en panelen.
 - Android beperkt apps die je een tijd niet opent. Open SunMoment af en toe. Zet bij Instellingen van je telefoon → Apps → SunMoment → Batterij de keuze op "Onbeperkt".
@@ -19,7 +19,7 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 - Houdt je telefoon apps tegen? Een werkprofiel dat op pauze staat (Android), de focusmodus (Android, iPhone) en Schermtijd (iPhone) kunnen meldingen tegenhouden. Kijk daar of SunMoment mag doorwerken. Op iPhone kan ook het meldingsoverzicht een melding later geven.
 - Je telefoon spaart stroom en kan een melding wat later geven. Kijk in de app: daar staat altijd het actuele moment en de timerstand. Komen meldingen vaak te laat? Kijk dan bij de batterij, hierboven.
 - Heb je vijf meldingen niet aangetikt en de app niet geopend? Dan wordt de app vanzelf stil, zodat hij niet blijft storen. De laatste melding zegt dat. Open de app één keer, dan komen de meldingen weer.
-- In de app staat per dag waarom er wel of geen melding kwam: Instellingen → Hulp en info → Vragen en hulp → Melding komt niet.
+- In de app staat per dag waarom er wel of geen melding kwam: Instellingen → Hulp en info → Vragen en hulp → Melding komt niet. Bij Instellingen → Meldingen en thuis → "Melding komt niet?" staan ook de stappen voor jouw telefoon en de knop "Stuur een proefmelding".
 - Is je proef voorbij en heb je niet gekocht? Dan stoppen de meldingen en de widget. Kun je het niet betalen? Tik onder de koopknop op "Kun je het nu niet betalen? Gebruik SunMoment gratis." Dan krijg je alles, op deze telefoon.
 
 ## Hoe werkt de proef?
@@ -120,16 +120,18 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 - Op je nieuwe telefoon: open het bestand op dezelfde plek in de app.
 - Drie dingen gaan niet mee, die doe je opnieuw: meldingen toestaan, je aankoop terughalen, en je huisgenoten koppelen. De app zet ze na het inlezen voor je op een rij.
 - Koos je "Gratis gebruiken"? Dat gaat niet mee; op de nieuwe telefoon is het weer één tik.
+- Op Android kan de app ook vanzelf een kopie maken in een map die je kiest: Instellingen → App → Nieuwe telefoon → "Automatische back-up". Op iPhone en iPad zitten je gegevens in de back-up van het toestel zelf (iCloud of je computer), als je die aan hebt.
 
 ## Waarom plant de app de droger nooit 's nachts?
 
-- De app plant de droger alleen als je wakker bent: tussen 07:00 en 22:00. Laat een droger niet draaien als je slaapt of weg bent.
+- De app plant de droger alleen als je wakker bent: tussen 07:00 en 22:00. Ben je op andere uren wakker? Kies je eigen uren bij Instellingen → Meldingen en thuis → "Wanneer ben je wakker?". Laat een droger niet draaien als je slaapt of weg bent.
 - Slaap je overdag, bijvoorbeeld na een nachtdienst? Zet bij Instellingen → Meldingen en thuis → "Niet plannen als je slaapt" de uren waarin je slaapt. De app plant dan niets in die uren. Deze uren gelden voor elke dag. Wisselt je rooster? Pas ze dan aan.
+- Wil je ook overdag rust, bijvoorbeeld een middagrust? Zet daar ook "Ook een rustblok overdag" aan en kies de uren.
 - Volgens de brandweer geeft van alle elektrische apparaten de droger het meeste kans op brand. Maak de filters altijd goed schoon ([brandweer.nl](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Kijkt de app per uur of per kwartier?
 
-- Bij uurprijzen kijkt de app per uur. Zijn er prijzen per kwartier, dan telt het gemiddelde van dat uur. Voor een wasmachine of vaatwasser die een paar uur draait, scheelt dat weinig.
+- Bij uurprijzen kijkt de app per uur. Zijn er prijzen per kwartier, dan telt het gemiddelde van dat uur. Voor een wasmachine of vaatwasser die een paar uur draait, scheelt dat weinig. In Australië, Nieuw-Zeeland en Japan zijn er prijzen per half uur; ook daar telt het gemiddelde van het uur.
 
 ## Klopt de verwachting niet?
 
@@ -137,6 +139,12 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 - Zeg het de app, dan leert hij ervan. Op Vandaag vraagt de app soms: "Klopte gisteren?" Kies "Te zonnig voorspeld", "Klopte" of "Te somber voorspeld". Je vindt deze vraag ook bij Instellingen → Plaats en panelen → Panelen en batterij → Meer details.
 - Weet je het precies? Kies Meer → Je besparing → "Klopt de schatting? Vul in wat je panelen gisteren leverden" en vul de kWh in (die staan in je omvormer-app). De app stelt de schatting daarmee bij; recente dagen tellen het zwaarst.
 - Welke weerdienst de app gebruikt, staat bij Instellingen → Hulp en info → Privacy en bronnen.
+
+## Waarom verschuift het tijdstip, of juist niet?
+
+- Het weerbericht wordt in de loop van de dag bijgewerkt. Een klein verschil verschuift het tijdstip niet: de app houdt het moment dat hij eerder noemde, zolang dat bijna even goed op je zon draait. Zo kun je je timer op tijd zetten en blijft hij kloppen.
+- Wordt het weerbericht echt anders, bijvoorbeeld zonniger in de middag in plaats van de ochtend? Dan noemt de app een nieuw moment. Had je een herinnering gezet? Dan zegt de app op Vandaag dat die is vervallen.
+- Stond je machine al op de timer? Dan kun je hem laten staan of opnieuw zetten. Op Vandaag staat altijd het moment van nu.
 
 ## Ik weet niet hoeveel panelen ik heb
 
@@ -150,11 +158,14 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 - Is de batterij vol, bijvoorbeeld op een lange zonnige dag? Dan gaat het overschot weer naar het net, en helpt de timer zoals altijd.
 - Met alleen een stekkerbatterij blijft de timer zinvol: bij het opwarmen vragen wasmachine en vaatwasser veel meer dan de batterij levert.
 - Vul je batterij en hoe groot hij is in bij Instellingen → Plaats en panelen. Zonder grootte rekent de app geen bedrag met je batterij.
+- Rekent de app met je batterij, dan staat op Vandaag welk apparaat 's avonds uit je batterij kan draaien, en hoeveel kWh je batterij na de zon nog voor de avond geeft. Dat is een schatting.
+- Heb je vaste goedkope uren in de nacht? Dan zegt de app op Vandaag onder "Meer details" of je de batterij vannacht uit het net laadt, en ongeveer hoeveel kWh. Bij prijzen die elk uur veranderen geeft de app dat advies niet.
+- Weet je het rendement van je batterij (het staat op het datablad)? Vul het in bij Instellingen → Plaats en panelen. Anders rekent de app met een standaardwaarde.
 - De app leest je batterij niet uit en stuurt hem niet aan.
 
 ## Elektrische auto, boiler of warmtepomp
 
-- Laad je thuis een elektrische auto op? Vul het in bij Instellingen. De app zegt dan op hoeveel ampère je je laadpaal of auto-app zet, en van hoe laat tot hoe laat: op je eigen zon, of zonder panelen in de goedkope uren. De app stuurt de laadpaal niet zelf aan.
+- Laad je thuis een elektrische auto op? Vul het in bij Instellingen → Apparaten. De app zegt dan op hoeveel ampère je je laadpaal of auto-app zet, en van hoe laat tot hoe laat: op je eigen zon, of zonder panelen in de goedkope uren. De app stuurt de laadpaal niet zelf aan.
 - Heb je panelen? Dan plant de app ook een elektrische boiler met tijdschakelaar, of een warmtepomp met een boilervat. Hij zegt op welke uren je het programma zet. Auto en boiler horen bij de volledige versie.
 
 ## Ik verhuis, of mijn panelen of apparaten veranderen
@@ -175,11 +186,12 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 - Elke machine doet het anders. Bij de ene zet je de tijd tot hij klaar is, bij de andere de tijd tot hij start of het uur waarop hij klaar is. De app vraagt welke soort jij hebt en zegt dan welke stand je kiest.
 - Je leest het terug bij Instellingen → Hulp en info → Hoe zet ik de timer?
 - Geen timer? Dan zegt de app hoe laat je hem zelf aanzet.
+- Bij een aantal merken staat erbij wat hun handleiding zegt: tik bij "Wat zegt jouw merk?" op je merk.
 
 ## Werkt de app zonder internet?
 
 - De app heeft internet nodig voor het weer en de prijzen.
-- Zonder internet zie je de laatste verwachting, met de tijd waarop die gemaakt is. Bij de eerste start zie je dan nog niets.
+- Zonder internet zie je de laatste verwachting, met de tijd waarop die gemaakt is. Is die ouder dan drie dagen, of start je de app voor het eerst, dan zie je een plan voor een gewone dag in deze tijd van het jaar.
 - De app probeert het later vanzelf opnieuw.
 - Je instellingen blijven op je telefoon, ook zonder internet.
 

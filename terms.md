@@ -6,7 +6,7 @@ lang: en
 
 # SunMoment Terms of Use
 
-*Version 1.10, 11 December 2026 (first version: 4 November 2026)*
+*Version 1.12, 23 December 2026 (first version: 4 November 2026)*
 
 These terms apply when you use the SunMoment app. They are short, because the
 app is simple. If anything here conflicts with the law that protects you as a
@@ -32,8 +32,8 @@ uses a weather forecast and the details you enter about your panels to
 estimate when your roof produces the most power. Without solar panels, it
 uses the cheap hours of your electricity contract: hours you enter yourself,
 hours the app knows for some countries, or the hourly prices of the power
-exchange (in Germany, Luxembourg and Denmark, and in some towns in Sweden
-and Norway). It also gives tips, each with its
+exchange (in Germany, Luxembourg and Denmark, in some towns in Sweden
+and Norway, in the Australian states of the NEM and in Japan). It also gives tips, each with its
 source.
 
 Everything the app shows is an **estimate**. Weather forecasts can be wrong,
@@ -169,18 +169,23 @@ unsafe.
   worse for you, you may end the purchase agreement and we will refund you in
   line with the law.
 - The app depends on free data: weather data from the German weather
-  service DWD (directly and via the independent service Bright Sky), the
-  hourly prices that Energinet publishes (for Germany, Luxembourg, Denmark
-  and some towns in Sweden and Norway) and Energinet's Danish grid tariffs.
-  If a source stops, we will try to replace it.
+  service DWD (directly and via the independent service Bright Sky), and for
+  some places also from DMI, ECMWF and NOAA; the hourly prices that Energinet
+  publishes (for Germany, Luxembourg, Denmark and some towns in Sweden and
+  Norway); Energinet's Danish grid tariffs; and the hourly prices of AEMO
+  (Australia) and JEPX (Japan). If a source stops, or we may no longer use
+  it, we will try to replace it.
 
 ## 8. Your use of the app
 
 - Use the app only for its normal purpose.
 - Do not try to break, overload or misuse the weather files or the household
   sync, and do not try to read other people's data.
-- Keep your household pairing code to yourself and the people you live with.
-  Anyone with the code can see your shared log.
+- A household link code works for 10 minutes and once, and only after
+  someone taps the right number on a linked phone. Tap that number only for
+  someone you want to share with. Keep an old link code (SM1-…, from an
+  older version of the app) to yourself and the people you live with:
+  anyone with it can see your shared log.
 - Found a security problem in the app or the household sync? Please email
   us (subject "Security") before you share it with others. We will answer,
   fix it as fast as we can and tell users if they need to do something.
@@ -195,22 +200,23 @@ contract you have to sign.
 
 1. We do our best to make SunMoment correct and reliable, but forecasts and
    estimates can be wrong. The app is a help, not a guarantee.
-2. To the extent the law allows, we are not liable for indirect damage, such
-   as lost savings, higher energy bills or lost profit, that results from
-   following or not following the app's suggestions.
-3. To the extent the law allows, our total liability is limited to the amount
-   you paid for SunMoment, or €50 if that is higher.
-4. These limits **do not apply**:
-   - to damage caused by our intent or gross negligence;
-   - to death or personal injury;
-   - to liability under product liability law;
-   - to any other liability that the law does not allow us to limit or
-     exclude;
-   - to your rights as a consumer when the app does not conform to the
-     contract (see section 6).
-5. We are not responsible for Google Play, the App Store, your phone, your
-   internet connection, your appliances, your car or charger, or your energy
-   supplier.
+2. **Linking.** You can have a meter, inverter, home battery, charger or
+   heat pump read: in your own home network, or for a few brands through the
+   maker's service, with a key you make yourself in your own account there.
+   The app only reads measurements and sends no settings. Linking is new and
+   little tested with most brands. It does not work with every brand or
+   model and can stop if the maker changes something; the app then carries
+   on with the forecast. You switch on an interface on your device (such as
+   Modbus) yourself, or have your installer switch it on; first read the
+   warning the app shows with it. We answer for what the app does and for
+   the instructions we give. The maker is responsible for its device, its
+   service, its updates and its warranty. Nothing here limits your legal
+   rights.
+3. Google Play, the App Store, your phone, your internet connection, your
+   appliances, your car or charger, a maker's service and your energy
+   supplier are not ours. Their own terms apply to what they do.
+4. These terms do not limit our liability. Your rights as a consumer (see
+   section 6) apply in full.
 
 ## 11. Rights in the app
 
@@ -274,7 +280,7 @@ change section 13.
    it, including: (i) product liability claims; (ii) claims that SunMoment
    does not meet a legal or regulatory requirement; and (iii) claims under
    consumer protection, privacy or similar laws. These terms do not limit our
-   liability to you beyond what the law allows (see section 10).
+   liability to you (see section 10).
 6. **Intellectual property.** If a third party claims that SunMoment, or your
    possession and use of it, infringes their intellectual property rights,
    we, not Apple, are solely responsible for investigating, defending,

@@ -10,7 +10,7 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 
 ## The notification does not come
 
-- The app only sends a notification on days when it is worth it: a sunny day, or cheap hours. On a grey day it stays quiet. How often you get one is your choice, under Settings → Notifications and home. A sunny day can stay quiet too: when the sun is the same as on the days before, which already had a notification, or when there is no forecast for that day yet.
+- The app only sends a notification on days when it is worth it: a sunny day, or cheap hours. On a grey day it stays quiet. How often you get one is your choice, under Settings → Notifications and home. A sunny day can stay quiet too: when the sun is the same as on the days before, which already had a notification, or when there is no forecast for that day yet. Did you choose "When it is time"? Then the notification comes when the appliance should go on, not in the morning.
 - Check that notifications are on: your phone's Settings → Apps → SunMoment → Notifications. On iPhone: Settings → Notifications → SunMoment → Allow Notifications.
 - Is your phone in another time zone, for example on holiday? Then the notifications pause, so they do not come at an odd time. Want them anyway? On Today, tap "Notify anyway, on home time". Moved to another time zone? Choose your new place under Settings → Place and panels.
 - Android restricts apps you have not opened for a while. Open SunMoment now and then. Under your phone's Settings → Apps → SunMoment → Battery, choose "Unrestricted".
@@ -19,7 +19,7 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 - Does your phone hold apps back? A paused work profile (Android), Focus mode (Android, iPhone) and Screen Time (iPhone) can hold notifications back. Check there that SunMoment may keep working. On iPhone, the Notification Summary can also give a notification later.
 - Your phone saves power and can give a notification a bit later. Look in the app: it always shows the current moment and the timer setting. Do notifications often come too late? Then look at the battery, above.
 - Did five notifications go by without a tap, and without you opening the app? Then the app goes quiet by itself, so it does not keep disturbing you. The last notification says so. Open the app once and they come back.
-- The app shows per day why a notification did or did not come: Settings → Help and info → Feedback & help → Notification not arriving.
+- The app shows per day why a notification did or did not come: Settings → Help and info → Feedback & help → Notification not arriving. Under Settings → Notifications and home → "Notification not arriving?" you also find the steps for your phone and the button "Send a test notification".
 - Is your trial over and did you not buy? Then the notifications and the widget stop. Can't pay for it? Under the buy button, tap "Can't pay for it right now? Use SunMoment for free." Then you get everything, on this phone.
 
 ## How does the trial work?
@@ -120,16 +120,18 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - On your new phone: open the file in the same place in the app.
 - Three things do not come along, so you do them again: allow notifications, restore your purchase, and link your household. After reading the file in, the app lists them for you.
 - Did you choose "Use for free"? That does not come along; on the new phone it is one tap again.
+- On Android the app can also make a copy by itself in a folder you choose: Settings → App → New phone → "Automatic backup". On iPhone and iPad your data is in the device's own backup (iCloud or your computer), if you have it on.
 
 ## Why does the app never plan the dryer at night?
 
-- The app only plans the dryer while you are awake: between 07:00 and 22:00. Do not let a dryer run while you sleep or are out.
+- The app only plans the dryer while you are awake: between 07:00 and 22:00. Awake at other hours? Choose your own hours under Settings → Notifications and home → "When are you awake?". Do not let a dryer run while you sleep or are out.
 - Do you sleep during the day, for example after a night shift? Under Settings → Notifications and home → "Don't plan while you sleep", set the hours you sleep. The app then plans nothing in those hours. These hours count for every day. Does your schedule change? Then change them.
+- Do you also want quiet in the daytime, for example a midday rest? Switch on "Also a rest time in the day" there too and choose the hours.
 - The Dutch fire service says that of all electrical appliances, the dryer is the most likely to cause a fire. Always clean its filters well ([brandweer.nl](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## Does the app look per hour or per quarter hour?
 
-- With hourly prices the app looks per hour. Where prices are per quarter hour, the average of that hour counts. For a washing machine or dishwasher that runs a few hours, that makes little difference.
+- With hourly prices the app looks per hour. Where prices are per quarter hour, the average of that hour counts. For a washing machine or dishwasher that runs a few hours, that makes little difference. In Australia, New Zealand and Japan prices come per half hour; there too the hour's average counts.
 
 ## The forecast was wrong
 
@@ -137,6 +139,12 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - Tell the app, and it learns from it. On Today the app sometimes asks: "Was yesterday right?" Choose "Forecast too sunny", "About right" or "Forecast too gloomy". You also find this question under Settings → Place and panels → Panels and battery → More details.
 - Know the exact number? Choose More → Your savings → "Is the estimate right? Enter how much your panels made yesterday" and enter the kWh (your inverter's app shows them). The app adjusts its estimate with it; recent days count the most.
 - Which weather service the app uses is under Settings → Help and info → Privacy & sources.
+
+## Why does the time move, or why does it not?
+
+- The weather forecast is updated during the day. A small change does not move the time: the app keeps the moment it named before, as long as that runs nearly as well on your sun. So you can set your timer in good time and it stays right.
+- Does the forecast really change, for example sunnier in the afternoon instead of the morning? Then the app names a new moment. Did you set a reminder? Then the app says on Today that it was cancelled.
+- Was your machine already on its timer? Then you can leave it or set it again. Today always shows the moment as it is now.
 
 ## I don't know how many panels I have
 
@@ -150,11 +158,14 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - Is the battery full, for example on a long sunny day? Then the surplus goes to the grid again, and the timer helps as usual.
 - With a plug-in battery, timing still pays off: while heating, the washing machine and dishwasher draw far more than the battery delivers.
 - Enter your battery and its size under Settings → Place and panels. Without a size the app shows no amount with your battery.
+- When the app counts with your battery, Today shows which appliance can run from your battery in the evening, and how many kWh your battery still gives for the evening after the sun. That is an estimate.
+- Do you have fixed cheap hours at night? Then Today says under "More details" whether to charge the battery from the grid tonight, and roughly how many kWh. With prices that change every hour, the app does not give that advice.
+- Do you know your battery's efficiency (it is on the data sheet)? Enter it under Settings → Place and panels. Otherwise the app uses a standard value.
 - The app does not read your battery and does not control it.
 
 ## Electric car, boiler or heat pump
 
-- Do you charge an electric car at home? Fill it in under Settings. The app then says how many amps to set on your charger or car app, and from when to when: on your own sun, or without panels in the cheap hours. The app does not control the charger itself.
+- Do you charge an electric car at home? Fill it in under Settings → Appliances. The app then says how many amps to set on your charger or car app, and from when to when: on your own sun, or without panels in the cheap hours. The app does not control the charger itself.
 - Do you have panels? Then the app also plans an electric boiler with a time switch, or a heat pump with a hot-water tank. It says which hours to set in its program. Car and boiler are part of the full version.
 
 ## I'm moving, or my panels or appliances change
@@ -175,11 +186,12 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - Every machine does it differently. On some you set the time until it is done, on others the time until it starts or the clock time it ends. The app asks which kind you have and then tells you which setting to choose.
 - You can read it again under Settings → Help and info → How do I set the timer?
 - No timer? Then the app tells you what time to switch it on yourself.
+- For a number of brands the app shows what their manual says: tap your brand under "What does your brand call it?".
 
 ## Does the app work without internet?
 
 - The app needs internet for the weather and the prices.
-- Without internet you see the last forecast, with the time it was made. At the very first start you see nothing yet.
+- Without internet you see the last forecast, with the time it was made. If it is more than three days old, or at the very first start, you see a plan for an ordinary day at this time of year.
 - The app tries again later by itself.
 - Your settings stay on your phone, also without internet.
 

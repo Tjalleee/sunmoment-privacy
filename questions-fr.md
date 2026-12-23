@@ -10,7 +10,7 @@ Des réponses courtes aux questions les plus fréquentes. Votre question n’y e
 
 ## La notification n’arrive pas
 
-- L’application n’envoie une notification que les jours où cela vaut la peine : un jour ensoleillé, ou des heures moins chères. Un jour gris, elle reste silencieuse. C’est vous qui choisissez leur fréquence, sous Paramètres → Notifications et présence. Un jour ensoleillé peut aussi rester silencieux : quand le soleil est le même que les jours précédents, qui ont déjà eu une notification, ou quand il n’y a pas encore de prévision météo pour ce jour.
+- L’application n’envoie une notification que les jours où cela vaut la peine : un jour ensoleillé, ou des heures moins chères. Un jour gris, elle reste silencieuse. C’est vous qui choisissez leur fréquence, sous Paramètres → Notifications et présence. Un jour ensoleillé peut aussi rester silencieux : quand le soleil est le même que les jours précédents, qui ont déjà eu une notification, ou quand il n’y a pas encore de prévision météo pour ce jour. Vous avez choisi « Au bon moment » ? La notification arrive alors quand l’appareil doit démarrer, pas le matin.
 - Vérifiez que les notifications sont activées : Paramètres de votre téléphone → Applications → SunMoment → Notifications. Sur iPhone : Réglages → Notifications → SunMoment → Autoriser les notifications.
 - Vous êtes dans un autre fuseau horaire, par exemple en vacances ? Les notifications sont alors en pause, pour ne pas arriver à une heure bizarre. Vous les voulez quand même ? Sur l’écran Aujourd’hui, touchez « Prévenir quand même, à l’heure de chez moi ». Vous avez déménagé dans un autre fuseau horaire ? Choisissez votre nouveau lieu sous Paramètres → Lieu et panneaux.
 - Android limite les applications que vous n’avez pas ouvertes depuis un moment. Ouvrez SunMoment de temps en temps. Dans les Paramètres de votre téléphone → Applications → SunMoment → Batterie, choisissez « Sans restriction ».
@@ -19,7 +19,7 @@ Des réponses courtes aux questions les plus fréquentes. Votre question n’y e
 - Votre téléphone retient-il des applications ? Un profil professionnel en pause (Android), le mode Concentration (Android, iPhone) et Temps d’écran (iPhone) peuvent retenir les notifications. Vérifiez-y que SunMoment peut continuer à fonctionner. Sur iPhone, le résumé programmé peut aussi donner une notification plus tard.
 - Votre téléphone économise l’énergie et peut donner une notification un peu plus tard. Regardez dans l’app : elle montre toujours le moment actuel et le réglage du minuteur. Les notifications arrivent souvent trop tard ? Regardez alors la batterie, plus haut.
 - Cinq notifications sont passées sans que vous les touchiez, et sans que vous ouvriez l’application ? L’application se met alors en sourdine d’elle-même, pour ne pas continuer à vous déranger. La dernière notification le dit. Ouvrez l’application une fois, et elles reviennent.
-- L’application montre jour par jour pourquoi une notification est arrivée ou non : Paramètres → Aide et infos → Avis et aide → La notification n’arrive pas.
+- L’application montre jour par jour pourquoi une notification est arrivée ou non : Paramètres → Aide et infos → Avis et aide → La notification n’arrive pas. Sous Paramètres → Notifications et présence → « La notification n’arrive pas ? », vous trouvez aussi les étapes pour votre téléphone et le bouton « Envoyer une notification d’essai ».
 - Votre essai est terminé et vous n’avez pas acheté ? Les notifications et le widget s’arrêtent alors. Vous ne pouvez pas payer ? Sous le bouton d’achat, touchez « Vous ne pouvez pas payer maintenant ? Utilisez SunMoment gratuitement. » Vous avez alors tout, sur ce téléphone.
 
 ## Comment fonctionne l’essai ?
@@ -120,16 +120,18 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 - Sur votre nouveau téléphone : ouvrez le fichier au même endroit dans l’application.
 - Trois choses ne suivent pas, vous les refaites : autoriser les notifications, restaurer votre achat et relier votre foyer. Après la lecture du fichier, l’application vous les rappelle.
 - Vous aviez choisi « Utiliser gratuitement » ? Cela ne suit pas ; sur le nouveau téléphone, c’est de nouveau une seule touche.
+- Sur Android, l’application peut aussi faire elle-même une copie dans un dossier que vous choisissez : Paramètres → Application → Nouveau téléphone → « Sauvegarde automatique ». Sur iPhone et iPad, vos données sont dans la sauvegarde de l’appareil lui-même (iCloud ou votre ordinateur), si vous l’avez activée.
 
 ## Pourquoi l’application ne planifie-t-elle jamais le sèche-linge la nuit ?
 
-- L’application ne planifie le sèche-linge que pendant que vous êtes éveillé : entre 07:00 et 22:00. Ne laissez pas tourner un sèche-linge pendant que vous dormez ou que vous êtes absent.
+- L’application ne planifie le sèche-linge que pendant que vous êtes éveillé : entre 07:00 et 22:00. Vous êtes éveillé à d’autres heures ? Choisissez vos propres heures sous Paramètres → Notifications et présence → « Quand êtes-vous éveillé ? ». Ne laissez pas tourner un sèche-linge pendant que vous dormez ou que vous êtes absent.
 - Vous dormez le jour, par exemple après un travail de nuit ? Sous Paramètres → Notifications et présence → « Pas de planification pendant votre sommeil », indiquez les heures où vous dormez. L’application ne planifie alors rien pendant ces heures. Ces heures valent pour chaque jour. Votre planning change ? Adaptez-les alors.
+- Vous voulez aussi du calme en journée, par exemple une sieste ? Activez aussi « Aussi une pause dans la journée » au même endroit et choisissez les heures.
 - Selon les pompiers néerlandais, de tous les appareils électriques, le sèche-linge est celui qui provoque le plus souvent un incendie. Nettoyez toujours bien ses filtres ([brandweer.nl, en néerlandais](https://www.brandweer.nl/onderwerpen/elektrische-apparaten/)).
 
 ## L’application regarde-t-elle par heure ou par quart d’heure ?
 
-- Avec des prix horaires, l’application regarde par heure. Là où les prix sont au quart d’heure, c’est la moyenne de l’heure qui compte. Pour un lave-linge ou un lave-vaisselle qui tourne quelques heures, cela fait peu de différence.
+- Avec des prix horaires, l’application regarde par heure. Là où les prix sont au quart d’heure, c’est la moyenne de l’heure qui compte. Pour un lave-linge ou un lave-vaisselle qui tourne quelques heures, cela fait peu de différence. En Australie, en Nouvelle-Zélande et au Japon, les prix sont par demi-heure ; là aussi, c’est la moyenne de l’heure qui compte.
 
 ## La prévision était fausse
 
@@ -137,6 +139,12 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 - Dites-le à l’application, elle en tient compte. Sur l’écran Aujourd’hui, l’application demande parfois : « Hier, c’était juste ? » Choisissez « Prévision trop ensoleillée », « À peu près juste » ou « Prévision trop sombre ». Vous trouvez aussi cette question sous Paramètres → Lieu et panneaux → Panneaux et batterie → Plus de détails.
 - Vous connaissez le chiffre exact ? Choisissez Plus → Vos économies → « L’estimation est-elle juste ? Saisissez la production d’hier » et saisissez les kWh (l’application de votre onduleur les montre). L’application ajuste son estimation ; les jours récents comptent le plus.
 - Le service météo utilisé par l’application est indiqué sous Paramètres → Aide et infos → Confidentialité et sources.
+
+## Pourquoi l’heure change-t-elle, ou justement pas ?
+
+- La prévision météo est mise à jour au fil de la journée. Une petite différence ne change pas l’heure : l’application garde le moment qu’elle a donné avant, tant qu’il tourne presque aussi bien sur votre soleil. Vous pouvez ainsi régler votre départ différé à temps, et il reste juste.
+- La prévision change vraiment, par exemple plus de soleil l’après-midi au lieu du matin ? L’application donne alors un nouveau moment. Vous aviez mis un rappel ? L’écran Aujourd’hui dit alors qu’il est annulé.
+- Votre machine était déjà programmée ? Vous pouvez la laisser ou la reprogrammer. L’écran Aujourd’hui montre toujours le moment tel qu’il est maintenant.
 
 ## Je ne sais pas combien de panneaux j’ai
 
@@ -150,11 +158,14 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 - La batterie est pleine, par exemple lors d'une longue journée ensoleillée ? Le surplus repart alors vers le réseau, et le minuteur aide comme d'habitude.
 - Avec une batterie à brancher, choisir le bon moment rapporte encore : pendant qu’ils chauffent, le lave-linge et le lave-vaisselle tirent bien plus que ce que la batterie fournit.
 - Indiquez votre batterie et sa taille sous Paramètres → Lieu et panneaux. Sans taille, l’application ne montre pas de montant avec votre batterie.
+- Quand l’application compte avec votre batterie, l’écran Aujourd’hui montre quel appareil peut tourner le soir sur votre batterie, et combien de kWh votre batterie donne encore pour la soirée après le soleil. C’est une estimation.
+- Vous avez des heures creuses fixes la nuit ? L’écran Aujourd’hui dit alors sous « Plus de détails » s’il faut charger la batterie sur le réseau cette nuit, et environ combien de kWh. Avec des prix qui changent chaque heure, l’application ne donne pas ce conseil.
+- Vous connaissez le rendement de votre batterie (il figure sur la fiche technique) ? Indiquez-le sous Paramètres → Lieu et panneaux. Sinon, l’application compte avec une valeur standard.
 - L’application ne lit pas votre batterie et ne la pilote pas.
 
 ## Voiture électrique, chauffe-eau ou pompe à chaleur
 
-- Vous rechargez une voiture électrique à la maison ? Indiquez-le dans les Paramètres. L’application dit alors sur combien d’ampères régler votre borne ou l’application de la voiture, et de quelle heure à quelle heure : sur votre propre soleil, ou sans panneaux aux heures moins chères. L’application ne commande pas la borne elle-même.
+- Vous rechargez une voiture électrique à la maison ? Indiquez-le sous Paramètres → Appareils. L’application dit alors sur combien d’ampères régler votre borne ou l’application de la voiture, et de quelle heure à quelle heure : sur votre propre soleil, ou sans panneaux aux heures moins chères. L’application ne commande pas la borne elle-même.
 - Vous avez des panneaux ? L’application planifie aussi un chauffe-eau électrique avec minuterie, ou une pompe à chaleur avec ballon d’eau chaude. Elle dit sur quelles heures régler son programme. Voiture et chauffe-eau font partie de la version complète.
 
 ## Je déménage, ou mes panneaux ou mes appareils changent
@@ -175,11 +186,12 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 - Chaque machine le fait à sa façon. Sur certaines, vous réglez le temps jusqu’à la fin, sur d’autres le temps jusqu’au départ, ou l’heure de fin. L’application demande quel type vous avez, puis vous dit quel réglage choisir.
 - Vous pouvez le relire sous Paramètres → Aide et infos → Comment régler le départ différé ?
 - Pas de départ différé ? L’application vous dit alors à quelle heure allumer l’appareil vous-même.
+- Pour plusieurs marques, l’application dit ce qu’indique leur notice : touchez votre marque sous « Comment votre marque l’appelle-t-elle ? ».
 
 ## L’app fonctionne-t-elle sans internet ?
 
 - L’app a besoin d’internet pour la météo et les prix.
-- Sans internet, vous voyez la dernière prévision, avec l’heure à laquelle elle a été faite. Au tout premier démarrage, vous ne voyez encore rien.
+- Sans internet, vous voyez la dernière prévision, avec l’heure à laquelle elle a été faite. Si elle a plus de trois jours, ou au tout premier démarrage, vous voyez un plan pour une journée ordinaire à cette période de l’année.
 - L’app réessaie plus tard toute seule.
 - Vos réglages restent sur votre téléphone, même sans internet.
 

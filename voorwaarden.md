@@ -6,7 +6,7 @@ lang: nl
 
 # Gebruiksvoorwaarden SunMoment
 
-*Versie 1.10, 11 december 2026 (eerste versie: 4 november 2026)*
+*Versie 1.12, 23 december 2026 (eerste versie: 4 november 2026)*
 
 *Dit is een vertaling. De Engelse tekst is bindend (zie punt 14).*
 
@@ -34,8 +34,8 @@ gebruikt de app een weersverwachting en wat je invult over je panelen om te
 schatten wanneer je dak de meeste stroom levert. Zonder zonnepanelen gebruikt
 de app de goedkope uren van je stroomcontract: uren die je zelf invult, uren
 die de app voor sommige landen kent, of de uurprijzen van de stroombeurs
-(in Duitsland, Luxemburg en Denemarken, en in een aantal plaatsen in Zweden
-en Noorwegen). De app geeft ook tips, elk met een bron.
+(in Duitsland, Luxemburg en Denemarken, in een aantal plaatsen in Zweden
+en Noorwegen, in de Australische staten van de NEM en in Japan). De app geeft ook tips, elk met een bron.
 
 Alles wat de app laat zien, is een **schatting**. Een weersverwachting kan
 fout zijn, en je dak, je apparaten en je energiecontract kunnen anders zijn
@@ -174,10 +174,12 @@ advies van de app nooit op een onveilige manier.
   de app door een wijziging duidelijk slechter voor jou, dan mag je de
   koopovereenkomst beëindigen en betalen we je terug volgens de wet.
 - De app hangt af van gratis data: weerdata van de Duitse weerdienst DWD
-  (rechtstreeks en via de zelfstandige dienst Bright Sky), de uurprijzen die
-  Energinet publiceert (voor Duitsland, Luxemburg, Denemarken en een aantal
-  plaatsen in Zweden en Noorwegen) en de Deense nettarieven van Energinet. Stopt
-  een bron, dan proberen we een vervanging te vinden.
+  (rechtstreeks en via de zelfstandige dienst Bright Sky), en voor een deel
+  van de plaatsen ook van DMI, ECMWF en NOAA; de uurprijzen die Energinet
+  publiceert (voor Duitsland, Luxemburg, Denemarken en een aantal plaatsen in
+  Zweden en Noorwegen); de Deense nettarieven van Energinet; en de uurprijzen
+  van AEMO (Australië) en JEPX (Japan). Stopt een bron, of mogen we haar niet
+  meer gebruiken, dan proberen we een vervanging te vinden.
 
 ## 8. Hoe je de app gebruikt
 
@@ -185,8 +187,11 @@ advies van de app nooit op een onveilige manier.
 - Probeer de weerbestanden of de huisgenoten-sync niet stuk te maken, te
   overbelasten of te misbruiken, en probeer geen gegevens van anderen te
   lezen.
-- Houd je koppelcode voor jezelf en je huisgenoten. Wie de code heeft, kan
-  jullie gedeelde logboek zien.
+- Een koppelcode voor huisgenoten werkt 10 minuten en één keer, en pas
+  nadat iemand op een gekoppelde telefoon het juiste getal aantikt. Tik dat
+  getal alleen aan voor iemand met wie je wilt delen. Een oude koppelcode
+  (SM1-…, uit een oudere versie van de app) houd je voor jezelf en je
+  huisgenoten: wie die heeft, kan jullie gedeelde logboek zien.
 - Een beveiligingsprobleem gevonden in de app of de huisgenoten-sync? Mail
   ons (onderwerp "Security") voordat je het met anderen deelt. We
   antwoorden, lossen het zo snel mogelijk op en laten gebruikers weten of ze
@@ -203,24 +208,24 @@ contract dat je moet tekenen.
 1. We doen ons best om SunMoment juist en betrouwbaar te maken, maar
    verwachtingen en schattingen kunnen fout zijn. De app is een hulp, geen
    garantie.
-2. Voor zover de wet dat toestaat, zijn we niet aansprakelijk voor indirecte
-   schade, zoals gemiste besparing, een hogere energierekening of gederfde
-   winst, als gevolg van het wel of niet volgen van de voorstellen van de
-   app.
-3. Voor zover de wet dat toestaat, is onze aansprakelijkheid in totaal
-   beperkt tot het bedrag dat je voor SunMoment hebt betaald, of € 50 als dat
-   hoger is.
-4. Deze beperkingen gelden **niet**:
-   - bij schade door onze opzet of grove nalatigheid;
-   - bij overlijden of letsel;
-   - voor aansprakelijkheid op grond van de wet op productaansprakelijkheid;
-   - voor andere aansprakelijkheid die we volgens de wet niet mogen beperken
-     of uitsluiten;
-   - voor je rechten als consument als de app niet aan de overeenkomst
-     voldoet (zie punt 6).
-5. Wij zijn niet verantwoordelijk voor Google Play, de App Store, je
-   telefoon, je internetverbinding, je apparaten, je auto of laadpaal, of je
-   energieleverancier.
+2. **Koppelen.** Je kunt een meter, omvormer, thuisbatterij, laadpaal of
+   warmtepomp laten uitlezen: in je eigen thuisnetwerk, of bij een paar
+   merken via de dienst van de fabrikant, met een sleutel die je zelf in je
+   eigen account daar maakt. De app leest alleen meetwaarden en stuurt geen
+   instellingen. Koppelen is nieuw en met de meeste merken nog weinig
+   getest. Het werkt niet met elk merk of model en kan stoppen als de
+   fabrikant iets verandert; de app werkt dan verder met de verwachting.
+   Een interface op je apparaat (zoals Modbus) zet je zelf aan, of laat je
+   je installateur aanzetten; lees eerst de waarschuwing die de app daarbij
+   toont. Wij staan in voor wat de app doet en voor de aanwijzingen die wij
+   geven. De fabrikant gaat over zijn apparaat, zijn dienst, zijn updates en
+   zijn garantie. Niets hierin beperkt je wettelijke rechten.
+3. Google Play, de App Store, je telefoon, je internetverbinding, je
+   apparaten, je auto of laadpaal, de dienst van een fabrikant en je
+   energieleverancier zijn niet van ons. Voor wat zij doen, gelden hun eigen
+   voorwaarden.
+4. Deze voorwaarden beperken onze aansprakelijkheid niet. Je rechten als
+   consument (zie punt 6) blijven volledig gelden.
 
 ## 11. Rechten op de app
 
@@ -286,8 +291,8 @@ verandert punt 13 niet.
    waaronder: (i) claims over productaansprakelijkheid; (ii) claims dat
    SunMoment niet voldoet aan een wettelijke of andere regel; en (iii) claims
    op grond van consumenten-, privacy- of vergelijkbare wetgeving. Deze
-   voorwaarden beperken onze aansprakelijkheid tegenover jou niet verder dan
-   de wet toestaat (zie punt 10).
+   voorwaarden beperken onze aansprakelijkheid tegenover jou niet (zie punt
+   10).
 6. **Intellectueel eigendom.** Zegt iemand anders dat SunMoment, of jouw
    bezit en gebruik ervan, inbreuk maakt op zijn intellectuele
    eigendomsrechten, dan zijn wij, niet Apple, als enige verantwoordelijk
