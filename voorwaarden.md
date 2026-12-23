@@ -6,7 +6,7 @@ lang: nl
 
 # Gebruiksvoorwaarden SunMoment
 
-*Versie 1.12, 23 december 2026 (eerste versie: 4 november 2026)*
+*Versie 1.13, 23 december 2026 (eerste versie: 4 november 2026)*
 
 *Dit is een vertaling. De Engelse tekst is bindend (zie punt 14).*
 
@@ -20,7 +20,7 @@ SunMoment wordt gemaakt door **Gala Apps**, een eenmanszaak in Nederland.
 
 - Adres: Schalk Burgerstraat 63, 1092 KN Amsterdam
 - E-mail: support@sunmoment.earth
-- Telefoon: [telefoonnummer]
+- Telefoon: +31611283251
 - KvK-nummer: 87752131
 - Btw-nummer: NL004472079B57
 
@@ -57,7 +57,9 @@ informatie met een bron, geen belofte over jouw net of je rekening.
 ## 3. Wie de app mag gebruiken
 
 Je mag SunMoment gebruiken als je 18 jaar of ouder bent, of als een ouder of
-voogd het goedvindt. De app is bedoeld voor huishoudens. Werk je thuis
+voogd het goedvindt. Ben je jonger dan 18 en heeft je ouder of voogd niet
+ingestemd, dan beroepen we ons tegenover jou niet op deze voorwaarden; je
+rechten volgens de wet en deze voorwaarden houd je wel. De app is bedoeld voor huishoudens. Werk je thuis
 (bijvoorbeeld als zzp'er), dan is de app gebruiken voor de apparaten in je
 huis gewoon thuisgebruik. Voor een bedrijfspand, een winkel of advies aan
 klanten is de app niet gemaakt: hij rekent met de apparaten en prijzen van
@@ -83,13 +85,15 @@ een huishouden, en de bedragen zijn schattingen, geen boekhouding.
   gaat niet mee naar een nieuwe telefoon, en "Alles wissen en opnieuw
   beginnen" wist het.
 - Een fooi (de winkel toont de prijs) is een gift. Je krijgt er niets extra
-  voor in de app.
+  voor in de app. Wil je een fooi binnen 14 dagen terug, dan kan dat op
+  dezelfde manier als in punt 6.
 - De prijs staat in de winkel (Google Play of de App Store) en in de app
   vóór je koopt, inclusief btw waar die geldt. De winkel kan een prijs in je
   eigen munt tonen. De prijs kan per land verschillen.
 - Je koopt via **Google Play** (Android) of de **App Store** (iPhone en
-  iPad). Daarvoor gelden ook de voorwaarden en betaalregels van Google of
-  Apple.
+  iPad). Google of Apple regelt de betaling; daarvoor gelden ook hun
+  voorwaarden en betaalregels. Je afspraken met ons, zoals het geld terug
+  van punt 6, staan in deze voorwaarden.
 - De aankoop hoort bij je Google-account of je Apple-account. Op een nieuwe
   telefoon tik je op "Al eerder gekocht? Haal je aankoop terug."
 - Android: kan Google Play de app in jouw land niet verkopen, dan blijft de
@@ -131,8 +135,11 @@ advies van de app nooit op een onveilige manier.
     terugbetalen. Vraag het aan via
     [reportaproblem.apple.com](https://reportaproblem.apple.com), zoals Apple
     uitlegt in [Een terugbetaling aanvragen voor apps of materiaal die je van Apple hebt gekocht](https://support.apple.com/nl-nl/118223).
-    Lukt dat niet binnen de 14 dagen? Mail ons, dan zoeken we samen een
-    oplossing.
+    Weigert Apple je verzoek, of lukt het niet binnen de 14 dagen? Mail ons
+    binnen die 14 dagen met het bewijs van aankoop (de mail van Apple). Dan
+    betalen wij het bedrag zelf aan je terug, met een bankoverschrijving,
+    binnen 14 dagen na je mail. Je volledige versie blijft dan open, want
+    wij kunnen een aankoop in de App Store niet intrekken.
 - **Modelformulier voor herroeping.** Je mag dit formulier gebruiken,
   bijvoorbeeld in een mail, maar het hoeft niet. Een bericht in je eigen
   woorden is ook goed.
@@ -145,7 +152,7 @@ advies van de app nooit op een onveilige manier.
   >   support@sunmoment.earth
   > - Ik/Wij (\*) deel/delen (\*) u hierbij mede dat ik/wij (\*) onze
   >   overeenkomst betreffende de levering van de volgende digitale inhoud
-  >   herroep/herroepen (\*): SunMoment volledig
+  >   herroep/herroepen (\*): SunMoment volledig / fooi (\*)
   > - Besteld op (\*)/ontvangen op (\*): …
   > - Naam consument(en): …
   > - Adres consument(en): …
@@ -155,8 +162,9 @@ advies van de app nooit op een onveilige manier.
   > - Datum: …
   >
   > (\*) Doorhalen wat niet van toepassing is.
-- **Na de terugbetaling gaat de volledige versie weer dicht.** Wat gratis
-  is, blijft gratis, en je gegevens blijven op je telefoon.
+- **Na de terugbetaling gaat de volledige versie weer dicht**, behalve als
+  wij zelf terugbetalen na een weigering van Apple (zie hierboven). Wat
+  gratis is, blijft gratis, en je gegevens blijven op je telefoon.
 - **Je wettelijke rechten blijven gelden.** Werkt de app niet zoals
   beschreven of zoals je redelijkerwijs mag verwachten, dan heb je de rechten
   die de wet je geeft, zoals herstel, prijsvermindering of je geld terug.
@@ -304,7 +312,7 @@ verandert punt 13 niet.
    staat.
 8. **Contact.** Vragen, klachten of claims over SunMoment stuur je naar ons:
    Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam; telefoon
-   [telefoonnummer]; e-mail support@sunmoment.earth.
+   +31611283251; e-mail support@sunmoment.earth.
 9. **Voorwaarden van anderen.** Als je SunMoment gebruikt, houd je je ook
    aan de voorwaarden van anderen die voor jou gelden, zoals je abonnement
    bij je mobiele provider of internetaanbieder.
@@ -314,8 +322,18 @@ verandert punt 13 niet.
     recht te hebben aanvaard) om ze als derde-begunstigde tegenover jou af te
     dwingen.
 
+## 16. Contactpunt en meldingen (Digital Services Act)
+
+Voor autoriteiten en voor gebruikers is ons contactpunt het e-mailadres
+onder "Contact". Je kunt ons schrijven in het Nederlands of het Engels.
+Denk je dat er via SunMoment onwettige inhoud wordt bewaard, meld het dan
+op dat adres: zeg waarom het onwettig is, waar het staat (zo precies als je
+kunt), je naam en e-mailadres, en dat je melding naar waarheid is. Let op:
+wat huisgenoten delen, is end-to-end versleuteld; wij kunnen het niet
+lezen. We beantwoorden elke melding, door een mens.
+
 ## Contact
 
 Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam.
 E-mail: support@sunmoment.earth.
-Telefoon: [telefoonnummer].
+Telefoon: +31611283251.

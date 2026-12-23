@@ -6,7 +6,7 @@ lang: en
 
 # SunMoment Terms of Use
 
-*Version 1.12, 23 December 2026 (first version: 4 November 2026)*
+*Version 1.13, 23 December 2026 (first version: 4 November 2026)*
 
 These terms apply when you use the SunMoment app. They are short, because the
 app is simple. If anything here conflicts with the law that protects you as a
@@ -18,7 +18,7 @@ SunMoment is made by **Gala Apps**, a sole proprietorship in the Netherlands.
 
 - Address: Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands
 - Email: support@sunmoment.earth
-- Phone: [phone number]
+- Phone: +31611283251
 - Chamber of Commerce (KvK) number: 87752131
 - VAT number: NL004472079B57
 
@@ -56,7 +56,9 @@ information with its source, not a promise about your grid or your bill.
 ## 3. Who can use it
 
 You can use SunMoment if you are 18 or older, or if a parent or guardian
-allows it. The app is meant for private households. If you work from home
+allows it. If you are under 18 and your parent or guardian has not agreed,
+we will not rely on these terms against you; you keep your rights under the
+law and under these terms. The app is meant for private households. If you work from home
 (for example as a freelancer or sole trader), using it for the appliances in
 your home is household use. The app is not made for business premises, a
 shop or advice to customers: it counts with a household's appliances and
@@ -81,14 +83,16 @@ prices, and its amounts are estimates, not bookkeeping.
   not move to a new phone, and "Erase everything and start over" erases
   it.
 - A tip (the store shows its price) is a gift. You get nothing extra in
-  the app for it.
+  the app for it. If you want a tip back within 14 days, you can have it
+  back in the same way as in section 6.
 - The price is shown in the store (Google Play or the App Store) and in the
   app before you buy, including VAT where it applies. The store may show a
   local price in your currency. The price can differ from country to
   country.
-- The purchase is made through **Google Play** (Android) or the **App Store**
-  (iPhone and iPad). Google's or Apple's terms and payment rules also apply
-  to it.
+- You buy through **Google Play** (Android) or the **App Store** (iPhone
+  and iPad). Google or Apple handles the payment; their terms and payment
+  rules also apply to it. Your agreements with us, such as the money back
+  of section 6, are in these terms.
 - The purchase is linked to your Google account or your Apple Account. On a
   new phone, tap "Bought before? Restore your purchase."
 - Android: if Google Play cannot sell the app in your country, the app stays
@@ -129,8 +133,11 @@ unsafe.
     we cannot refund an App Store purchase ourselves. Ask at
     [reportaproblem.apple.com](https://reportaproblem.apple.com), as Apple
     explains in [Request a refund for apps or content that you bought from Apple](https://support.apple.com/en-us/118223).
-    If that does not work within the 14 days, email us and we will find a
-    solution together.
+    If Apple refuses your request, or it does not work within the 14 days,
+    email us within those 14 days with the proof of purchase (Apple's
+    email). We will then refund the amount ourselves, by bank transfer,
+    within 14 days of your email. Your full version stays open, because we
+    cannot revoke an App Store purchase.
 - **Model withdrawal form.** You may use this form, for example in an
   email, but you do not have to. A message in your own words is just as
   good.
@@ -143,7 +150,7 @@ unsafe.
   >   Netherlands, support@sunmoment.earth
   > - I/We (\*) hereby give notice that I/We (\*) withdraw from my/our (\*)
   >   contract for the supply of the following digital content: SunMoment
-  >   full version
+  >   full version / tip (\*)
   > - Ordered on (\*)/received on (\*): …
   > - Name of consumer(s): …
   > - Address of consumer(s): …
@@ -152,8 +159,9 @@ unsafe.
   > - Date: …
   >
   > (\*) Delete as appropriate.
-- **After the refund the full version closes again.** What is free stays
-  free, and your data stays on your phone.
+- **After the refund the full version closes again**, except when we refund
+  you ourselves after Apple refused (see above). What is free stays free,
+  and your data stays on your phone.
 - **Your legal rights are not affected.** If the app does not work as
   described or as you may reasonably expect, you have the rights the law gives
   you, such as repair, a price reduction or your money back. Nothing in these
@@ -292,7 +300,7 @@ change section 13.
    restricted parties.
 8. **Contact.** Questions, complaints or claims about SunMoment go to us:
    Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands;
-   phone [phone number]; email support@sunmoment.earth.
+   phone +31611283251; email support@sunmoment.earth.
 9. **Third-party terms.** When you use SunMoment, you must also comply with
    the terms of third parties that apply to you, such as your agreement with
    your mobile network or internet provider.
@@ -301,8 +309,18 @@ change section 13.
     Apple has the right (and is deemed to have accepted the right) to enforce
     them against you as a third-party beneficiary.
 
+## 16. Point of contact and notices (Digital Services Act)
+
+For authorities and for users, our point of contact is the email address
+under "Contact". You can write to us in Dutch or English. If you think
+illegal content is stored through SunMoment, report it to that address: say
+why it is illegal, where it is (as precisely as you can), your name and
+email address, and that your report is true. Please note: what housemates
+share is end-to-end encrypted; we cannot read it. We answer every report,
+and a person does it.
+
 ## Contact
 
 Gala Apps, Schalk Burgerstraat 63, 1092 KN Amsterdam, the Netherlands.
 Email: support@sunmoment.earth.
-Phone: [phone number].
+Phone: +31611283251.
