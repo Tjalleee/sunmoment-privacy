@@ -6,7 +6,7 @@ lang: en
 
 # SunMoment Terms of Use
 
-*Version 1.14, 23 December 2026 (first version: 4 November 2026)*
+*Version 1.15, 24 December 2026 (first version: 4 November 2026)*
 
 These terms apply when you use the SunMoment app. They are short, because the
 app is simple. If anything here conflicts with the law that protects you as a
@@ -32,9 +32,8 @@ uses a weather forecast and the details you enter about your panels to
 estimate when your roof produces the most power. Without solar panels, it
 uses the cheap hours of your electricity contract: hours you enter yourself,
 hours the app knows for some countries, or the hourly prices of the power
-exchange (in Germany, Luxembourg and Denmark, in some towns in Sweden
-and Norway, in the Australian states of the NEM and in Japan). It also gives tips, each with its
-source.
+exchange (in the Australian states of the NEM and in Japan). It also gives
+tips, each with its source.
 
 Everything the app shows is an **estimate**. Weather forecasts can be wrong,
 and your roof, your appliances and your energy contract can differ from what
@@ -175,11 +174,9 @@ unsafe.
   line with the law.
 - The app depends on free data: weather data from the German weather
   service DWD (directly and via the independent service Bright Sky), and for
-  some places also from DMI, ECMWF and NOAA; the hourly prices that Energinet
-  publishes (for Germany, Luxembourg, Denmark and some towns in Sweden and
-  Norway); Energinet's Danish grid tariffs; and the hourly prices of AEMO
-  (Australia) and JEPX (Japan). If a source stops, or we may no longer use
-  it, we will try to replace it.
+  some places also from DMI, ECMWF and NOAA; Energinet's Danish grid
+  tariffs; and the hourly prices of AEMO (Australia) and JEPX (Japan). If a
+  source stops, or we may no longer use it, we will try to replace it.
 
 ## 8. Your use of the app
 

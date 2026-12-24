@@ -215,7 +215,7 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 ## Der er strømafbrydelse
 
 - Solceller, der er koblet til nettet, er så slukket, også i solskin. Efter de nederlandske regler slår inverteren sig selv fra, så der ikke går strøm ud på nettet, mens montører arbejder på det (nederlandsk motor- og forbrugerklub [ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), på nederlandsk, november 2026).
-- Panelerne og kablerne til inverteren er stadig under spænding, så længe der falder lys på dem. Rør dem ikke ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen), på hollandsk).
+- Panelerne og kablerne til inverteren er stadig under spænding, så længe der falder lys på dem. Rør dem ikke ([NIPV](https://nipv.nl/wp-content/uploads/2025/06/20250501-VRU-NIPV-Kennisdocument-zonnepanelen.pdf), på hollandsk).
 - Med et hjemmebatteri med nødstrøm kan det være anderledes. Se i batteriets vejledning.
 - Ventede en maskine på sin timer? Efter en strømafbrydelse kan indstillingen være væk. Tjek den.
 - SunMoment opdager ikke en strømafbrydelse. Planen i appen forbliver, som den var.

@@ -6,7 +6,7 @@ lang: nl
 
 # Gebruiksvoorwaarden SunMoment
 
-*Versie 1.14, 23 december 2026 (eerste versie: 4 november 2026)*
+*Versie 1.15, 24 december 2026 (eerste versie: 4 november 2026)*
 
 *Dit is een vertaling. De Engelse tekst is bindend (zie punt 14).*
 
@@ -34,8 +34,8 @@ gebruikt de app een weersverwachting en wat je invult over je panelen om te
 schatten wanneer je dak de meeste stroom levert. Zonder zonnepanelen gebruikt
 de app de goedkope uren van je stroomcontract: uren die je zelf invult, uren
 die de app voor sommige landen kent, of de uurprijzen van de stroombeurs
-(in Duitsland, Luxemburg en Denemarken, in een aantal plaatsen in Zweden
-en Noorwegen, in de Australische staten van de NEM en in Japan). De app geeft ook tips, elk met een bron.
+(in de Australische staten van de NEM en in Japan). De app geeft ook tips,
+elk met een bron.
 
 Alles wat de app laat zien, is een **schatting**. Een weersverwachting kan
 fout zijn, en je dak, je apparaten en je energiecontract kunnen anders zijn
@@ -179,11 +179,10 @@ advies van de app nooit op een onveilige manier.
   koopovereenkomst beëindigen en betalen we je terug volgens de wet.
 - De app hangt af van gratis data: weerdata van de Duitse weerdienst DWD
   (rechtstreeks en via de zelfstandige dienst Bright Sky), en voor een deel
-  van de plaatsen ook van DMI, ECMWF en NOAA; de uurprijzen die Energinet
-  publiceert (voor Duitsland, Luxemburg, Denemarken en een aantal plaatsen in
-  Zweden en Noorwegen); de Deense nettarieven van Energinet; en de uurprijzen
-  van AEMO (Australië) en JEPX (Japan). Stopt een bron, of mogen we haar niet
-  meer gebruiken, dan proberen we een vervanging te vinden.
+  van de plaatsen ook van DMI, ECMWF en NOAA; de Deense nettarieven van
+  Energinet; en de uurprijzen van AEMO (Australië) en JEPX (Japan). Stopt een
+  bron, of mogen we haar niet meer gebruiken, dan proberen we een vervanging
+  te vinden.
 
 ## 8. Hoe je de app gebruikt
 

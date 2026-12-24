@@ -213,7 +213,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 ## Es gibt einen Stromausfall
 
 - Module, die am Netz hängen, sind dann aus, auch bei Sonne. Der Wechselrichter schaltet sich aus Sicherheitsgründen ab und gibt keinen Strom mehr ab ([EnBW](https://www.enbw.com/blog/energiewende/solarenergie/pv-anlage-bei-stromausfall-nutzen-aber-bitte-nur-mit-speicher/), November 2026).
-- Die Module und die Kabel zum Wechselrichter stehen trotzdem unter Spannung, solange Licht darauf fällt. Fass sie nicht an ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen), auf Niederländisch).
+- Die Module und die Kabel zum Wechselrichter stehen trotzdem unter Spannung, solange Licht darauf fällt. Fass sie nicht an ([NIPV](https://nipv.nl/wp-content/uploads/2025/06/20250501-VRU-NIPV-Kennisdocument-zonnepanelen.pdf), auf Niederländisch).
 - Mit einem Speicher mit Not- oder Ersatzstrom kann das anders sein. Schau in die Anleitung deines Speichers.
 - Hat eine Maschine auf ihren Timer gewartet? Nach einem Stromausfall kann die Einstellung weg sein. Schau kurz nach.
 - SunMoment merkt einen Stromausfall nicht. Der Plan in der App bleibt, wie er war.

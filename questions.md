@@ -215,7 +215,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 ## There is a power cut
 
 - Panels connected to the grid are then off, even in the sun. Under Dutch rules, the inverter switches itself off, so no power goes onto the grid while engineers work on it (Dutch motoring and consumer club [ANWB](https://www.anwb.nl/energie/zonnepanelen/waarom-zonnepanelen-uit-gaan-bij-een-stroomstoring-en-hoe-je-dat-voorkomt), November 2026).
-- The panels and the cables to the inverter stay live as long as light falls on them. Do not touch them ([NIPV](https://nipv.nl/documenten/kennisdocument-zonnepanelen), in Dutch).
+- The panels and the cables to the inverter stay live as long as light falls on them. Do not touch them ([NIPV](https://nipv.nl/wp-content/uploads/2025/06/20250501-VRU-NIPV-Kennisdocument-zonnepanelen.pdf), in Dutch).
 - With a home battery that has backup power, this can be different. Look in your battery's manual.
 - Was a machine waiting on its timer? After a power cut the setting may be gone. Check it.
 - SunMoment does not notice a power cut. The plan in the app stays as it was.
