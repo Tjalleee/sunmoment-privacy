@@ -18,7 +18,7 @@ Kurze Antworten auf die häufigsten Fragen. Deine Frage ist nicht dabei? In der 
 - iPhone: Schalte unter Einstellungen → Allgemein → Hintergrundaktualisierung SunMoment ein. Ist der Stromsparmodus an? Dann aktualisiert das iPhone Apps seltener. Wisch SunMoment nicht aus der Übersicht der offenen Apps weg. Sonst aktualisiert das iPhone die App nicht mehr, bis du sie wieder öffnest.
 - Hält dein Handy Apps zurück? Ein pausiertes Arbeitsprofil (Android), der Fokusmodus (Android, iPhone) und die Bildschirmzeit (iPhone) können Benachrichtigungen zurückhalten. Prüfe dort, ob SunMoment weiterarbeiten darf. Auf dem iPhone kann auch die Mitteilungszusammenfassung eine Benachrichtigung später zeigen.
 - Dein Handy spart Strom und kann eine Benachrichtigung etwas später zeigen. Schau in die App: Dort stehen immer der aktuelle Zeitpunkt und die Timer-Einstellung. Kommen Benachrichtigungen oft zu spät? Dann schau oben beim Akku.
-- Sind fünf Hinweise ohne Tippen vergangen, und du hast die App nicht geöffnet? Dann wird die App von selbst still, damit sie nicht weiter stört. Der letzte Hinweis sagt das. Öffne die App einmal, dann kommen sie wieder.
+- Sind fünf Hinweise ohne Tippen vergangen, und du hast die App nicht geöffnet? Dann wird die App von selbst still, damit sie nicht weiter stört. Der letzte Hinweis sagt das. Danach kommt höchstens noch ein Hinweis, wenn die Sonne im Frühling wieder da ist. Öffne die App einmal, dann kommen sie wieder.
 - Die App zeigt für jeden Tag, warum ein Hinweis kam oder nicht: Einstellungen → Hilfe und Infos → Feedback und Hilfe → Hinweis kommt nicht. Unter Einstellungen → Benachrichtigungen und Zuhause → „Hinweis kommt nicht?“ findest du auch die Schritte für dein Handy und die Schaltfläche „Testhinweis senden“.
 - Dein Testzeitraum ist vorbei und du hast nicht gekauft? Dann hören die Hinweise und das Widget auf. Kannst du es nicht bezahlen? Tippe unter dem Kaufknopf auf „Kannst du es dir gerade nicht leisten? Nutze SunMoment kostenlos.“ Dann bekommst du alles, auf diesem Handy.
 
@@ -185,7 +185,15 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 - Manche Wechselrichter schlafen nachts und antworten dann nicht. Versuch es tagsüber noch einmal.
 - Hast du das Gerät ausgetauscht, und die App sagt, dass das Zertifikat anders ist? Trenne es in der App und verbinde es neu. Läuft deine Marke über das Internet? Dann kann auch der Server des Herstellers eine Zeit lang überlastet oder gestört sein. Versuch es später noch einmal.
 - Deine Marke fehlt? Nutzt du evcc oder Home Assistant, verbinde lieber das: Sie lesen viele andere Marken.
-- Verbinden bleibt kostenlos, auch nach dem Testzeitraum. Es ist neu: Noch nicht jede Marke wurde mit einem echten Gerät ausprobiert. Klappt es nicht? Sag uns Bescheid über Einstellungen → Hilfe und Infos → Feedback und Hilfe.
+- Verbinden bleibt kostenlos, auch nach dem Testzeitraum. Es ist neu und noch wenig getestet. Klappt es nicht? Sag uns Bescheid über Einstellungen → Hilfe und Infos → Feedback und Hilfe.
+
+## Kann die App von meinem Wechselrichter lernen?
+
+- Einstellungen → Ort und Solaranlage → „Zähler oder Wechselrichter verbinden“ → „Vom Wechselrichter lernen“. Schalte das ein. Du siehst es nur, wenn dein verbundenes Gerät getrennt mitzählt, wie viel Strom deine Module insgesamt erzeugt haben.
+- Öffne die App nach Sonnenuntergang, zu Hause. Die App vergleicht den Stand mit dem vom Abend davor. Lässt du einen Abend aus? Dann zählt dieser Tag nicht.
+- Nach 5 gemessenen Tagen passt sich die Vorhersage an. Was du selbst einträgst, hat immer Vorrang.
+- Konnten deine Module an dem Tag vielleicht nicht alles liefern? Zum Beispiel wegen einer Einspeisegrenze oder eines negativen Strompreises. Dann lässt die App den Tag aus.
+- Schaltest du es wieder aus? Dann entfernt die App die gemessenen Tage.
 
 ## Wie verbinde ich die Handys in meinem Haushalt?
 
@@ -206,7 +214,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 
 ## Ich ziehe um, oder meine Module oder Geräte ändern sich
 
-- An einen anderen Ort? Wähle deinen neuen Ort unter Einstellungen → Ort und Solaranlage. Die App fragt dann „Auch ein anderes Dach?“. Wählst du „Ja, anderes Dach“, fängt die App für deine Module neu an. Wählst du „Nein, dieselben Module“, bleiben deine Module. Der Schatten und was die App über deinen alten Ort gelernt hat, werden gelöscht. Auch Grenzen, die du für deinen Anschluss eingetragen hast, werden gelöscht.
+- An einen anderen Ort? Wähle deinen neuen Ort unter Einstellungen → Ort und Solaranlage. Die App fragt dann „Auch ein anderes Dach?“. Wählst du „Ja, anderes Dach“, fängt die App für deine Module neu an. Wählst du „Nein, dieselben Module“, bleiben deine Module. Der Schatten und was die App über deinen alten Ort gelernt hat, werden gelöscht. Auch Grenzen, die du für deinen Anschluss eingetragen hast, werden gelöscht. Hast du Geräte verbunden? Dann fragt die App auch, ob sie mitkommen.
 - Ziehst du in ein anderes Land? Dann löscht die App deine Strompreise und die Antworten zu deinem Vertrag. Trage sie neu ein: Einstellungen → Strom und Preis.
 - Im selben Ort umgezogen? Tippe unter Einstellungen → Ort und Solaranlage auf „Im selben Ort umgezogen?“. Die App fragt dann auch „Auch ein anderes Dach?“. Wählst du „Ja, anderes Dach“, leert die App auch „Ertrag letztes Jahr“. Prüfe danach die Richtung und die Neigung deiner Module.
 - Module dazubekommen? Ändere die Anzahl. Der Ertrag vom letzten Jahr gehört dann zu deinen alten Modulen und zählt nicht mehr mit, bis du einen Ertrag für die Module von jetzt einträgst.
@@ -308,7 +316,7 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 - Mit einem Speicher mit Not- oder Ersatzstrom kann das anders sein. Schau in die Anleitung deines Speichers.
 - Hat eine Maschine auf ihren Timer gewartet? Nach einem Stromausfall kann die Einstellung weg sein. Schau kurz nach.
 - SunMoment merkt einen Stromausfall nicht. Der Plan in der App bleibt, wie er war.
-- Fällt der Strom oft zu festen Zeiten aus? Stell diese Stunden unter Einstellungen → Benachrichtigungen und Zuhause → „Nicht planen, während du schläfst“ oder „Auch eine Ruhezeit am Tag“ ein. Die App plant dann nichts in diesen Stunden.
+- Fällt der Strom oft zu festen Zeiten aus? Stell diese Stunden unter Einstellungen → Benachrichtigungen und Zuhause → „Feste Stunden ohne Strom“ ein. Die App plant dann nichts in diesen Stunden.
 
 ## Datenschutz
 

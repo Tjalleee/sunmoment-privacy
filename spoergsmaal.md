@@ -18,7 +18,7 @@ Korte svar på de spørgsmål, vi får oftest. Står dit spørgsmål ikke her? I
 - iPhone: slå SunMoment til under Indstillinger → Generelt → Opdater apps i baggrunden. Er Strømsparetilstand slået til? Så opdaterer iPhone apps sjældnere. Swip ikke SunMoment væk fra oversigten over åbne apps. Så opdaterer iPhonen den ikke, før du åbner appen igen.
 - Holder din telefon apps tilbage? En arbejdsprofil på pause (Android), fokustilstand (Android, iPhone) og Skærmtid (iPhone) kan holde beskeder tilbage. Tjek dér, at SunMoment må blive ved med at arbejde. På iPhone kan notifikationsoversigten også give en besked senere.
 - Din telefon sparer strøm og kan give en besked lidt senere. Se i appen: der står altid det aktuelle tidspunkt og timerindstillingen. Kommer beskeder tit for sent? Så se under batteri, ovenfor.
-- Er der gået fem beskeder uden et tryk, og uden at du har åbnet appen? Så bliver appen selv stille, så den ikke bliver ved med at forstyrre dig. Den sidste besked siger det. Åbn appen én gang, så kommer de igen.
+- Er der gået fem beskeder uden et tryk, og uden at du har åbnet appen? Så bliver appen selv stille, så den ikke bliver ved med at forstyrre dig. Den sidste besked siger det. Derefter får du højst én mere, når solen er tilbage til foråret. Åbn appen én gang, så kommer de igen.
 - Appen viser for hver dag, hvorfor en besked kom eller ikke kom: Indstillinger → Hjælp og info → Feedback og hjælp → Kommer beskeden ikke? Under Indstillinger → Beskeder og hjemme → »Kommer beskeden ikke?« finder du også trinene for din telefon og knappen »Send en prøvebesked«.
 - Er din prøveperiode slut, og har du ikke købt? Så stopper beskederne og widgetten. Kan du ikke betale? Tryk under købsknappen på »Kan du ikke betale lige nu? Brug SunMoment gratis.« Så får du det hele, på denne telefon.
 
@@ -185,7 +185,15 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 - Nogle invertere sover om natten og svarer ikke. Prøv igen i løbet af dagen.
 - Har du skiftet enheden, og siger appen, at certifikatet er et andet? Fjern forbindelsen i appen, og forbind den igen. Går dit mærke via internettet? Så kan producentens server også være optaget eller ude af drift et stykke tid. Prøv igen senere.
 - Er dit mærke der ikke? Bruger du evcc eller Home Assistant, så forbind hellere det: de læser mange andre mærker.
-- Det er stadig gratis at forbinde, også efter prøveperioden. Det er nyt: ikke alle mærker er prøvet med en rigtig enhed endnu. Virker det ikke? Sig det til os via Indstillinger → Hjælp og info → Feedback og hjælp.
+- Det er stadig gratis at forbinde, også efter prøveperioden. Det er nyt og endnu kun lidt testet. Virker det ikke? Sig det til os via Indstillinger → Hjælp og info → Feedback og hjælp.
+
+## Kan appen lære af min inverter?
+
+- Indstillinger → Sted og solceller → »Forbind din måler eller inverter« → »Lær af din inverter«. Slå det til. Du ser det kun, hvis din forbundne enhed tæller for sig, hvor meget strøm dine paneler i alt har lavet.
+- Åbn appen efter solnedgang, hjemme. Appen sammenligner tallet med aftenen før. Springer du en aften over? Så tæller den dag ikke med.
+- Efter 5 målte dage retter prognosen sig ind. Det, du selv skriver ind, går altid forud.
+- Kunne dine paneler måske ikke levere alt den dag? For eksempel på grund af en grænse for salg til nettet eller en negativ elpris. Så springer appen dagen over.
+- Slår du det fra igen? Så fjerner appen de målte dage.
 
 ## Hvordan forbinder jeg telefonerne i mit hjem?
 
@@ -206,7 +214,7 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 
 ## Jeg flytter, eller mine paneler eller apparater ændrer sig
 
-- Flytter du til et andet sted? Vælg dit nye sted under Indstillinger → Sted og solceller. Appen spørger så »Også et andet tag?«. Vælger du »Ja, andet tag«, starter appen forfra for dine paneler. Vælger du »Nej, samme paneler«, bliver dine paneler. Skyggen og det, appen har lært om dit gamle sted, bliver slettet. Grænser, du har indtastet for din tilslutning, bliver også slettet.
+- Flytter du til et andet sted? Vælg dit nye sted under Indstillinger → Sted og solceller. Appen spørger så »Også et andet tag?«. Vælger du »Ja, andet tag«, starter appen forfra for dine paneler. Vælger du »Nej, samme paneler«, bliver dine paneler. Skyggen og det, appen har lært om dit gamle sted, bliver slettet. Grænser, du har indtastet for din tilslutning, bliver også slettet. Har du forbundet enheder? Så spørger appen også, om de kommer med.
 - Flytter du til et andet land? Så sletter appen dine strømpriser og svarene om din aftale. Indtast dem igen: Indstillinger → Strøm og pris.
 - Flyttet inden for samme by? Tryk under Indstillinger → Sted og solceller på »Flyttet inden for denne by?«. Appen spørger så også »Også et andet tag?«. Vælger du »Ja, andet tag«, sletter appen også »Sidste års produktion«. Tjek derefter retningen og hældningen på dine paneler.
 - Flere paneler? Ret antallet. Sidste års produktion hører så til dine gamle paneler og tæller ikke længere, indtil du indtaster en produktion for de paneler, du har nu.
@@ -310,7 +318,7 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 - Med et hjemmebatteri med nødstrøm kan det være anderledes. Se i batteriets vejledning.
 - Ventede en maskine på sin timer? Efter en strømafbrydelse kan indstillingen være væk. Tjek den.
 - SunMoment opdager ikke en strømafbrydelse. Planen i appen forbliver, som den var.
-- Går strømmen ofte på faste tidspunkter? Indstil de timer under Indstillinger → Beskeder og hjemme → »Planlæg ikke, mens du sover« eller »Også en hviletid om dagen«. Så planlægger appen intet i de timer.
+- Går strømmen ofte på faste tidspunkter? Indstil de timer under Indstillinger → Beskeder og hjemme → »Faste timer uden strøm«. Så planlægger appen intet i de timer.
 
 ## Privatliv
 

@@ -18,7 +18,7 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 - iPhone: zet bij Instellingen → Algemeen → Ververs op achtergrond de schakelaar voor SunMoment aan. Staat de energiebesparingsmodus aan? Dan ververst de iPhone apps minder. Veeg SunMoment niet weg uit het overzicht van open apps. Dan ververst de iPhone niet meer tot je de app weer opent.
 - Houdt je telefoon apps tegen? Een werkprofiel dat op pauze staat (Android), de focusmodus (Android, iPhone) en Schermtijd (iPhone) kunnen meldingen tegenhouden. Kijk daar of SunMoment mag doorwerken. Op iPhone kan ook het meldingsoverzicht een melding later geven.
 - Je telefoon spaart stroom en kan een melding wat later geven. Kijk in de app: daar staat altijd het actuele moment en de timerstand. Komen meldingen vaak te laat? Kijk dan bij de batterij, hierboven.
-- Heb je vijf meldingen niet aangetikt en de app niet geopend? Dan wordt de app vanzelf stil, zodat hij niet blijft storen. De laatste melding zegt dat. Open de app één keer, dan komen de meldingen weer.
+- Heb je vijf meldingen niet aangetikt en de app niet geopend? Dan wordt de app vanzelf stil, zodat hij niet blijft storen. De laatste melding zegt dat. Daarna krijg je hooguit nog één melding, als de zon in het voorjaar terug is. Open de app één keer, dan komen de meldingen weer.
 - In de app staat per dag waarom er wel of geen melding kwam: Instellingen → Hulp en info → Vragen en hulp → Melding komt niet. Bij Instellingen → Meldingen en thuis → "Melding komt niet?" staan ook de stappen voor jouw telefoon en de knop "Stuur een proefmelding".
 - Is je proef voorbij en heb je niet gekocht? Dan stoppen de meldingen en de widget. Kun je het niet betalen? Tik onder de koopknop op "Kun je het nu niet betalen? Gebruik SunMoment gratis." Dan krijg je alles, op deze telefoon.
 
@@ -185,7 +185,15 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 - Sommige omvormers slapen 's nachts en geven dan geen antwoord. Probeer het overdag.
 - Heb je het apparaat vervangen, en zegt de app dat het certificaat anders is? Ontkoppel het in de app en koppel het opnieuw. Gaat jouw merk via internet? Dan kan ook de server van het merk even druk zijn of een storing hebben. Probeer het later nog eens.
 - Staat je merk er niet bij? Gebruik je evcc of Home Assistant, koppel die dan: ze lezen veel andere merken.
-- Koppelen blijft gratis, ook na de proef. Het is nieuw: nog niet elk merk is met een echt apparaat geprobeerd. Werkt het niet? Laat het ons weten via Instellingen → Hulp en info → Vragen en hulp.
+- Koppelen blijft gratis, ook na de proef. Het is nieuw en nog weinig getest. Werkt het niet? Laat het ons weten via Instellingen → Hulp en info → Vragen en hulp.
+
+## Kan de app leren van mijn omvormer?
+
+- Instellingen → Plaats en panelen → "Koppel je meter of omvormer" → "Leren van je omvormer". Zet dit aan. Je ziet het alleen als je gekoppelde apparaat apart bijhoudt hoeveel stroom je panelen in totaal maakten.
+- Open de app na zonsondergang, thuis. De app vergelijkt de stand met die van de avond ervoor. Sla je een avond over? Dan telt die dag niet mee.
+- Na 5 gemeten dagen past de voorspelling zich aan. Wat je zelf invult, gaat altijd voor.
+- Konden je panelen die dag misschien niet alles leveren? Bijvoorbeeld door een grens op teruglevering of een negatieve stroomprijs. Dan slaat de app die dag over.
+- Zet je het weer uit? Dan haalt de app de gemeten dagen weg.
 
 ## Hoe koppel ik de telefoons in huis?
 
@@ -206,7 +214,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 
 ## Ik verhuis, of mijn panelen of apparaten veranderen
 
-- Naar een andere plaats? Kies je nieuwe plaats bij Instellingen → Plaats en panelen. De app vraagt dan "Ook een ander dak?". Kies je "Ja, ander dak", dan begint de app voor je panelen opnieuw. Kies je "Nee, zelfde panelen", dan blijven je panelen. De schaduw en wat de app over je oude plek leerde, gaan wel weg. Ook grenzen die je voor je aansluiting invulde, gaan weg.
+- Naar een andere plaats? Kies je nieuwe plaats bij Instellingen → Plaats en panelen. De app vraagt dan "Ook een ander dak?". Kies je "Ja, ander dak", dan begint de app voor je panelen opnieuw. Kies je "Nee, zelfde panelen", dan blijven je panelen. De schaduw en wat de app over je oude plek leerde, gaan wel weg. Ook grenzen die je voor je aansluiting invulde, gaan weg. Heb je apparaten gekoppeld? Dan vraagt de app ook of ze meegaan.
 - Verhuis je naar een ander land? Dan wist de app je stroomprijzen en de antwoorden over je contract. Vul ze opnieuw in: Instellingen → Stroom en prijs.
 - Verhuisd binnen dezelfde plaats? Tik bij Instellingen → Plaats en panelen op "Verhuisd binnen deze plaats?". De app vraagt dan ook "Ook een ander dak?". Kies je "Ja, ander dak", dan maakt de app ook "Opbrengst vorig jaar" leeg. Kijk daarna de richting en de schuine stand van je panelen na.
 - Panelen erbij gekregen? Pas het aantal aan. De opbrengst van vorig jaar hoort dan bij je oude panelen en telt niet meer mee, tot je een opbrengst voor de panelen van nu invult.
@@ -310,7 +318,7 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 - Met een thuisbatterij met noodstroom kan dat anders zijn. Kijk in de handleiding van je batterij.
 - Wachtte een machine op zijn timer? Na een storing kan de instelling weg zijn. Kijk het even na.
 - SunMoment merkt een storing niet. Het plan in de app blijft staan.
-- Valt de stroom vaak op vaste uren uit? Zet die uren bij Instellingen → Meldingen en thuis → "Niet plannen als je slaapt" of "Ook een rustblok overdag". De app plant er dan niets in.
+- Valt de stroom vaak op vaste uren uit? Zet die uren bij Instellingen → Meldingen en thuis → "Vaste uren zonder stroom". De app plant er dan niets in.
 
 ## Privacy
 

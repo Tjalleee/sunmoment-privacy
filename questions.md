@@ -18,7 +18,7 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 - iPhone: in Settings → General → Background App Refresh, switch SunMoment on. Is Low Power Mode on? Then the iPhone refreshes apps less. Do not swipe SunMoment away from the list of open apps. Then the iPhone stops refreshing it until you open the app again.
 - Does your phone hold apps back? A paused work profile (Android), Focus mode (Android, iPhone) and Screen Time (iPhone) can hold notifications back. Check there that SunMoment may keep working. On iPhone, the Notification Summary can also give a notification later.
 - Your phone saves power and can give a notification a bit later. Look in the app: it always shows the current moment and the timer setting. Do notifications often come too late? Then look at the battery, above.
-- Did five notifications go by without a tap, and without you opening the app? Then the app goes quiet by itself, so it does not keep disturbing you. The last notification says so. Open the app once and they come back.
+- Did five notifications go by without a tap, and without you opening the app? Then the app goes quiet by itself, so it does not keep disturbing you. The last notification says so. After that you get at most one more notification, when the sun is back in spring. Open the app once and they come back.
 - The app shows per day why a notification did or did not come: Settings → Help and info → Feedback & help → Notification not arriving. Under Settings → Notifications and home → "Notification not arriving?" you also find the steps for your phone and the button "Send a test notification".
 - Is your trial over and did you not buy? Then the notifications and the widget stop. Can't pay for it? Under the buy button, tap "Can't pay for it right now? Use SunMoment for free." Then you get everything, on this phone.
 
@@ -185,7 +185,15 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - Some inverters sleep at night and do not answer then. Try again during the day.
 - Did you replace the device, and does the app say the certificate is different? Unlink it in the app and link it again. Does your brand work via the internet? Then the maker's server can also be busy or out of order for a while. Try again later.
 - Brand not listed? If you use evcc or Home Assistant, link that instead: they read many other brands.
-- Linking stays free, also after the trial. It is new: not every brand has been tried with a real device yet. Not working? Let us know through Settings → Help and info → Feedback & help.
+- Linking stays free, also after the trial. It is new and little tested yet. Not working? Let us know through Settings → Help and info → Feedback & help.
+
+## Can the app learn from my inverter?
+
+- Settings → Place and panels → "Link your meter or inverter" → "Learn from your inverter". Turn this on. You only see it if your linked device keeps a separate total of what your panels made.
+- Open the app after sunset, at home. The app compares the total with the evening before. Skip an evening? Then that day does not count.
+- After 5 measured days the forecast adjusts. What you enter yourself always comes first.
+- Were your panels perhaps held back that day? For example by an export limit or a negative electricity price. Then the app skips that day.
+- Turn it off again? Then the app removes the measured days.
 
 ## How do I link the phones in my home?
 
@@ -206,7 +214,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 
 ## I'm moving, or my panels or appliances change
 
-- Moving to another place? Choose your new place under Settings → Place and panels. The app then asks "A different roof too?". Choose "Yes, different roof", and the app starts over for your panels. Choose "No, same panels", and your panels stay. The shade and what the app learned about your old place are cleared. Limits you filled in for your connection go too.
+- Moving to another place? Choose your new place under Settings → Place and panels. The app then asks "A different roof too?". Choose "Yes, different roof", and the app starts over for your panels. Choose "No, same panels", and your panels stay. The shade and what the app learned about your old place are cleared. Limits you filled in for your connection go too. Linked any devices? Then the app also asks whether they are coming along.
 - Moving to another country? Then the app clears your electricity prices and the answers about your contract. Enter them again: Settings → Power and price.
 - Moved within the same place? Under Settings → Place and panels, tap "Moved within this place?". The app then asks "A different roof too?" as well. Choose "Yes, different roof", and the app also clears "How much your panels made last year". Then check the direction and the tilt of your panels.
 - More panels? Change the number. Last year's yield then belongs to your old panels and no longer counts, until you enter a yield for the panels you have now.
@@ -310,7 +318,7 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - With a home battery that has backup power, this can be different. Look in your battery's manual.
 - Was a machine waiting on its timer? After a power cut the setting may be gone. Check it.
 - SunMoment does not notice a power cut. The plan in the app stays as it was.
-- Does the power often go off at fixed hours? Set those hours under Settings → Notifications and home → "Don't plan while you sleep" or "Also a rest time in the day". The app then plans nothing in them.
+- Does the power often go off at fixed hours? Set those hours under Settings → Notifications and home → "Fixed hours without power". The app then plans nothing in them.
 
 ## Privacy
 

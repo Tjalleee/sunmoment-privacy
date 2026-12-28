@@ -18,7 +18,7 @@ Des réponses courtes aux questions les plus fréquentes. Votre question n’y e
 - iPhone : dans Réglages → Général → Actualisation en arrière-plan, activez SunMoment. Le mode Économie d’énergie est activé ? L’iPhone actualise alors moins les apps. Ne balayez pas SunMoment hors de la liste des apps ouvertes. Sinon l’iPhone ne l’actualise plus jusqu’à ce que vous rouvriez l’app.
 - Votre téléphone retient-il des applications ? Un profil professionnel en pause (Android), le mode Concentration (Android, iPhone) et Temps d’écran (iPhone) peuvent retenir les notifications. Vérifiez-y que SunMoment peut continuer à fonctionner. Sur iPhone, le résumé programmé peut aussi donner une notification plus tard.
 - Votre téléphone économise l’énergie et peut donner une notification un peu plus tard. Regardez dans l’app : elle montre toujours le moment actuel et le réglage du départ différé. Les notifications arrivent souvent trop tard ? Regardez alors la batterie, plus haut.
-- Cinq notifications sont passées sans que vous les touchiez, et sans que vous ouvriez l’app ? L’app se met alors en sourdine d’elle-même, pour ne pas continuer à vous déranger. La dernière notification le dit. Ouvrez l’app une fois, et elles reviennent.
+- Cinq notifications sont passées sans que vous les touchiez, et sans que vous ouvriez l’app ? L’app se met alors en sourdine d’elle-même, pour ne pas continuer à vous déranger. La dernière notification le dit. Ensuite, vous en recevrez au plus une, quand le soleil sera de retour au printemps. Ouvrez l’app une fois, et elles reviennent.
 - L’app montre jour par jour pourquoi une notification est arrivée ou non : Paramètres → Aide et infos → Avis et aide → La notification n’arrive pas. Sous Paramètres → Notifications et présence → « La notification n’arrive pas ? », vous trouvez aussi les étapes pour votre téléphone et le bouton « Envoyer une notification d’essai ».
 - Votre essai est terminé et vous n’avez pas acheté ? Les notifications et le widget s’arrêtent alors. Vous ne pouvez pas payer ? Sous le bouton d’achat, touchez « Vous ne pouvez pas payer maintenant ? Utilisez SunMoment gratuitement. » Vous avez alors tout, sur ce téléphone.
 
@@ -185,7 +185,15 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 - Certains onduleurs dorment la nuit et ne répondent pas. Réessayez dans la journée.
 - Vous avez remplacé l’appareil et l’app dit que le certificat est différent ? Supprimez la connexion dans l’app, puis connectez-le à nouveau. Votre marque passe par internet ? Le serveur du fabricant peut aussi être surchargé ou en panne un moment. Réessayez plus tard.
 - Votre marque n’y est pas ? Si vous utilisez evcc ou Home Assistant, connectez plutôt celui-ci : ils lisent beaucoup d’autres marques.
-- La connexion reste gratuite, même après l’essai. C’est nouveau : toutes les marques n’ont pas encore été essayées avec un vrai appareil. Cela ne marche pas ? Dites-le-nous via Paramètres → Aide et infos → Avis et aide.
+- La connexion reste gratuite, même après l’essai. C’est nouveau et encore peu testé. Cela ne marche pas ? Dites-le-nous via Paramètres → Aide et infos → Avis et aide.
+
+## L’app peut-elle apprendre de mon onduleur ?
+
+- Paramètres → Lieu et panneaux → « Connecter votre compteur ou onduleur » → « Apprendre de votre onduleur ». Activez ce réglage. Vous le voyez seulement si votre appareil connecté compte à part ce que vos panneaux ont produit au total.
+- Ouvrez l’app après le coucher du soleil, chez vous. L’app compare le compteur avec celui de la veille au soir. Vous sautez un soir ? Ce jour-là ne compte pas.
+- Après 5 jours mesurés, la prévision s’adapte. Vos propres saisies passent toujours en premier.
+- Vos panneaux n’ont peut-être pas pu tout fournir ce jour-là ? Par exemple à cause d’une limite d’injection ou d’un prix négatif de l’électricité. L’app saute alors ce jour.
+- Vous désactivez ce réglage ? L’app supprime alors les jours mesurés.
 
 ## Comment relier les téléphones de mon foyer ?
 
@@ -206,7 +214,7 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 
 ## Je déménage, ou mes panneaux ou mes appareils changent
 
-- Vous déménagez dans un autre lieu ? Choisissez votre nouveau lieu sous Paramètres → Lieu et panneaux. L’app demande alors « Un autre toit aussi ? ». Choisissez « Oui, autre toit », et l’app repart de zéro pour vos panneaux. Choisissez « Non, mêmes panneaux », et vos panneaux restent. L’ombre et ce que l’app a appris sur votre ancien lieu sont effacés. Les limites saisies pour votre raccordement sont effacées aussi.
+- Vous déménagez dans un autre lieu ? Choisissez votre nouveau lieu sous Paramètres → Lieu et panneaux. L’app demande alors « Un autre toit aussi ? ». Choisissez « Oui, autre toit », et l’app repart de zéro pour vos panneaux. Choisissez « Non, mêmes panneaux », et vos panneaux restent. L’ombre et ce que l’app a appris sur votre ancien lieu sont effacés. Les limites saisies pour votre raccordement sont effacées aussi. Vous avez connecté des appareils ? L’app demande aussi s’ils viennent avec vous.
 - Vous partez vivre dans un autre pays ? L’app efface alors vos prix de l’électricité et les réponses sur votre contrat. Saisissez-les à nouveau : Paramètres → Électricité et prix.
 - Déménagé dans la même ville ? Sous Paramètres → Lieu et panneaux, touchez « Déménagé dans la même ville ? ». L’app demande alors aussi « Un autre toit aussi ? ». Choisissez « Oui, autre toit », et l’app efface aussi « Production de l’an dernier ». Vérifiez ensuite l’orientation et l’inclinaison de vos panneaux.
 - Plus de panneaux ? Modifiez le nombre. La production de l’an dernier appartient alors à vos anciens panneaux et ne compte plus, jusqu’à ce que vous saisissiez une production pour les panneaux que vous avez maintenant.
@@ -310,7 +318,7 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 - Avec une batterie domestique qui a une alimentation de secours, cela peut être différent. Consultez le mode d’emploi de votre batterie.
 - Une machine attendait son départ différé ? Après une coupure de courant, le réglage peut avoir disparu. Vérifiez-le.
 - SunMoment ne détecte pas les coupures de courant. Le plan dans l’app reste tel qu’il était.
-- Le courant est souvent coupé à heures fixes ? Indiquez ces heures sous Paramètres → Notifications et présence → « Pas de planification pendant votre sommeil » ou « Aussi une pause dans la journée ». L’app n’y planifie alors rien.
+- Le courant est souvent coupé à heures fixes ? Indiquez ces heures sous Paramètres → Notifications et présence → « Heures fixes sans courant ». L’app n’y planifie alors rien.
 
 ## Confidentialité
 
