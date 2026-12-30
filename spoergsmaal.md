@@ -195,6 +195,15 @@ SunMoment fungerer ved siden af, uden login. Din inverter-app viser, hvad der sk
 - Kunne dine paneler måske ikke levere alt den dag? For eksempel på grund af en grænse for salg til nettet eller en negativ elpris. Så springer appen dagen over.
 - Slår du det fra igen? Så fjerner appen de målte dage.
 
+## Kan appen hente mine timepriser fra evcc eller en AMS reader?
+
+- Ja, hvis evcc eller din AMS reader kender dine elpriser. Forbind den først: Indstillinger → Sted og solceller → »Forbind din måler eller inverter«.
+- Gå så til Indstillinger → Strøm og pris → »Din egen elpris«. Slå »Planlæg med priserne fra evcc« til der. Det er slået fra, indtil du selv slår det til.
+- Appen læser kun priserne hjemme, på dit eget wifi, mens appen er åben. Den gemmer dem på din telefon. Åbn appen hjemme i løbet af eftermiddagen. Så er priserne for i morgen der som regel.
+- Appen bruger prisen, som den står der. Er afgifter og tillæg ikke med? Så er beløbene i appen også uden.
+- Er prisen der den samme hele dagen? Så er det for prisen lige meget, hvornår du tænder for noget.
+- Det er nyt. Virker det ikke? Sig det til os via Indstillinger → Hjælp og info → Feedback og hjælp.
+
 ## Hvordan forbinder jeg telefonerne i mit hjem?
 
 - Indstillinger → App → Husstand → »Vis min kode«. Send denne kode til den nye telefon, eller lad den scanne QR-koden. Den telefon viser så et tal; tryk på det samme tal her. Først da er den forbundet.

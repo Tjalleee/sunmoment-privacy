@@ -195,6 +195,15 @@ SunMoment fonctionne à côté, sans connexion à un compte. L’application de 
 - Vos panneaux n’ont peut-être pas pu tout fournir ce jour-là ? Par exemple à cause d’une limite d’injection ou d’un prix négatif de l’électricité. L’app saute alors ce jour.
 - Vous désactivez ce réglage ? L’app supprime alors les jours mesurés.
 
+## L’app peut-elle reprendre mes prix horaires d’evcc ou d’un AMS reader ?
+
+- Oui, si evcc ou votre AMS reader connaît vos prix de l’électricité. Connectez-le d’abord : Paramètres → Lieu et panneaux → « Connecter votre compteur ou onduleur ».
+- Allez ensuite dans Paramètres → Électricité et prix → « Votre propre prix de l’électricité ». Activez-y « Planifier avec les prix d’evcc ». Ce réglage est désactivé tant que vous ne l’activez pas vous-même.
+- L’app lit les prix seulement chez vous, sur votre propre wifi, quand l’app est ouverte. Elle les garde sur votre téléphone. Ouvrez l’app chez vous dans l’après-midi. Les prix du lendemain sont alors en général là.
+- L’app reprend le prix tel qu’il y figure. Les taxes et la marge n’y sont pas ? Alors elles manquent aussi dans les montants de l’app.
+- Le prix y est le même toute la journée ? Alors, pour le prix, peu importe quand vous allumez un appareil.
+- C’est nouveau. Cela ne marche pas ? Dites-le-nous via Paramètres → Aide et infos → Avis et aide.
+
 ## Comment relier les téléphones de mon foyer ?
 
 - Paramètres → Application → Foyer → « Afficher mon code ». Envoyez ce code au nouveau téléphone ou faites-lui scanner le code QR. Ce téléphone affiche alors un nombre ; touchez ici le même nombre. C’est seulement alors qu’il est relié.

@@ -195,6 +195,15 @@ SunMoment läuft daneben, ohne Anmeldung. Deine Wechselrichter-App zeigt, was wa
 - Konnten deine Module an dem Tag vielleicht nicht alles liefern? Zum Beispiel wegen einer Einspeisegrenze oder eines negativen Strompreises. Dann lässt die App den Tag aus.
 - Schaltest du es wieder aus? Dann entfernt die App die gemessenen Tage.
 
+## Kann die App meine Stundenpreise aus evcc oder einem AMS reader holen?
+
+- Ja, wenn evcc oder dein AMS reader deine Strompreise kennt. Verbinde das Gerät zuerst: Einstellungen → Ort und Solaranlage → „Zähler oder Wechselrichter verbinden“.
+- Gehe dann zu Einstellungen → Strom und Preis → „Dein eigener Strompreis“. Schalte dort „Mit den Preisen aus evcc planen“ ein. Es ist aus, bis du es selbst einschaltest.
+- Die App liest die Preise nur zu Hause, in deinem eigenen WLAN, wenn die App offen ist. Sie speichert sie auf deinem Handy. Öffne die App zu Hause im Laufe des Nachmittags. Dann sind die Preise für morgen meistens da.
+- Die App übernimmt den Preis so, wie er dort steht. Sind Steuern und Aufschlag nicht enthalten? Dann fehlen sie auch in den Beträgen in der App.
+- Ist der Preis dort den ganzen Tag gleich? Dann ist es für den Preis egal, wann du etwas einschaltest.
+- Das ist neu. Klappt es nicht? Sag uns Bescheid über Einstellungen → Hilfe und Infos → Feedback und Hilfe.
+
 ## Wie verbinde ich die Handys in meinem Haushalt?
 
 - Einstellungen → App → Haushalt → „Meinen Code zeigen“. Schick diesen Code an das neue Handy oder lass es den QR-Code scannen. Das Handy zeigt dann eine Zahl; tippe hier dieselbe Zahl an. Erst dann ist es verbunden.

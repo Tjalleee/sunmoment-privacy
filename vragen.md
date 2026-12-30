@@ -32,7 +32,7 @@ Korte antwoorden op de vragen die het meest komen. Staat je vraag er niet bij? I
 
 - Installeren en de proef zijn gratis. Daarna kun je de volledige versie één keer kopen. Er is geen abonnement, en je betaalt nooit vanzelf.
 - De prijs staat in de app bij Instellingen → SunMoment volledig, en in de winkel. Je ziet hem altijd vóór je koopt.
-- Op Android: niet tevreden? Binnen 14 dagen krijg je je geld terug. Stuur ons een bericht via Instellingen → Hulp en info → Vragen en hulp. Op iPhone en iPad: vraag je geld terug bij Apple (reportaproblem.apple.com). Apple beslist zelf.
+- Op Android: niet tevreden? Vraag het binnen 14 dagen na de aankoop en je krijgt je geld terug. Stuur ons een bericht via Instellingen → Hulp en info → Vragen en hulp. Op iPhone en iPad: vraag je geld terug bij Apple (reportaproblem.apple.com). Apple beslist zelf.
 - Je wettelijke rechten blijven gelden als de app een gebrek heeft of niet werkt zoals beloofd.
 - Op Android kun je het in de eerste 48 uur na de aankoop ook zelf aan Google Play vragen (play.google.com, bij je bestelgeschiedenis: "Een probleem melden"). Google beslist dan zelf. Na 48 uur verwijst Google naar ons: stuur ons dan een bericht, binnen de 14 dagen betalen wij terug.
 
@@ -194,6 +194,15 @@ SunMoment werkt ernaast, zonder inloggen. Je omvormer-app laat zien wat er was; 
 - Na 5 gemeten dagen past de voorspelling zich aan. Wat je zelf invult, gaat altijd voor.
 - Konden je panelen die dag misschien niet alles leveren? Bijvoorbeeld door een grens op teruglevering of een negatieve stroomprijs. Dan slaat de app die dag over.
 - Zet je het weer uit? Dan haalt de app de gemeten dagen weg.
+
+## Kan de app mijn uurprijzen uit evcc of een AMS reader halen?
+
+- Ja, als evcc of je AMS reader je stroomprijzen kent. Koppel hem eerst: Instellingen → Plaats en panelen → "Koppel je meter of omvormer".
+- Ga dan naar Instellingen → Stroom en prijs → "Je eigen stroomprijs". Zet daar "Plan met de prijzen uit evcc" aan. Het staat uit tot je het zelf aanzet.
+- De app leest de prijzen alleen thuis, op je eigen wifi, met de app open. Hij bewaart ze op je telefoon. Open de app thuis in de loop van de middag. Dan zijn de prijzen van morgen er meestal.
+- De app neemt de prijs over zoals hij daar staat. Zitten belasting en opslag er niet in? Dan zijn de bedragen in de app ook zonder.
+- Is de prijs daar de hele dag gelijk? Dan maakt het voor de prijs niet uit wanneer je iets aanzet.
+- Dit is nieuw. Werkt het niet? Laat het ons weten via Instellingen → Hulp en info → Vragen en hulp.
 
 ## Hoe koppel ik de telefoons in huis?
 

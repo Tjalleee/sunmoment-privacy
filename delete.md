@@ -6,7 +6,7 @@ lang: en
 
 # Delete your SunMoment data
 
-*Last updated: 11 December 2026*
+*Last updated: 29 December 2026*
 
 SunMoment has **no account**. Almost everything stays on your own phone, so
 in most cases you delete it yourself, at once. This page shows how, per kind
@@ -67,7 +67,9 @@ backup stops new copies but does not delete these files.
 
 The encrypted block with your runs, the appliances you marked "Already
 done" today, and your house's settings (your town, roof, home battery,
-appliances and timers, contract and prices, heat pump, grid company and car) is
+appliances and timers, contract and prices, heat pump, grid company, car and
+linked devices, without keys or passwords) and, unless you switched off
+"Share my measurements with housemates", what your linked devices measured is
 stored at Bunny.net (in the EU) on our behalf. Nobody but the linked phones
 can read it.
 
@@ -80,7 +82,8 @@ can read it.
   the block has no name and is encrypted, so without the app we cannot tell
   which block is yours. If you install the app again and link again, your
   phone gets a new block; the old block disappears after the 90 days.
-  Never send us your pairing code: it holds the key.
+  Never send us your pairing code: with it, someone could ask to join your
+  household, and an old code (SM1-…) holds the key itself.
 - If a household member took over your settings (with the button for that),
   they are now the settings on their phone. Only they can delete them, on
   their phone (see section 1).
@@ -89,16 +92,24 @@ can read it.
 
 You sent these yourself, by email or another messaging app. We keep them at
 most 12 months after your question is resolved. Ask us to delete them
-earlier (see section 4); we do so within one month.
+earlier (see section 5); we do so within one month.
 
-## 4. How to send a deletion request
+## 4. Newsletter (only if you signed up on our website)
+
+This is separate from the app. Unsubscribe with the link in every newsletter
+or with the "Unsubscribe" button in your email app. After that we no longer
+email you. How long we keep your address, and what we keep after you
+unsubscribe, is in the [privacy policy](en.md), under Newsletter. Want your
+data deleted sooner? Send us a deletion request (see section 5).
+
+## 5. How to send a deletion request
 
 Email **support@sunmoment.earth** with the subject "Delete my data". Tell us which
 data (for example "my feedback messages"). We reply within one month. We
 do not need your name, only enough to find your message. You delete your
 household block yourself in the app (see section 2).
 
-## 5. What is kept
+## 6. What is kept
 
 - **Purchases:** Google (Google Play) or Apple (App Store) handle the
   payment under their own privacy policies; ask them to delete what they

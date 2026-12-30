@@ -6,7 +6,7 @@ lang: nl
 
 # Gebruiksvoorwaarden SunMoment
 
-*Versie 1.15, 24 december 2026 (eerste versie: 4 november 2026)*
+*Versie 1.16, 29 december 2026 (eerste versie: 4 november 2026)*
 
 *Dit is een vertaling. De Engelse tekst is bindend (zie punt 14).*
 
@@ -106,7 +106,7 @@ is, bijvoorbeeld "klaar als je thuiskomt". **Jij beslist** of dat veilig is
 voor je apparaat en je huis. Volg de handleiding van het apparaat. De
 brandweer raadt af om drogers en andere apparaten zonder toezicht te laten
 draaien, en raadt een werkende rookmelder aan. De app plant de droger alleen
-als er iemand thuis is. Goedkope uren zijn vaak 's nachts: dan geldt
+als er iemand thuis is, tenzij je dat zelf anders instelt. Goedkope uren zijn vaak 's nachts: dan geldt
 hetzelfde, want als je slaapt merk je een probleem niet op tijd. Zet nooit
 een hogere laadstroom dan je laadpaal, je aansluiting en je auto aankunnen;
 twijfel je, vraag het een installateur. Gebruik het
@@ -235,7 +235,9 @@ contract dat je moet tekenen.
 De app, de teksten en het ontwerp zijn van Gala Apps of van wie ze aan ons in
 licentie gaf. Je mag de app gebruiken voor jezelf en je huishouden. De
 open-source-licenties en databronnen staan in de app onder Instellingen →
-Hulp en info → Privacy en bronnen.
+Hulp en info → Privacy en bronnen. We publiceren ook de broncode van de app,
+onder een eigen licentie (de Functional Source License). Daarin staat wat je
+met de broncode mag doen.
 
 ## 12. Wijzigingen van deze voorwaarden
 

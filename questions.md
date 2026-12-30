@@ -32,7 +32,7 @@ Short answers to the questions asked most. Is yours not here? In the app: Settin
 
 - Installing and the trial are free. After that you can buy the full version once. There is no subscription, and you never pay automatically.
 - The price is in the app under Settings → SunMoment full version, and in the store. You always see it before you buy.
-- On Android: not satisfied? Within 14 days you get your money back. Send us a message through Settings → Help and info → Feedback & help. On iPhone and iPad: ask Apple for your money back (reportaproblem.apple.com). The decision is Apple's.
+- On Android: not satisfied? Ask within 14 days of the purchase and you get your money back. Send us a message through Settings → Help and info → Feedback & help. On iPhone and iPad: ask Apple for your money back (reportaproblem.apple.com). The decision is Apple's.
 - Your legal rights still apply if the app is faulty or does not work as promised.
 - On Android you can also ask Google Play yourself in the first 48 hours after the purchase (play.google.com, in your order history: "Report a problem"). Google decides then. After 48 hours Google sends you to us: send us a message, and within the 14 days we pay you back.
 
@@ -194,6 +194,15 @@ SunMoment works alongside it, with no login. Your inverter app shows what happen
 - After 5 measured days the forecast adjusts. What you enter yourself always comes first.
 - Were your panels perhaps held back that day? For example by an export limit or a negative electricity price. Then the app skips that day.
 - Turn it off again? Then the app removes the measured days.
+
+## Can the app get my hourly prices from evcc or an AMS reader?
+
+- Yes, if evcc or your AMS reader knows your electricity prices. Link it first: Settings → Place and panels → "Link your meter or inverter".
+- Then go to Settings → Power and price → "Your own electricity price". Turn on "Plan with the prices from evcc". It is off until you turn it on yourself.
+- The app reads the prices only at home, on your own wifi, with the app open. It keeps them on your phone. Open the app at home in the course of the afternoon. Tomorrow's prices are usually there then.
+- The app takes the price as it stands there. Are taxes and markup not in it? Then the amounts in the app are without them too.
+- Is the price there the same all day? Then for the price it does not matter when you switch something on.
+- This is new. Not working? Let us know through Settings → Help and info → Feedback & help.
 
 ## How do I link the phones in my home?
 

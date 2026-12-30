@@ -6,7 +6,7 @@ lang: nl
 
 # Je SunMoment-gegevens verwijderen
 
-*Laatst bijgewerkt: 11 december 2026*
+*Laatst bijgewerkt: 29 december 2026*
 
 SunMoment heeft **geen account**. Bijna alles staat alleen op je eigen
 telefoon. Meestal verwijder je het dus zelf, meteen. Hieronder staat per
@@ -69,7 +69,9 @@ blijven staan.
 
 Het versleutelde blok met je beurten, de apparaten die je vandaag op "Al
 gedaan" zette, en de instellingen van je huis (je plaats, dak, thuisbatterij,
-apparaten en timers, contract en prijzen, warmtepomp, netbedrijf en auto)
+apparaten en timers, contract en prijzen, warmtepomp, netbedrijf, auto en
+gekoppelde apparaten, zonder sleutels of wachtwoorden) en, tenzij je "Mijn
+metingen delen met huisgenoten" uitzette, wat je gekoppelde apparaten maten
 staat in onze opdracht bij Bunny.net (in de EU). Alleen de gekoppelde
 telefoons kunnen het lezen.
 
@@ -82,7 +84,8 @@ telefoons kunnen het lezen.
   het heeft geen naam en is versleuteld, dus zonder de app kunnen wij niet zien welk blok
   van jou is. Ook als je de app opnieuw installeert en weer koppelt, krijgt
   je telefoon een nieuw blok; het oude blok verdwijnt na de 90 dagen.
-  Stuur ons nooit je koppelcode: daarin zit de sleutel.
+  Stuur ons nooit je koppelcode: daarmee kan iemand vragen om bij je
+  huishouden te komen, en in een oude code (SM1-…) zit de sleutel zelf.
 - Nam een huisgenoot je instellingen over (met de knop daarvoor), dan zijn
   het nu de instellingen op zijn telefoon. Alleen hij kan die wissen, op zijn
   telefoon (zie punt 1).
@@ -91,9 +94,17 @@ telefoons kunnen het lezen.
 
 Die stuurde je zelf, per mail of een andere berichten-app. We bewaren die
 hooguit 12 maanden nadat je vraag is afgehandeld. Vraag ons om het eerder
-te wissen (zie punt 4); dat doen we binnen een maand.
+te wissen (zie punt 5); dat doen we binnen een maand.
 
-## 4. Zo vraag je om verwijdering
+## 4. Nieuwsbrief (alleen als je je aanmeldde op onze website)
+
+Die staat los van de app. Meld je af met de link in elke nieuwsbrief of met
+de knop "Afmelden" in je mailapp. Daarna mailen we je niet meer. Hoe lang we
+je adres bewaren, en wat we na het afmelden nog bewaren, staat in de
+[privacyverklaring](nl.md), onder Nieuwsbrief. Wil je dat we je gegevens
+eerder wissen? Stuur ons dan een verzoek (zie punt 5).
+
+## 5. Zo vraag je om verwijdering
 
 Mail naar **support@sunmoment.earth** met als onderwerp "Verwijder mijn gegevens".
 Zeg welke gegevens (bijvoorbeeld "mijn feedbackberichten"). We
@@ -101,7 +112,7 @@ antwoorden binnen een maand. Je naam hebben we niet nodig, alleen genoeg om
 je bericht te vinden. Het blok van je huishouden wis je zelf in de app (zie
 punt 2).
 
-## 5. Wat bewaard blijft
+## 6. Wat bewaard blijft
 
 - **Aankopen:** Google (Google Play) of Apple (App Store) regelen de
   betaling, onder hun eigen privacyregels; vraag hen om te wissen wat zij

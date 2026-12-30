@@ -6,7 +6,7 @@ lang: en
 
 # SunMoment Terms of Use
 
-*Version 1.15, 24 December 2026 (first version: 4 November 2026)*
+*Version 1.16, 29 December 2026 (first version: 4 November 2026)*
 
 These terms apply when you use the SunMoment app. They are short, because the
 app is simple. If anything here conflicts with the law that protects you as a
@@ -104,7 +104,7 @@ example "done when you get home". **You decide** whether that is safe for
 your appliance and your home. Follow the appliance's instructions. Fire
 services advise against running dryers and other appliances unattended, and
 recommend a working smoke alarm. The app only plans the dryer for when someone
-is home. Cheap hours are often at night: the same applies then, because while
+is home, unless you changed that yourself in Settings. Cheap hours are often at night: the same applies then, because while
 you sleep you do not notice a problem in time. Never set a higher charging
 current than your charger, your home's connection and your car allow; if in
 doubt, ask an installer. Never use the app's advice in a way that is
@@ -155,9 +155,8 @@ unsafe.
   > - Date: …
   >
   > (\*) Delete as appropriate.
-- **After the refund the full version closes again**, except when we refund
-  you ourselves after Apple refused (see above). What is free stays free,
-  and your data stays on your phone.
+- **After the refund the full version closes again.** What is free stays
+  free, and your data stays on your phone.
 - **Your legal rights are not affected.** If the app does not work as
   described or as you may reasonably expect, you have the rights the law gives
   you, such as repair, a price reduction or your money back. Nothing in these
@@ -225,7 +224,9 @@ contract you have to sign.
 The app, its texts and its design belong to Gala Apps or to the people who
 licensed them to us. You may use the app for yourself and your household. The
 open-source licences and data sources are listed in the app under Settings →
-Help and info → Privacy & sources.
+Help and info → Privacy & sources. We also publish the source code of the
+app, under its own licence (the Functional Source License). That licence
+says what you may do with the source code.
 
 ## 12. Changes to these terms
 
