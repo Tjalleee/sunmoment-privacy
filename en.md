@@ -6,7 +6,7 @@ lang: en
 
 # Privacy Policy SunMoment (English)
 
-*Last updated: 29 December 2026*
+*Last updated: 1 January 2027*
 
 SunMoment is an app for households, with or without solar panels. It tells you when your appliances are best run: on your own solar power or in the cheap hours of your contract. Short answer: **the app uses almost no data, and we cannot read any of it unless you send it to us yourself.** If you link your household, a small script of ours keeps your shared log and your house's settings (such as your town and contract), encrypted. We cannot read them.
 
@@ -41,6 +41,8 @@ Also only on your phone, even if you link your household: your week schedule, a 
 On an iPhone or iPad the app asks only our own weather files at Bunny.net, in every country.
 
 **Electricity prices** (only if you switch on "I have a dynamic contract"; now in Australia, except Western Australia and the Northern Territory, in New Zealand and in Japan): at least once a day, the app fetches the price file for your price zone (NSW1, QLD1, VIC1, SA1, TAS1, NZNI, NZSI, JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8 or JP9) from Bunny.net. In Australia, in the NEM states (New South Wales with the ACT, Queensland, Victoria, South Australia and Tasmania; not Western Australia or the Northern Territory), it is the file of your NEM region (NSW1, QLD1, VIC1, SA1 or TAS1), with prices from AEMO. The app fetches that file again at most once an hour, because it is updated with AEMO's forecasts. In New Zealand it is the file of your island (NZNI or NZSI), with the Electricity Authority's forecast, for today only; the app fetches that file again at most once an hour, because it is updated. In Japan it is the file of your area (JP1 to JP9), with prices from JEPX. These sources get nothing from you: we fetch the prices there, not your phone. That file is the same for everyone in that zone. Bunny.net only sees your IP address and the time, just as with the weather. Your town is not sent; only the zone is in the file name. Your answer "dynamic contract" stays on your phone (unless you link your household). From 15:00 the app also tries to fetch tomorrow's file; it is usually there during the afternoon or evening. Legitimate interest: you switch this on yourself, and the app needs the file for it (Art. 6(1)(f)). We switch off Bunny.net's logging and keep nothing.
+
+**Hourly prices from Frank Energie** (only in the Netherlands, and only if you turn on "I am a Frank Energie customer"): your phone then gets the prices for today and tomorrow directly from Frank Energie (graphql.frankenergie.nl), at most six times a day, also in the background. Your phone only sends which day it is about. Frank Energie then sees your IP address, the time and the name of the app. The prices stay on your phone. If you turn it off, the app deletes them.
 
 **Grid tariff (Denmark)** (only if you choose your grid company in Settings): the app fetches the list of grid companies and then the tariff file of your grid company from Bunny.net, at most twice a day. The app fetches the list each time you open it. That file is the same for everyone with that grid company; its name only holds the company's number. Bunny.net only sees your IP address and the time. Your choice stays on your phone (unless you link your household). The tariffs come from Energinet (DataHub, CC BY 4.0); Energinet gets nothing from you. Legitimate interest: you choose your grid company yourself, and the app needs the file for it (Art. 6(1)(f)). We switch off Bunny.net's logging and keep nothing.
 

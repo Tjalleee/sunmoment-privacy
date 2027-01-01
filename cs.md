@@ -6,7 +6,7 @@ lang: cs
 
 # Zásady ochrany osobních údajů SunMoment (čeština)
 
-*Naposledy aktualizováno: 29. prosince 2026*
+*Naposledy aktualizováno: 1. ledna 2027*
 
 SunMoment je aplikace pro domácnosti, se solárními panely i bez nich. Řekne vám, kdy je nejlepší pustit spotřebiče: na vlastní solární elektřinu, nebo v levných hodinách vaší smlouvy. Stručně: **aplikace používá téměř žádná data a nic z nich nemůžeme číst, pokud nám je sami nepošlete.** Když propojíte domácnost, náš malý skript uchovává váš sdílený záznam a nastavení vaší domácnosti (třeba místo a smlouvu), šifrovaně. Nemůžeme je číst.
 
@@ -41,6 +41,8 @@ Také jen ve vašem telefonu, i když propojíte domácnost: váš týdenní roz
 Na iPhonu nebo iPadu si aplikace bere počasí jen z našich vlastních souborů počasí u Bunny.net, v každé zemi.
 
 **Ceny elektřiny** (jen když zapnete „Mám dynamický tarif“; nyní v Austrálii, kromě Západní Austrálie a Severního teritoria, na Novém Zélandu a v Japonsku): aplikace alespoň jednou denně stáhne z Bunny.net soubor s cenami pro vaši cenovou zónu (NSW1, QLD1, VIC1, SA1, TAS1, NZNI, NZSI, JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8 nebo JP9). V Austrálii je to ve státech trhu NEM (Nový Jižní Wales s ACT, Queensland, Victoria, Jižní Austrálie a Tasmánie; ne Západní Austrálie a Severní teritorium) soubor vašeho regionu NEM (NSW1, QLD1, VIC1, SA1 nebo TAS1) s cenami od AEMO. Tento soubor aplikace stahuje znovu nejvýše jednou za hodinu, protože se aktualizuje podle předpovědí AEMO. Na Novém Zélandu je to soubor vašeho ostrova (NZNI nebo NZSI) s předpovědí Electricity Authority, jen na dnešek; aplikace ho stahuje znovu nejvýše jednou za hodinu, protože se aktualizuje. V Japonsku je to soubor vaší oblasti (JP1 až JP9) s cenami od JEPX. Tyto zdroje od vás nic nedostanou: ceny odtamtud stahujeme my, ne váš telefon. Ten soubor je stejný pro všechny v dané zóně. Bunny.net přitom vidí jen vaši IP adresu a čas, stejně jako u počasí. Vaše místo se neposílá; v názvu souboru je jen zóna. Vaše odpověď „dynamický tarif“ zůstává v telefonu (pokud nepropojíte domácnost). Od 15:00 se aplikace pokouší stáhnout i soubor na zítřek; obvykle je k dispozici odpoledne nebo večer. Oprávněný zájem: zapínáte to sami a aplikace k tomu soubor potřebuje (čl. 6 odst. 1 písm. f)). Záznamy (logy) u Bunny.net vypínáme a nic neuchováváme.
+
+**Hodinové ceny od Frank Energie** (jen v Nizozemsku a jen pokud zapnete „Mám smlouvu s Frank Energie“): váš telefon si pak stahuje ceny na dnešek a zítřek přímo od Frank Energie (graphql.frankenergie.nl), nejvýše šestkrát denně, i na pozadí. Telefon posílá jen to, o který den jde. Frank Energie přitom vidí vaši IP adresu, čas a název aplikace. Ceny zůstávají ve vašem telefonu. Když to vypnete, aplikace je smaže.
 
 **Síťový tarif (Dánsko)** (jen když si v Nastavení vyberete svého provozovatele sítě): aplikace stáhne z Bunny.net seznam provozovatelů sítě a potom soubor s tarify vašeho provozovatele, nejvýše dvakrát denně. Seznam aplikace stáhne pokaždé, když ho otevřete. Ten soubor je stejný pro všechny u daného provozovatele; v názvu je jen číslo provozovatele. Bunny.net přitom vidí jen vaši IP adresu a čas. Vaše volba zůstává v telefonu (pokud nepropojíte domácnost). Tarify pocházejí od Energinet (DataHub, CC BY 4.0); Energinet od vás nic nedostane. Oprávněný zájem: provozovatele sítě si vybíráte sami a aplikace k tomu soubor potřebuje (čl. 6 odst. 1 písm. f)). Záznamy (logy) u Bunny.net vypínáme a nic neuchováváme.
 

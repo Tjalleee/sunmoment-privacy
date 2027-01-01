@@ -6,7 +6,7 @@ lang: et
 
 # SunMomenti privaatsuspoliitika (eesti)
 
-*Viimati uuendatud: 29. detsember 2026*
+*Viimati uuendatud: 1. jaanuar 2027*
 
 SunMoment on äpp kodudele, päikesepaneelidega või ilma. See ütleb, millal on su seadmeid kõige parem käivitada: oma päikeseelektriga või sinu lepingu odavatel tundidel. Lühidalt: **äpp ei kasuta peaaegu mingeid andmeid ja meie ei saa neist midagi lugeda, kui sa neid ise meile ei saada.** Kui ühendad oma pere, hoiab meie väike skript teie ühist logi ja sinu kodu seadeid (näiteks asukohta ja lepingut) krüpteeritult. Meie ei saa neid lugeda.
 
@@ -41,6 +41,8 @@ Samuti ainult sinu telefonis, ka siis, kui ühendad oma pere: sinu nädalakava, 
 iPhone'is või iPadis küsib äpp ilma ainult meie oma ilmafailidest Bunny.netis, igas riigis.
 
 **Elektrihinnad** (ainult siis, kui lülitad sisse valiku „Mul on börsihinnaga leping“; praegu Austraalias, välja arvatud Lääne-Austraalia ja Põhjaterritoorium, Uus-Meremaal ning Jaapanis): äpp laadib vähemalt kord päevas Bunny.netist sinu hinnapiirkonna (NSW1, QLD1, VIC1, SA1, TAS1, NZNI, NZSI, JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8 või JP9) hinnafaili. Austraalias on see NEM-i osariikides (Uus-Lõuna-Wales koos ACT-ga, Queensland, Victoria, Lõuna-Austraalia ja Tasmaania; mitte Lääne-Austraalia ega Põhjaterritoorium) sinu NEM-i piirkonna (NSW1, QLD1, VIC1, SA1 või TAS1) fail AEMO hindadega. Seda faili laadib äpp uuesti kõige rohkem kord tunnis, sest seda uuendatakse AEMO prognoosidega. Uus-Meremaal on see sinu saare fail (NZNI või NZSI) Electricity Authority prognoosiga, ainult tänaseks; seda faili laadib äpp uuesti alla kõige rohkem kord tunnis, sest seda uuendatakse. Jaapanis on see sinu piirkonna fail (JP1 kuni JP9), JEPXi hindadega. Need allikad ei saa sinult midagi: meie võtame hinnad sealt, mitte sinu telefon. See fail on kõigile selles piirkonnas sama. Bunny.net näeb seejuures ainult sinu IP-aadressi ja kellaaega, täpselt nagu ilma puhul. Sinu asukohta ei saadeta; faili nimes on ainult piirkond. Sinu vastus „börsihinnaga leping“ jääb sinu telefoni (välja arvatud siis, kui ühendad oma pere). Alates kella 15:00 proovib äpp laadida ka homset faili; see on tavaliselt olemas pärastlõunal või õhtul. Õigustatud huvi: lülitad selle ise sisse ja äpp vajab selleks faili (artikli 6 lõike 1 punkt f). Lülitame Bunny.neti logimise välja ega säilita midagi.
+
+**Frank Energie tunnihinnad** (ainult Hollandis ja ainult siis, kui lülitad sisse „Olen Frank Energie klient“): sinu telefon küsib siis tänased ja homsed hinnad otse Frank Energielt (graphql.frankenergie.nl), kõige rohkem kuus korda päevas, ka taustal. Telefon saadab ainult selle, mis päevast on jutt. Frank Energie näeb siis sinu IP-aadressi, aega ja äpi nime. Hinnad jäävad sinu telefoni. Kui lülitad selle välja, kustutab äpp need.
 
 **Võrgutasu (Taani)** (ainult siis, kui valid seadetes oma võrguettevõtte): äpp laadib Bunny.netist võrguettevõtete loendi ja seejärel sinu võrguettevõtte tariififaili, kõige rohkem kaks korda päevas. Loendi laadib äpp iga kord, kui selle avad. See fail on kõigile selle võrguettevõtte klientidele sama; faili nimes on ainult võrguettevõtte number. Bunny.net näeb seejuures ainult sinu IP-aadressi ja kellaaega. Sinu valik jääb sinu telefoni (välja arvatud siis, kui ühendad oma pere). Tariifid pärinevad Energinetilt (DataHub, CC BY 4.0); Energinet ei saa sinult midagi. Õigustatud huvi: valid võrguettevõtte ise ja äpp vajab selleks faili (artikli 6 lõike 1 punkt f). Lülitame Bunny.neti logimise välja ega säilita midagi.
 

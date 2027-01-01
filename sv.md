@@ -6,7 +6,7 @@ lang: sv
 
 # Integritetspolicy för SunMoment (svenska)
 
-*Senast uppdaterad: 29 december 2026*
+*Senast uppdaterad: 1 januari 2027*
 
 SunMoment är en app för hushåll, med eller utan solceller. Den talar om när dina apparater helst ska gå: på din egen solel eller under de billiga timmarna i ditt elavtal. Det korta svaret: **appen använder nästan inga uppgifter, och vi kan inte läsa något av dem, om du inte själv skickar dem till oss.** Kopplar du ihop ditt hushåll sparar ett litet skript från oss er gemensamma logg och inställningarna för ditt hem (som ort och elavtal), krypterade. Vi kan inte läsa dem.
 
@@ -41,6 +41,8 @@ Också bara på din telefon, även om du kopplar ihop ditt hushåll: ditt veckos
 På en iPhone eller iPad frågar appen bara våra egna väderfiler hos Bunny.net om vädret, i alla länder.
 
 **Elpriser** (bara om du slår på ”Jag har ett dynamiskt elavtal”; nu i Australien, utom Western Australia och Northern Territory, i Nya Zeeland och i Japan): appen hämtar minst en gång om dagen prisfilen för ditt elområde (NSW1, QLD1, VIC1, SA1, TAS1, NZNI, NZSI, JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8 eller JP9) hos Bunny.net. I Australien är det i NEM-delstaterna (New South Wales med ACT, Queensland, Victoria, South Australia och Tasmanien; inte Western Australia och Northern Territory) filen för din NEM-region (NSW1, QLD1, VIC1, SA1 eller TAS1), med priser från AEMO. Den filen hämtar appen på nytt högst en gång i timmen, eftersom den uppdateras med prognoserna från AEMO. I Nya Zeeland är det filen för din ö (NZNI eller NZSI), med Electricity Authoritys prognos, bara för i dag; appen hämtar den filen igen högst en gång i timmen, eftersom den uppdateras. I Japan är det filen för ditt område (JP1 till JP9), med priser från JEPX. Dessa källor får ingenting från dig: vi hämtar priserna där, inte din telefon. Filen är densamma för alla i det området. Bunny.net ser då bara din IP-adress och tidpunkten, precis som för vädret. Din ort skickas inte med; bara området står i filens namn. Ditt svar ”dynamiskt elavtal” stannar på din telefon (utom om du kopplar ihop ditt hushåll). Från kl. 15 försöker appen också hämta filen för i morgon; den brukar finnas under eftermiddagen eller kvällen. Berättigat intresse: du slår på det själv, och appen behöver filen för det (art. 6.1 f). Vi stänger av Bunny.nets loggning och sparar ingenting.
+
+**Timpriser från Frank Energie** (bara i Nederländerna, och bara om du slår på ”Jag är kund hos Frank Energie”): din telefon hämtar då priserna för i dag och i morgon direkt från Frank Energie (graphql.frankenergie.nl), högst sex gånger om dagen, även i bakgrunden. Din telefon skickar bara vilken dag det gäller. Frank Energie ser då din IP-adress, tidpunkten och appens namn. Priserna stannar på din telefon. Slår du av det raderar appen dem.
 
 **Nättariff (Danmark)** (bara om du väljer ditt nätbolag i Inställningar): appen hämtar listan över nätbolag och sedan tariffilen för ditt nätbolag hos Bunny.net, högst två gånger om dagen. Listan hämtar appen varje gång du öppnar den. Filen är densamma för alla hos det nätbolaget; i namnet står bara nätbolagets nummer. Bunny.net ser då bara din IP-adress och tidpunkten. Ditt val stannar på din telefon (utom om du kopplar ihop ditt hushåll). Tarifferna kommer från Energinet (DataHub, CC BY 4.0); Energinet får ingenting från dig. Berättigat intresse: du väljer nätbolaget själv, och appen behöver filen för det (art. 6.1 f). Vi stänger av Bunny.nets loggning och sparar ingenting.
 
